@@ -1,0 +1,749 @@
+{
+  "questions": [
+    {
+      "id": "area-scenario",
+      "lesson_id": "building-area-and-far",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "虚构项目的面积表已经列出地下设备空间的建筑面积，城市和地块计容条件未知。你会怎样处理计容栏？",
+      "feedback": "先分别记录已知的建筑面积和待核对的计容面积。找出适用的地方规则及控规、规划条件或出让条件，再汇总完整计容面积。",
+      "choices": [
+        {
+          "id": "copy-total",
+          "label": "把这项建筑面积原样填入计容栏。",
+          "reason": "建筑面积表只说明测量口径下的面积，无法确定这项面积在规划口径中是否计容。"
+        },
+        {
+          "id": "verify-local",
+          "label": "先留待核对，找当地计容规则和地块规划条件。",
+          "reason": "地方规则给出计容口径，地块条件说明项目适用的要求。"
+        },
+        {
+          "id": "exclude-all",
+          "label": "把地下空间直接标为不计容。",
+          "reason": "地下位置本身不足以判定计容情况，还要查规则、用途和地块条件。"
+        }
+      ],
+      "correct_choice_id": "verify-local",
+      "citations": [
+        {
+          "source_id": "gb50353-digest",
+          "locator": "Regulatory Overview、Critical Topics",
+          "title": "《建筑工程建筑面积计算规范》阅读摘要",
+          "url": "reference/sources/gb50353-digest/"
+        },
+        {
+          "source_id": "spatial-planning",
+          "locator": "§2 红线和规划指标、§6 所需资料",
+          "title": "空间规划与红线导读",
+          "url": "reference/sources/spatial-planning/"
+        }
+      ]
+    },
+    {
+      "id": "area-recall",
+      "lesson_id": "building-area-and-far",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "建筑面积表已有地下设备空间的数字。要判断是否计容，接下来要找哪两类资料？",
+      "feedback": "找当地适用的计容规则，以及本地块的控规、规划条件或出让条件。两类资料共同帮助你确认哪些面积计入容积率分子。",
+      "citations": [
+        {
+          "source_id": "building-codes",
+          "locator": "§4 建筑面积",
+          "title": "建筑规范与建筑面积导读",
+          "url": "reference/sources/building-codes/"
+        },
+        {
+          "source_id": "spatial-planning",
+          "locator": "§6 所需资料",
+          "title": "空间规划与红线导读",
+          "url": "reference/sources/spatial-planning/"
+        }
+      ]
+    },
+    {
+      "id": "fire-scenario",
+      "lesson_id": "fire-acceptance-and-handover",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "某虚构公共展览建筑已归为特殊建设工程。团队有合同移交单和调试记录，准备开放。还应核对什么？",
+      "feedback": "本例先核实建设工程消防验收是否合格。若场所属于适用的公众聚集场所，还需要核对由消防救援机构办理的投入使用、营业前消防安全检查。",
+      "choices": [
+        {
+          "id": "open-after-handover",
+          "label": "合同移交已办妥，可以直接开放。",
+          "reason": "移交单记录合同交接，调试记录记录设备测试。两份材料都无法证明消防验收通过。"
+        },
+        {
+          "id": "filing-alone",
+          "label": "按其他建设工程办理备案，取得凭证后开放。",
+          "reason": "题设已给定特殊建设工程类别，建设单位须走消防验收程序。"
+        },
+        {
+          "id": "verify-acceptance",
+          "label": "查消防验收结果，并核对是否另需开业前消防安全检查。",
+          "reason": "前者看建设工程类别，后者看场所性质。核对时也要跟进适用的其他竣工手续。"
+        }
+      ],
+      "correct_choice_id": "verify-acceptance",
+      "citations": [
+        {
+          "source_id": "fire-provisions",
+          "locator": "第27–31条、第34条",
+          "title": "《建设工程消防设计审查验收管理暂行规定》",
+          "url": "reference/sources/fire-provisions/"
+        },
+        {
+          "source_id": "fire-law",
+          "locator": "第13条、第15条",
+          "title": "《中华人民共和国消防法》",
+          "url": "reference/sources/fire-law/"
+        }
+      ]
+    },
+    {
+      "id": "fire-recall",
+      "lesson_id": "fire-acceptance-and-handover",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "手上有合同移交单和消防调试记录。哪些消防程序需要先核对工程类别或场所性质才能确定？",
+      "feedback": "先按工程类别区分特殊建设工程的消防验收和适用的其他建设工程的备案抽查，再按场所性质核对是否还需公众聚集场所投入使用、营业前消防安全检查。合同移交记录可另用于跟进缺陷及交接责任。",
+      "citations": [
+        {
+          "source_id": "fire-provisions",
+          "locator": "第27条、第34条",
+          "title": "《建设工程消防设计审查验收管理暂行规定》",
+          "url": "reference/sources/fire-provisions/"
+        },
+        {
+          "source_id": "fire-law",
+          "locator": "第15条",
+          "title": "《中华人民共和国消防法》",
+          "url": "reference/sources/fire-law/"
+        },
+        {
+          "source_id": "contractual-handover",
+          "locator": "§1–§3",
+          "title": "合同移交与缺陷记录导读",
+          "url": "reference/sources/contractual-handover/"
+        }
+      ]
+    },
+    {
+      "id": "red-lines-scenario",
+      "lesson_id": "red-lines-and-indicators",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "一张虚构总图画出了用地红线和建筑退界线。已确认完整地块面积为 2,000 m²，退界线内的范围较小。三项指标用哪个分母？",
+      "feedback": "先确认用地面积，再分别取计容面积、建筑基底面积和符合本题口径的绿地面积。实际项目还要查当地定义与地块条件。",
+      "choices": [
+        {
+          "id": "setback-area",
+          "label": "用退界线内的范围。",
+          "reason": "退界线说明建筑布置限制。题设已给出计算要用的完整用地面积。"
+        },
+        {
+          "id": "site-area",
+          "label": "用题设确认的 2,000 m² 用地面积。",
+          "reason": "三项指标共用该用地面积，各自从面积表取不同的分子。"
+        },
+        {
+          "id": "footprint-area",
+          "label": "用建筑基底面积。",
+          "reason": "基底面积是本例建筑密度的分子。"
+        }
+      ],
+      "correct_choice_id": "site-area",
+      "citations": [
+        {
+          "source_id": "spatial-planning",
+          "locator": "§2 红线与指标",
+          "title": "空间规划与红线导读",
+          "url": "reference/sources/spatial-planning/"
+        },
+        {
+          "source_id": "planning-formulas",
+          "locator": "§5 规划指标公式",
+          "title": "规划指标计算导读",
+          "url": "reference/sources/planning-formulas/"
+        }
+      ]
+    },
+    {
+      "id": "red-lines-recall",
+      "lesson_id": "red-lines-and-indicators",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "三个指标可以共用哪个分母？各自的分子从哪一栏取？",
+      "feedback": "本例共用用地面积作分母。容积率取计容建筑面积，建筑密度取建筑基底面积，绿地率取按题设可计入的绿地面积。",
+      "citations": [
+        {
+          "source_id": "spatial-planning",
+          "locator": "§2 红线与指标",
+          "title": "空间规划与红线导读",
+          "url": "reference/sources/spatial-planning/"
+        },
+        {
+          "source_id": "planning-formulas",
+          "locator": "§5 规划指标公式",
+          "title": "规划指标计算导读",
+          "url": "reference/sources/planning-formulas/"
+        }
+      ]
+    },
+    {
+      "id": "standards-scenario",
+      "lesson_id": "which-standard-first",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "设计同事找到旧地方文件和一张女儿墙图集，打算直接沿用。你会怎么核对？",
+      "feedback": "先检查 GB 55030-2022 的适用条文、工程部位和项目阶段，再记录当地要求、正式过渡依据及选用的节点做法。",
+      "choices": [
+        {
+          "id": "check-clause",
+          "label": "先查适用的强制性防水条文，再核对地方文件、过渡条件和图集的有效性。",
+          "reason": "先明确工程须满足的要求，才能检查选定做法和本项目条件。"
+        },
+        {
+          "id": "use-atlas",
+          "label": "沿用图集，并把图集编号作为强制性条文的依据。",
+          "reason": "图集索引帮助找做法，强制性要求应定位到适用规范及条文。"
+        },
+        {
+          "id": "use-old-local",
+          "label": "优先沿用旧地方文件中较宽松的要求。",
+          "reason": "地方文件不能降低适用的强制要求。若项目据称适用旧版，要找正式过渡依据和审批时间。"
+        }
+      ],
+      "correct_choice_id": "check-clause",
+      "citations": [
+        {
+          "source_id": "gb55030",
+          "locator": "住建部发布公告及所附规范",
+          "title": "《建筑与市政工程防水通用规范》",
+          "url": "reference/sources/gb55030/"
+        },
+        {
+          "source_id": "atlas-index",
+          "locator": "图集用途说明、平屋面条目",
+          "title": "构造图集阅读索引",
+          "url": "reference/sources/atlas-index/"
+        },
+        {
+          "source_id": "building-codes",
+          "locator": "§1 规范层级",
+          "title": "建筑规范与建筑面积导读",
+          "url": "reference/sources/building-codes/"
+        }
+      ]
+    },
+    {
+      "id": "standards-recall",
+      "lesson_id": "which-standard-first",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "设计说明中，强制性条文和图集编号分别回答什么问题？",
+      "feedback": "条文说明工程须满足的要求。图集编号定位构造做法的出处。查到有效图集后，仍要对照适用条文和项目条件。",
+      "citations": [
+        {
+          "source_id": "gb55030",
+          "locator": "住建部发布公告及所附规范",
+          "title": "《建筑与市政工程防水通用规范》",
+          "url": "reference/sources/gb55030/"
+        },
+        {
+          "source_id": "atlas-index",
+          "locator": "图集用途说明、平屋面条目",
+          "title": "构造图集阅读索引",
+          "url": "reference/sources/atlas-index/"
+        },
+        {
+          "source_id": "building-codes",
+          "locator": "§1 规范层级",
+          "title": "建筑规范与建筑面积导读",
+          "url": "reference/sources/building-codes/"
+        }
+      ]
+    },
+    {
+      "id": "sunlight-scenario",
+      "lesson_id": "sunlight-and-daylight",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "有人要你直接填住宅最小楼间距。你只有两张无尺寸的示意图，城市、朝向和窗位都未知。怎么回答？",
+      "feedback": "先补齐城市、楼栋和窗位信息，核查住宅规范版本与过渡条件，再按适用日照规则判断。已知信息不足以给出最小距离。",
+      "choices": [
+        {
+          "id": "room-daylight",
+          "label": "用房间的采光指标代替楼间距。",
+          "reason": "室内采光需房间和窗的输入，楼间日照要核对直射、朝向和遮挡，两者应分别分析。"
+        },
+        {
+          "id": "old-factor",
+          "label": "找一个其他城市或旧项目的间距倍数填上。",
+          "reason": "地点、所用标准和项目条件都未确认，旧项目的结果不能直接移用。"
+        },
+        {
+          "id": "collect-geometry",
+          "label": "先确认城市、几何和住宅规范适用性，补齐资料后再算。",
+          "reason": "居民窗位、相邻遮挡和当地规则都影响判断。旧项目还要核对明确的过渡依据。"
+        }
+      ],
+      "correct_choice_id": "collect-geometry",
+      "citations": [
+        {
+          "source_id": "daylight-guide",
+          "locator": "§0 室内采光与日照、§5 所需资料",
+          "title": "日照与室内采光导读",
+          "url": "reference/sources/daylight-guide/"
+        },
+        {
+          "source_id": "gb50180",
+          "locator": "发布公告及住宅日照相关条文入口",
+          "title": "《城市居住区规划设计标准》",
+          "url": "reference/sources/gb50180/"
+        },
+        {
+          "source_id": "gb55038",
+          "locator": "发布公告、适用性及废止条文",
+          "title": "《住宅项目规范》",
+          "url": "reference/sources/gb55038/"
+        },
+        {
+          "source_id": "gb55016",
+          "locator": "发布公告及所附规范的建筑光环境",
+          "title": "《建筑环境通用规范》",
+          "url": "reference/sources/gb55016/"
+        }
+      ]
+    },
+    {
+      "id": "sunlight-recall",
+      "lesson_id": "sunlight-and-daylight",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "遇到楼间遮挡和室内偏暗两个问题时，分别查什么？",
+      "feedback": "楼间遮挡先查当地日照规则、住宅项目适用性、朝向、窗位与遮挡几何。室内采光先查适用的建筑光环境要求，再取得窗尺寸、透光条件、房间进深和外部遮挡。",
+      "citations": [
+        {
+          "source_id": "daylight-guide",
+          "locator": "§0 室内采光与日照、§5 所需资料",
+          "title": "日照与室内采光导读",
+          "url": "reference/sources/daylight-guide/"
+        },
+        {
+          "source_id": "gb50180",
+          "locator": "发布公告及住宅日照相关条文入口",
+          "title": "《城市居住区规划设计标准》",
+          "url": "reference/sources/gb50180/"
+        },
+        {
+          "source_id": "gb55038",
+          "locator": "发布公告、适用性及废止条文",
+          "title": "《住宅项目规范》",
+          "url": "reference/sources/gb55038/"
+        },
+        {
+          "source_id": "gb55016",
+          "locator": "发布公告及所附规范的建筑光环境",
+          "title": "《建筑环境通用规范》",
+          "url": "reference/sources/gb55016/"
+        }
+      ]
+    },
+    {
+      "id": "preliminary-scenario",
+      "lesson_id": "preliminary-design-decisions",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "初设剖面显示大厅梁与主风管可能冲突。业主同意先发图做预算。接下来如何记录？",
+      "feedback": "把建筑、结构、机电的协调事项留在阶段决定表，并在签发目录标明图纸是预算用版。协调完再记录结论和复核人。",
+      "choices": [
+        {
+          "id": "file-for-construction",
+          "label": "把预算用图标为施工版，现场再处理。",
+          "reason": "预算版仅服务于该阶段的估算和协调。现场不能把这一版本直接作为施工依据。"
+        },
+        {
+          "id": "track-interface",
+          "label": "记下未决碰撞和责任专业，签发清单注明供预算使用。",
+          "reason": "决定表跟踪尚待解决的接口及进入施工图的条件，签发清单跟踪版本、接收人和用途。"
+        },
+        {
+          "id": "only-list-figures",
+          "label": "只保存概算总额即可。",
+          "reason": "概算总额无法显示协调问题、估算假设或发出的图纸版次。"
+        }
+      ],
+      "correct_choice_id": "track-interface",
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§4 阶段关口",
+          "title": "建筑项目阶段与阶段成果导读",
+          "url": "reference/sources/stage-planning/"
+        },
+        {
+          "source_id": "stage-deliverables",
+          "locator": "§2 Stage C、§6.5、§6.10",
+          "title": "设计阶段成果与签发导读",
+          "url": "reference/sources/stage-deliverables/"
+        }
+      ]
+    },
+    {
+      "id": "preliminary-recall",
+      "lesson_id": "preliminary-design-decisions",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "初设阶段的决定表和成果签发目录分别记录什么？",
+      "feedback": "决定表记已确定事项、未决接口、负责人及进入施工图的条件。签发目录记版本、接收人、发放日期和文件用途。",
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§4 阶段关口",
+          "title": "建筑项目阶段与阶段成果导读",
+          "url": "reference/sources/stage-planning/"
+        },
+        {
+          "source_id": "stage-deliverables",
+          "locator": "§2 Stage C、§6.5、§6.10",
+          "title": "设计阶段成果与签发导读",
+          "url": "reference/sources/stage-deliverables/"
+        }
+      ]
+    },
+    {
+      "id": "drawing-review-scenario",
+      "lesson_id": "drawings-review-and-permit",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "某工程须办理施工许可。你只收到上一轮审图回复表，同事问明天能否开工。具体报审环节、审查结果和许可状态均未知。先怎么做？",
+      "feedback": "先问项目是否已经复审、所对应的施工图版次以及许可状态。须领取施工许可证的工程，在取得适用许可证前不能开工。",
+      "choices": [
+        {
+          "id": "ask-stage",
+          "label": "先确认当前报审环节、最新审查结果及施工许可，再对照当地开工条件。",
+          "reason": "旧回复只显示设计方处理了哪些问题，需要取得当前记录才能判断适用的下一步。"
+        },
+        {
+          "id": "use-reply",
+          "label": "只要表里有设计方回复，便可以开工。",
+          "reason": "回复表证明修改与提交记录，无法代替审查结果或施工许可证。"
+        },
+        {
+          "id": "give-date",
+          "label": "按全国固定的时间表，给出开工日期。",
+          "reason": "项目阶段和适用条件都没有确认，无法据此排出开工日期。"
+        }
+      ],
+      "correct_choice_id": "ask-stage",
+      "citations": [
+        {
+          "source_id": "construction-documentation",
+          "locator": "§2、§3.1、§4",
+          "title": "施工图与意见回复导读",
+          "url": "reference/sources/construction-documentation/"
+        },
+        {
+          "source_id": "drawing-review-measures",
+          "locator": "第13条、第18条",
+          "title": "《房屋建筑和市政基础设施工程施工图设计文件审查管理办法》",
+          "url": "reference/sources/drawing-review-measures/"
+        },
+        {
+          "source_id": "construction-permit-measures",
+          "locator": "第2–4条",
+          "title": "《建筑工程施工许可管理办法》",
+          "url": "reference/sources/construction-permit-measures/"
+        }
+      ]
+    },
+    {
+      "id": "drawing-review-recall",
+      "lesson_id": "drawings-review-and-permit",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "一条审图意见怎样在回复表里留痕？准备开工还应核对哪类文件？",
+      "feedback": "回复表记审图问题、责任专业、处理措施、修订版图纸与状态。准备开工还要核对适用的审查结果、施工许可与所在地要求。",
+      "citations": [
+        {
+          "source_id": "construction-documentation",
+          "locator": "§2、§3.1、§4",
+          "title": "施工图与意见回复导读",
+          "url": "reference/sources/construction-documentation/"
+        },
+        {
+          "source_id": "drawing-review-measures",
+          "locator": "第13条、第18条",
+          "title": "《房屋建筑和市政基础设施工程施工图设计文件审查管理办法》",
+          "url": "reference/sources/drawing-review-measures/"
+        },
+        {
+          "source_id": "construction-permit-measures",
+          "locator": "第2–4条",
+          "title": "《建筑工程施工许可管理办法》",
+          "url": "reference/sources/construction-permit-measures/"
+        }
+      ]
+    },
+    {
+      "id": "site-change-scenario",
+      "lesson_id": "tracking-site-changes",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "监理发现防火分隔附近的门位与审查合格图不一致，快到竣工了。怎样处理记录？",
+      "feedback": "先记录原批准和审查图纸、现场证据及差异，请相关专业判断影响。需要变更或复审时按适用程序处理，再记录最终实施和复核结果。",
+      "choices": [
+        {
+          "id": "copy-approved",
+          "label": "按审查合格图直接交竣工图。",
+          "reason": "这样无法反映实际建成情况，也会让差异及后续处理失去记录。"
+        },
+        {
+          "id": "copy-site",
+          "label": "只改竣工图，让图纸与现场一致。",
+          "reason": "如实画现场只是归档的一环，仍要评估影响、处理差异并核对适用的审查程序。"
+        },
+        {
+          "id": "trace-deviation",
+          "label": "记录实测和版本差异，交有关专业评估，跟进纠正或正式变更，再如实归档。",
+          "reason": "这样可追溯差异、设计判断、必要程序及最终实物，便于后续验收核对。"
+        }
+      ],
+      "correct_choice_id": "trace-deviation",
+      "citations": [
+        {
+          "source_id": "site-supervision",
+          "locator": "§4–§6",
+          "title": "施工配合与现场记录导读",
+          "url": "reference/sources/site-supervision/"
+        },
+        {
+          "source_id": "construction-documentation",
+          "locator": "§3.1、§4",
+          "title": "施工图与意见回复导读",
+          "url": "reference/sources/construction-documentation/"
+        },
+        {
+          "source_id": "drawing-review-measures",
+          "locator": "第11条、第14条",
+          "title": "《房屋建筑和市政基础设施工程施工图设计文件审查管理办法》",
+          "url": "reference/sources/drawing-review-measures/"
+        },
+        {
+          "source_id": "fire-provisions",
+          "locator": "第26条、第31条",
+          "title": "《建设工程消防设计审查验收管理暂行规定》",
+          "url": "reference/sources/fire-provisions/"
+        }
+      ]
+    },
+    {
+      "id": "site-change-recall",
+      "lesson_id": "tracking-site-changes",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "施工现场、批准文件和审查合格图纸不一致时，需要先保留哪些证据？",
+      "feedback": "保留批准文件、经审查图纸的版次，以及带时间、位置和测量信息的现场记录。随后把专业判断、变更或纠正、复核与最终竣工图连起来。",
+      "citations": [
+        {
+          "source_id": "site-supervision",
+          "locator": "§4–§6",
+          "title": "施工配合与现场记录导读",
+          "url": "reference/sources/site-supervision/"
+        },
+        {
+          "source_id": "construction-documentation",
+          "locator": "§3.1、§4",
+          "title": "施工图与意见回复导读",
+          "url": "reference/sources/construction-documentation/"
+        },
+        {
+          "source_id": "drawing-review-measures",
+          "locator": "第11条、第14条",
+          "title": "《房屋建筑和市政基础设施工程施工图设计文件审查管理办法》",
+          "url": "reference/sources/drawing-review-measures/"
+        },
+        {
+          "source_id": "fire-provisions",
+          "locator": "第26条、第31条",
+          "title": "《建设工程消防设计审查验收管理暂行规定》",
+          "url": "reference/sources/fire-provisions/"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "building-area-and-far",
+      "title": "建筑面积与计容面积",
+      "url": "lessons/building-area-and-far/",
+      "topics": [
+        "cn-building-codes",
+        "cn-spatial-planning",
+        "cn-lease-compliance",
+        "cn-architect-calculator"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "fire-acceptance-and-handover",
+      "title": "消防、竣工验收与移交",
+      "url": "lessons/fire-acceptance-and-handover/",
+      "topics": [
+        "cn-fire-acceptance-closeout",
+        "cn-op-submission-strategy",
+        "cn-certificate-of-compliance",
+        "cn-practical-completion-snagging"
+      ],
+      "stages": [
+        "completion"
+      ]
+    },
+    {
+      "id": "red-lines-and-indicators",
+      "title": "红线与三个规划指标",
+      "url": "lessons/red-lines-and-indicators/",
+      "topics": [
+        "cn-spatial-planning",
+        "cn-building-codes",
+        "cn-lease-compliance",
+        "cn-architect-calculator",
+        "cn-concept-design"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "which-standard-first",
+      "title": "先查哪份规范",
+      "url": "lessons/which-standard-first/",
+      "topics": [
+        "cn-building-codes",
+        "cn-fire-life-safety",
+        "cn-building-envelope",
+        "cn-spatial-planning"
+      ],
+      "stages": [
+        "drawings"
+      ]
+    },
+    {
+      "id": "sunlight-and-daylight",
+      "title": "日照与室内采光",
+      "url": "lessons/sunlight-and-daylight/",
+      "topics": [
+        "cn-daylighting-design",
+        "cn-spatial-planning",
+        "cn-building-codes",
+        "cn-concept-design"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "preliminary-design-decisions",
+      "title": "初步设计做什么决定",
+      "url": "lessons/preliminary-design-decisions/",
+      "topics": [
+        "cn-plan-of-work",
+        "cn-deliverables-workstages",
+        "cn-building-services",
+        "cn-cost-consultancy",
+        "cn-structural-systems"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "drawings-review-and-permit",
+      "title": "施工图、审图与施工许可",
+      "url": "lessons/drawings-review-and-permit/",
+      "topics": [
+        "cn-construction-documentation",
+        "cn-consent-scheduling",
+        "cn-deliverables-workstages",
+        "cn-building-codes"
+      ],
+      "stages": [
+        "drawings"
+      ]
+    },
+    {
+      "id": "tracking-site-changes",
+      "title": "施工变更怎么留痕",
+      "url": "lessons/tracking-site-changes/",
+      "topics": [
+        "cn-site-supervision",
+        "cn-construction-documentation",
+        "cn-fire-life-safety",
+        "cn-op-submission-strategy",
+        "cn-project-management"
+      ],
+      "stages": [
+        "construction"
+      ]
+    }
+  ],
+  "topics": {
+    "cn-architect-foundations": "建筑实务入门",
+    "cn-design-theory": "设计理论",
+    "cn-building-programming": "功能与面积需求",
+    "cn-building-typology": "建筑类型",
+    "cn-concept-design": "方案设计与体量",
+    "cn-spatial-planning": "空间规划与地块指标",
+    "cn-lease-compliance": "土地使用与出让条件",
+    "cn-heritage-conservation": "历史建筑与保护",
+    "cn-alterations-additions": "改造、扩建与装修",
+    "cn-minor-works": "小型工程",
+    "cn-unauthorised-building-works": "违法建设与整改",
+    "cn-building-codes": "建筑规范与面积",
+    "cn-fire-life-safety": "建筑防火与疏散",
+    "cn-accessibility-design": "无障碍设计",
+    "cn-building-sustainability": "节能与绿色建筑",
+    "cn-building-envelope": "外围护、幕墙与防水",
+    "cn-daylighting-design": "室内采光与遮阳",
+    "cn-acoustic-design": "建筑声环境",
+    "cn-structural-systems": "结构体系",
+    "cn-building-services": "建筑机电系统",
+    "cn-material-selection": "建筑材料选用",
+    "cn-mic-dfma": "装配式与模块化",
+    "cn-consent-scheduling": "报批与许可安排",
+    "cn-fire-acceptance-closeout": "消防验收与备案",
+    "cn-op-submission-strategy": "竣工联合验收与备案",
+    "cn-certificate-of-compliance": "规划核实与土地条件收尾",
+    "cn-construction-documentation": "施工图与审查记录",
+    "cn-plan-of-work": "项目阶段与阶段决策",
+    "cn-deliverables-workstages": "阶段成果与签发",
+    "cn-site-establishment": "开工准备与临时设施",
+    "cn-construction-programme": "施工计划与工序",
+    "cn-site-supervision": "施工配合与现场记录",
+    "cn-construction-health-safety": "施工健康与安全",
+    "cn-traffic-coordination": "交通影响与施工交通",
+    "cn-telecom-coordination": "通信设施与管线协调",
+    "cn-practical-completion-snagging": "合同移交与缺陷处理",
+    "cn-architect-calculator": "建筑计算与初步核对",
+    "cn-procurement-strategy": "工程采购路径",
+    "cn-tender-contract-administration": "招标、合同与变更",
+    "cn-cost-consultancy": "工程造价",
+    "cn-project-management": "项目管理",
+    "cn-fee-proposal-strategy": "设计收费与服务范围",
+    "cn-cashflow-debt-recovery": "现金流与回款",
+    "cn-project-resource-levelling": "人力和资源安排",
+    "cn-professional-indemnity": "职业责任与保险"
+  },
+  "stages": {
+    "scheme": "方案设计",
+    "preliminary": "初步设计",
+    "drawings": "施工图设计",
+    "construction": "施工配合",
+    "completion": "竣工联合验收/备案"
+  }
+}

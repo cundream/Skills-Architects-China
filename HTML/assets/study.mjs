@@ -1,0 +1,350 @@
+import { createProgress, nextUnanswered, summarizeSession } from "./progress.mjs";
+
+const siteURL = new URL("../", import.meta.url);
+const storage = {
+  getItem: key => window.localStorage.getItem(key),
+  setItem: (key, value) => window.localStorage.setItem(key, value),
+};
+
+function element(tag, text = "", className = "") {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function studyLink(path, label, className = "") {
+  const node = element("a", label, className);
+  node.href = new URL(path, siteURL);
+  return node;
+}
+
+function button(label, action, className = "secondary-button") {
+  const node = element("button", label, className);
+  node.type = "button";
+  node.addEventListener("click", action);
+  return node;
+}
+
+function actions(...children) {
+  const row = element("div", "", "study-actions");
+  row.append(...children);
+  return row;
+}
+
+function focusHeading(heading) {
+  heading.tabIndex = -1;
+  heading.focus();
+}
+
+function showStorageNotice({ persistent }) {
+  const notice = document.querySelector("[data-storage-notice]");
+  if (!notice) return;
+  notice.hidden = persistent;
+  notice.textContent = persistent ? "" : "浏览器无法保存复习记录。当前页面仍可练习，离开或刷新后本次进度可能丢失。";
+}
+
+function sessionURL(id) {
+  return `practice/?${new URLSearchParams({ session: id })}`;
+}
+
+function scoreText(session) {
+  const count = summarizeSession(session);
+  return `答对 ${count.correct} / 作答 ${count.attempted}`;
+}
+
+function connectLesson(controls, progress) {
+  const id = controls.dataset.lesson;
+  const bookmark = controls.querySelector("[data-bookmark]");
+  const studied = controls.querySelector("[data-studied]");
+  function refresh() {
+    const state = progress.read();
+    bookmark.setAttribute("aria-pressed", String(state.bookmarks.includes(id)));
+    studied.disabled = state.studied.includes(id);
+    studied.textContent = studied.disabled ? "已标记为已学" : "标记为已学";
+    showStorageNotice(state);
+  }
+  bookmark.hidden = studied.hidden = false;
+  bookmark.addEventListener("click", () => { progress.toggleBookmark(id); refresh(); });
+  studied.addEventListener("click", () => { progress.markStudied(id); refresh(); });
+  window.addEventListener("pageshow", event => {
+    if (event.persisted) progress.saveLesson(id);
+    refresh();
+  });
+  window.addEventListener("storage", refresh);
+  progress.saveLesson(id);
+  refresh();
+}
+
+function connectHome(section, progress, lessons) {
+  const links = section.querySelector("[data-home-links]");
+  function refresh() {
+    const state = progress.read();
+    const recent = lessons.get(state.lastLesson);
+    links.replaceChildren();
+    if (state.activeSessionId) links.append(studyLink(sessionURL(state.activeSessionId), "继续未完成练习", "button"));
+    if (recent) links.append(studyLink(recent.url, `上次阅读 · ${recent.title}`, "secondary-button"));
+    if (state.reviewQueue.length) links.append(studyLink("practice/?retry=1", `重练待复习题目（${state.reviewQueue.length}）`, "secondary-button"));
+    section.hidden = !links.childElementCount;
+  }
+  window.addEventListener("pageshow", refresh);
+  window.addEventListener("storage", refresh);
+  refresh();
+}
+
+function notebookSection(title, links, empty) {
+  const section = element("section", "", "notebook-section");
+  section.append(element("h2", title));
+  if (links.length) {
+    const list = element("ul");
+    for (const link of links) {
+      const row = element("li");
+      row.append(link);
+      list.append(row);
+    }
+    section.append(list);
+  } else {
+    section.append(element("p", empty));
+  }
+  return section;
+}
+
+function connectRevision(container, progress, lessons, bank) {
+  function refresh() {
+    const state = progress.read();
+    const lessonLinks = ids => ids.filter(id => lessons.has(id)).map(id => {
+      const lesson = lessons.get(id);
+      return studyLink(lesson.url, lesson.title);
+    });
+    const unfinished = [];
+    const completed = [];
+    for (const session of [...state.sessions].reverse()) {
+      const pending = nextUnanswered(session);
+      const lesson = lessons.get(bank.get(session.items[0].questionId)?.lesson_id);
+      const title = lesson?.title ?? "练习记录";
+      const label = pending ? `继续 · ${title}（剩 ${summarizeSession(session).pending} 题）`
+        : `${title} · ${scoreText(session)}`;
+      (pending ? unfinished : completed).push(studyLink(sessionURL(session.id), label));
+    }
+    container.replaceChildren(
+      notebookSection("继续练习", unfinished, "暂无未完成的练习。"),
+      notebookSection("上次阅读", lessonLinks([state.lastLesson]), "打开课程后，可以在这里继续阅读。"),
+      notebookSection("待重练", state.reviewQueue.length
+        ? [studyLink("practice/?retry=1", `重练错题与待复习题（${state.reviewQueue.length}）`)] : [], "暂无待重练题目。"),
+      notebookSection("收藏课程", lessonLinks(state.bookmarks), "还没有收藏课程。"),
+      notebookSection("已学课程", lessonLinks(state.studied), "可在课程页标记为已学。"),
+      notebookSection("练习历史", completed, "完成一组练习后，可以在这里查看结果。"),
+      actions(studyLink("topics/", "按主题阅读", "secondary-button"), studyLink("stages/", "按项目阶段阅读", "secondary-button")),
+    );
+    showStorageNotice(state);
+  }
+  window.addEventListener("pageshow", refresh);
+  window.addEventListener("storage", refresh);
+  refresh();
+}
+
+function practiceSelection(params, data, lessons, state) {
+  if (params.get("retry") === "1") {
+    return { title: "重练错题与待复习题", ids: state.reviewQueue.map(item => item.questionId) };
+  }
+  const lesson = params.get("lesson");
+  const topic = params.get("topic");
+  const stage = params.get("stage");
+  let selected = data.questions;
+  let title = "全部练习";
+  if (lesson) {
+    title = lessons.get(lesson)?.title ?? "课程练习";
+    selected = selected.filter(question => question.lesson_id === lesson);
+  } else if (topic) {
+    title = Object.hasOwn(data.topics, topic) ? data.topics[topic] : "主题练习";
+    selected = selected.filter(question => lessons.get(question.lesson_id).topics.includes(topic));
+  } else if (stage) {
+    title = Object.hasOwn(data.stages, stage) ? data.stages[stage] : "阶段练习";
+    selected = selected.filter(question => lessons.get(question.lesson_id).stages.includes(stage));
+  }
+  return { title, ids: selected.map(question => question.id) };
+}
+
+function questionFeedback(question, item) {
+  const feedback = element("section", "", "study-feedback");
+  feedback.dataset.feedback = "";
+  if (item?.outcome === "skipped") {
+    feedback.append(element("h3", "已跳过"));
+    return feedback;
+  }
+  const title = question.kind === "recall" ? "参考答案" : item.outcome === "correct" ? "答对了" : "这题答错了";
+  feedback.append(element("h3", title));
+  if (question.kind === "scenario") {
+    const missed = item.outcome === "missed";
+    const alternative = question.choices.find(choice =>
+      missed ? choice.id === item.selectedChoiceId : choice.id !== question.correct_choice_id);
+    const correct = question.choices.find(choice => choice.id === question.correct_choice_id);
+    if (missed) feedback.append(element("p", `参考选项 · ${correct.label}`));
+    feedback.append(element("p", missed ? question.feedback : correct.reason), element("p",
+      `${missed ? "你选择了" : "容易混淆的选项"}「${alternative.label}」${alternative.reason}`));
+  } else {
+    feedback.append(element("p", question.feedback));
+  }
+  const sources = element("ul", "", "citations");
+  for (const citation of question.citations) {
+    const row = element("li");
+    const link = studyLink(citation.url, citation.title);
+    link.dataset.sourceId = citation.source_id;
+    link.dataset.locator = citation.locator;
+    row.append(link, element("span", citation.locator));
+    sources.append(row);
+  }
+  feedback.append(sources);
+  return feedback;
+}
+
+function scenarioForm(question, submit, skip) {
+  const form = element("form");
+  const field = element("fieldset", "", "study-choices");
+  field.append(element("legend", "选择一个答案"));
+  for (const choice of question.choices) {
+    const label = element("label", "", "study-choice");
+    const input = element("input");
+    input.type = "radio";
+    input.name = "choice";
+    input.value = choice.id;
+    input.required = true;
+    label.append(input, element("span", choice.label));
+    field.append(label);
+  }
+  const answer = element("button", "提交答案", "button");
+  answer.type = "submit";
+  form.append(field, actions(answer, button("跳过此题", skip)));
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    submit(new FormData(form).get("choice"));
+  });
+  return form;
+}
+
+function connectPractice(container, progress, data, lessons, bank) {
+  function showSummary(session, moveFocus) {
+    const count = summarizeSession(session);
+    const heading = element("h2", "本次练习结果");
+    const score = element("p", scoreText(session), "study-score");
+    const detail = element("p", `错题 ${count.missed} · 已记住 ${count.recalled} · 需要复习 ${count.review} · 跳过 ${count.skipped} · 题目已更新 ${count.retired}`);
+    container.replaceChildren(heading, score, detail,
+      actions(studyLink("revision/", "回到我的复习", "button"), studyLink("practice/", "开始其他练习", "secondary-button")));
+    if (moveFocus) focusHeading(heading);
+  }
+
+  function showQuestion(session, item, moveFocus) {
+    const question = bank.get(item.questionId);
+    const lesson = lessons.get(question.lesson_id);
+    const step = session.items.indexOf(item) + 1;
+    const card = element("article", "", "study-question");
+    const label = question.kind === "scenario" ? "情境题" : "回想卡";
+    const heading = element("h2", question.prompt);
+    const content = element("div");
+    card.append(element("p", `第 ${step} / ${session.items.length} 题 · ${label}`, "study-step"), heading,
+      studyLink(lesson.url, lesson.title, "study-lesson-link"), content);
+    container.replaceChildren(card);
+    if (moveFocus) focusHeading(heading);
+
+    function record(outcome, selectedChoiceId) {
+      if (!progress.recordOutcome(session.id, question.id, outcome, selectedChoiceId)) {
+        render(true);
+        return;
+      }
+      const state = progress.read();
+      const updated = state.sessions.find(entry => entry.id === session.id);
+      const result = updated.items.find(entry => entry.questionId === question.id);
+      showStorageNotice(state);
+      const feedback = questionFeedback(question, result);
+      if (["recalled", "review"].includes(result.outcome)) {
+        feedback.querySelector("h3").textContent = result.outcome === "recalled" ? "已记住" : "已加入待复习";
+      }
+      const next = nextUnanswered(updated) ? "下一题" : "查看本次结果";
+      content.replaceChildren(feedback, actions(button(next, () => render(true), "button")));
+      focusHeading(feedback.querySelector("h3"));
+    }
+
+    const skip = () => record("skipped");
+    if (question.kind === "scenario") {
+      content.append(scenarioForm(question, choice => record("answer", choice), skip));
+    } else {
+      const reveal = () => {
+        const feedback = questionFeedback(question, null);
+        content.replaceChildren(feedback, actions(button("已记住", () => record("recalled"), "button"),
+          button("需要复习", () => record("review")), button("跳过此题", skip)));
+        focusHeading(feedback.querySelector("h3"));
+      };
+      content.append(actions(button("显示参考答案", reveal, "button"), button("跳过此题", skip)));
+    }
+  }
+
+  function showSelection(params, state, moveFocus) {
+    const selection = practiceSelection(params, data, lessons, state);
+    const heading = element("h2", selection.title);
+    const detail = element("p", selection.ids.length
+      ? `本组共 ${selection.ids.length} 题。` : params.get("retry") === "1" ? "暂无待重练题目。" : "当前范围暂无练习题。");
+    container.replaceChildren(heading, detail);
+    if (selection.ids.length) {
+      const start = button("开始练习", () => {
+        const current = practiceSelection(params, data, lessons, progress.read());
+        const id = progress.startSession(current.ids);
+        if (!id) return render(true);
+        const url = new URL(location.href);
+        url.search = new URLSearchParams({ session: id }).toString();
+        history.pushState(null, "", url);
+        render(true);
+      }, "button");
+      const resume = state.activeSessionId ? studyLink(sessionURL(state.activeSessionId), "继续未完成练习", "secondary-button") : null;
+      container.append(resume ? actions(start, resume) : actions(start));
+    } else {
+      container.append(actions(studyLink("practice/", "查看全部练习", "secondary-button")));
+    }
+    if (moveFocus) focusHeading(heading);
+  }
+
+  function render(moveFocus = false) {
+    const state = progress.read();
+    showStorageNotice(state);
+    const params = new URLSearchParams(location.search);
+    const id = params.get("session");
+    if (!id) return showSelection(params, state, moveFocus);
+    const session = state.sessions.find(entry => entry.id === id);
+    if (!session) {
+      container.replaceChildren(element("h2", "找不到这次练习"), element("p", "可以重新开始，或查看本浏览器保存的复习记录。"),
+        actions(studyLink("practice/", "开始练习", "button"), studyLink("revision/", "我的复习", "secondary-button")));
+      return;
+    }
+    const item = nextUnanswered(session);
+    if (item) showQuestion(session, item, moveFocus);
+    else showSummary(session, moveFocus);
+  }
+  window.addEventListener("popstate", () => render(true));
+  render();
+}
+
+async function connectStudy() {
+  const practice = document.querySelector("[data-practice]");
+  const revision = document.querySelector("[data-revision]");
+  const lesson = document.querySelector("[data-lesson]");
+  const home = document.querySelector("[data-home-revision]");
+  const mount = practice ?? revision;
+  if (mount) mount.hidden = false;
+  let data;
+  try {
+    const response = await fetch(new URL("practice/revision-data.json", siteURL));
+    if (!response.ok) throw new Error("Practice data unavailable");
+    data = await response.json();
+  } catch {
+    if (mount) mount.replaceChildren(element("p", "无法载入练习资料。请刷新页面重试。", "storage-notice"));
+    return;
+  }
+  const bank = new Map(data.questions.map(question => [question.id, question]));
+  const lessons = new Map(data.lessons.map(item => [item.id, item]));
+  const progress = createProgress(storage, bank);
+  if (practice) connectPractice(practice, progress, data, lessons, bank);
+  if (revision) connectRevision(revision, progress, lessons, bank);
+  if (lesson) connectLesson(lesson, progress);
+  if (home) connectHome(home, progress, lessons);
+}
+
+connectStudy();

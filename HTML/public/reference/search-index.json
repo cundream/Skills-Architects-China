@@ -1,0 +1,3207 @@
+[
+  {
+    "kind": "lesson",
+    "title": "建筑面积与计容面积",
+    "url": "lessons/building-area-and-far/",
+    "aliases": [
+      "计容",
+      "计容建筑面积",
+      "FAR",
+      "building area"
+    ],
+    "summary": "看懂面积表里各列的用途，找到判断某项面积是否计容还需要的资料。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "消防、竣工验收与移交",
+    "url": "lessons/fire-acceptance-and-handover/",
+    "aliases": [
+      "消防验收",
+      "消防备案",
+      "竣工联合验收",
+      "fire acceptance",
+      "handover"
+    ],
+    "summary": "从文件名称判断它能说明什么，并识别交付或投入使用前还需要核对的程序和证据。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "红线与三个规划指标",
+    "url": "lessons/red-lines-and-indicators/",
+    "aliases": [
+      "用地红线",
+      "容积率",
+      "建筑密度",
+      "绿地率",
+      "site coverage"
+    ],
+    "summary": "在图上找出算指标的地块范围，并说出三项指标各用哪个面积作分子。",
+    "contexts": [
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "先查哪份规范",
+    "url": "lessons/which-standard-first/",
+    "aliases": [
+      "强制性规范",
+      "GB 550xx",
+      "图集",
+      "standard hierarchy"
+    ],
+    "summary": "区分强制性规范、配套标准、地方规定、项目条件及构造图集，并找出先核对的依据。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "日照与室内采光",
+    "url": "lessons/sunlight-and-daylight/",
+    "aliases": [
+      "日照间距",
+      "日照分析",
+      "采光系数",
+      "daylight",
+      "sunlight"
+    ],
+    "summary": "把楼间日照问题与房间采光问题分开，列出两种判断各需要的输入。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "初步设计做什么决定",
+    "url": "lessons/preliminary-design-decisions/",
+    "aliases": [
+      "初设",
+      "设计冻结",
+      "阶段签发",
+      "preliminary design"
+    ],
+    "summary": "读懂一份初设阶段决定表，分清待定的专业接口、概算影响和成果签发状态。",
+    "contexts": [
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "施工图、审图与施工许可",
+    "url": "lessons/drawings-review-and-permit/",
+    "aliases": [
+      "施工图审查",
+      "审图合格书",
+      "施工许可证",
+      "drawing review",
+      "construction permit"
+    ],
+    "summary": "识别审图意见、回复、合格结果和施工许可证的作用，并根据所处阶段查下一份文件。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "施工变更怎么留痕",
+    "url": "lessons/tracking-site-changes/",
+    "aliases": [
+      "设计变更",
+      "工程洽商",
+      "竣工图",
+      "RFI",
+      "as built"
+    ],
+    "summary": "把现场发现、设计答复、正式变更及最终记录串成一条可追溯的文件链。",
+    "contexts": [
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑实务入门",
+    "url": "topics/foundations-and-design/cn-architect-foundations/",
+    "aliases": [],
+    "summary": "从项目阶段、常见角色和规范层级认识建筑工作。",
+    "contexts": [
+      {
+        "topic": "cn-architect-foundations",
+        "stage": "",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "设计理论",
+    "url": "topics/foundations-and-design/cn-design-theory/",
+    "aliases": [],
+    "summary": "从场地、使用体验和设计思路理解设计取舍。",
+    "contexts": [
+      {
+        "topic": "cn-design-theory",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "功能与面积需求",
+    "url": "topics/foundations-and-design/cn-building-programming/",
+    "aliases": [],
+    "summary": "把任务书中的人数、功能、面积和相邻关系整理成可讨论的需求。",
+    "contexts": [
+      {
+        "topic": "cn-building-programming",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑类型",
+    "url": "topics/foundations-and-design/cn-building-typology/",
+    "aliases": [],
+    "summary": "从用途、人流和空间组织理解常见建筑类型。",
+    "contexts": [
+      {
+        "topic": "cn-building-typology",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "方案设计与体量",
+    "url": "topics/foundations-and-design/cn-concept-design/",
+    "aliases": [],
+    "summary": "比较体量、平面和核心筒，理解不同布局的取舍。",
+    "contexts": [
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "空间规划与地块指标",
+    "url": "topics/land-and-existing-buildings/cn-spatial-planning/",
+    "aliases": [
+      "控规",
+      "容积率",
+      "FAR"
+    ],
+    "summary": "认识控规、出让条件、红线、容积率和日照分析。",
+    "contexts": [
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "土地使用与出让条件",
+    "url": "topics/land-and-existing-buildings/cn-lease-compliance/",
+    "aliases": [],
+    "summary": "查看用地文件和出让条件，找出对项目的约束。",
+    "contexts": [
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "历史建筑与保护",
+    "url": "topics/land-and-existing-buildings/cn-heritage-conservation/",
+    "aliases": [],
+    "summary": "识别保护对象、保护范围及可能需要的沟通和审批。",
+    "contexts": [
+      {
+        "topic": "cn-heritage-conservation",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "改造、扩建与装修",
+    "url": "topics/land-and-existing-buildings/cn-alterations-additions/",
+    "aliases": [],
+    "summary": "从现状资料、使用变化和施工范围判断要查的程序。",
+    "contexts": [
+      {
+        "topic": "cn-alterations-additions",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "小型工程",
+    "url": "topics/land-and-existing-buildings/cn-minor-works/",
+    "aliases": [],
+    "summary": "按当地适用范围了解简化程序和常规许可的选用条件。",
+    "contexts": [
+      {
+        "topic": "cn-minor-works",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "违法建设与整改",
+    "url": "topics/land-and-existing-buildings/cn-unauthorised-building-works/",
+    "aliases": [],
+    "summary": "查实批准文件和现场情况，整理差异并跟进整改。",
+    "contexts": [
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑规范与面积",
+    "url": "topics/codes-and-performance/cn-building-codes/",
+    "aliases": [
+      "计容",
+      "建筑面积",
+      "building codes"
+    ],
+    "summary": "认识规范适用层级，并区分建筑面积测量与地方计容。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑防火与疏散",
+    "url": "topics/codes-and-performance/cn-fire-life-safety/",
+    "aliases": [
+      "GB 55037",
+      "建筑防火通用规范"
+    ],
+    "summary": "查看疏散、防火分区和消防设施如何配合。",
+    "contexts": [
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "无障碍设计",
+    "url": "topics/codes-and-performance/cn-accessibility-design/",
+    "aliases": [],
+    "summary": "沿着入口、通行路线、电梯和卫生间检查使用障碍。",
+    "contexts": [
+      {
+        "topic": "cn-accessibility-design",
+        "stage": "",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "节能与绿色建筑",
+    "url": "topics/codes-and-performance/cn-building-sustainability/",
+    "aliases": [],
+    "summary": "了解节能要求、绿色建筑评价及当地政策。",
+    "contexts": [
+      {
+        "topic": "cn-building-sustainability",
+        "stage": "",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "外围护、幕墙与防水",
+    "url": "topics/codes-and-performance/cn-building-envelope/",
+    "aliases": [],
+    "summary": "从隔热、防水、耐候和防火理解外围护构造。",
+    "contexts": [
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "室内采光与遮阳",
+    "url": "topics/codes-and-performance/cn-daylighting-design/",
+    "aliases": [],
+    "summary": "从窗户、室内进深、遮挡和眩光了解采光。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑声环境",
+    "url": "topics/codes-and-performance/cn-acoustic-design/",
+    "aliases": [],
+    "summary": "理解隔声、吸声和设备噪声在建筑中的作用。",
+    "contexts": [
+      {
+        "topic": "cn-acoustic-design",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "结构体系",
+    "url": "topics/codes-and-performance/cn-structural-systems/",
+    "aliases": [],
+    "summary": "从楼板、梁柱和基础理解荷载传递及结构协调。",
+    "contexts": [
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑机电系统",
+    "url": "topics/codes-and-performance/cn-building-services/",
+    "aliases": [],
+    "summary": "了解设备机房、竖井与管线如何占用和组织空间。",
+    "contexts": [
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑材料选用",
+    "url": "topics/codes-and-performance/cn-material-selection/",
+    "aliases": [],
+    "summary": "比较耐久性、防火性能、维护及适用位置。",
+    "contexts": [
+      {
+        "topic": "cn-material-selection",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "装配式与模块化",
+    "url": "topics/codes-and-performance/cn-mic-dfma/",
+    "aliases": [],
+    "summary": "认识预制构件、模块、运输和现场装配之间的联系。",
+    "contexts": [
+      {
+        "topic": "cn-mic-dfma",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "报批与许可安排",
+    "url": "topics/approvals-and-closeout/cn-consent-scheduling/",
+    "aliases": [],
+    "summary": "按阶段梳理规划报批、审图、消防审查和施工许可。",
+    "contexts": [
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "消防验收与备案",
+    "url": "topics/approvals-and-closeout/cn-fire-acceptance-closeout/",
+    "aliases": [
+      "cn-fsd-licensing-compliance",
+      "消防备案",
+      "fire acceptance"
+    ],
+    "summary": "按工程分类和场所性质找出分别需要核对的程序和证据。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "竣工联合验收与备案",
+    "url": "topics/approvals-and-closeout/cn-op-submission-strategy/",
+    "aliases": [],
+    "summary": "梳理竣工图、检测报告、现场记录和联合验收的证据关系。",
+    "contexts": [
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "规划核实与土地条件收尾",
+    "url": "topics/approvals-and-closeout/cn-certificate-of-compliance/",
+    "aliases": [],
+    "summary": "把规划文件、用地条件、竣工测绘和现场证据对起来。",
+    "contexts": [
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "施工图与审查记录",
+    "url": "topics/documentation-and-delivery/cn-construction-documentation/",
+    "aliases": [],
+    "summary": "把图纸、专篇和回复记录串成可追溯的文件链。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "项目阶段与阶段决策",
+    "url": "topics/documentation-and-delivery/cn-plan-of-work/",
+    "aliases": [],
+    "summary": "按项目阶段看目标、关键决定和所需证据。",
+    "contexts": [
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "阶段成果与签发",
+    "url": "topics/documentation-and-delivery/cn-deliverables-workstages/",
+    "aliases": [],
+    "summary": "按阶段整理成果目录、签发记录和责任分工。",
+    "contexts": [
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "开工准备与临时设施",
+    "url": "topics/documentation-and-delivery/cn-site-establishment/",
+    "aliases": [],
+    "summary": "理解临水、临电、道路、围挡和既有管线的准备工作。",
+    "contexts": [
+      {
+        "topic": "cn-site-establishment",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "施工计划与工序",
+    "url": "topics/documentation-and-delivery/cn-construction-programme/",
+    "aliases": [],
+    "summary": "按工序、前置条件和检查点理解施工进度安排。",
+    "contexts": [
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "施工配合与现场记录",
+    "url": "topics/documentation-and-delivery/cn-site-supervision/",
+    "aliases": [],
+    "summary": "了解设计答复、现场记录和变更跟进如何衔接。",
+    "contexts": [
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "施工健康与安全",
+    "url": "topics/documentation-and-delivery/cn-construction-health-safety/",
+    "aliases": [],
+    "summary": "认识危大工程、专项方案及现场安全分工。",
+    "contexts": [
+      {
+        "topic": "cn-construction-health-safety",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "交通影响与施工交通",
+    "url": "topics/documentation-and-delivery/cn-traffic-coordination/",
+    "aliases": [],
+    "summary": "区分规划阶段的交通影响和施工期间的临时交通安排。",
+    "contexts": [
+      {
+        "topic": "cn-traffic-coordination",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "通信设施与管线协调",
+    "url": "topics/documentation-and-delivery/cn-telecom-coordination/",
+    "aliases": [],
+    "summary": "把既有管线保护、改迁和室内通信空间纳入协调。",
+    "contexts": [
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "合同移交与缺陷处理",
+    "url": "topics/documentation-and-delivery/cn-practical-completion-snagging/",
+    "aliases": [],
+    "summary": "用缺陷清单、负责人和期限跟踪合同移交后的处理。",
+    "contexts": [
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "建筑计算与初步核对",
+    "url": "topics/calculations-and-practice/cn-architect-calculator/",
+    "aliases": [],
+    "summary": "看懂计算输入、假设和使用范围。",
+    "contexts": [
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "工程采购路径",
+    "url": "topics/calculations-and-practice/cn-procurement-strategy/",
+    "aliases": [],
+    "summary": "从设计成熟度、责任和风险理解常见采购路线。",
+    "contexts": [
+      {
+        "topic": "cn-procurement-strategy",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "招标、合同与变更",
+    "url": "topics/calculations-and-practice/cn-tender-contract-administration/",
+    "aliases": [],
+    "summary": "了解招标文件、变更、签证、索赔资料和结算之间的关系。",
+    "contexts": [
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "工程造价",
+    "url": "topics/calculations-and-practice/cn-cost-consultancy/",
+    "aliases": [],
+    "summary": "按项目阶段认识造价文件和建筑设计的接口。",
+    "contexts": [
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "项目管理",
+    "url": "topics/calculations-and-practice/cn-project-management/",
+    "aliases": [],
+    "summary": "认识工作计划、风险登记和项目汇报。",
+    "contexts": [
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "设计收费与服务范围",
+    "url": "topics/calculations-and-practice/cn-fee-proposal-strategy/",
+    "aliases": [],
+    "summary": "从服务范围、阶段成果和额外服务理解设计费提案。",
+    "contexts": [
+      {
+        "topic": "cn-fee-proposal-strategy",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "现金流与回款",
+    "url": "topics/calculations-and-practice/cn-cashflow-debt-recovery/",
+    "aliases": [],
+    "summary": "按合同节点整理账单、回款记录和欠款跟进。",
+    "contexts": [
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "人力和资源安排",
+    "url": "topics/calculations-and-practice/cn-project-resource-levelling/",
+    "aliases": [],
+    "summary": "比较人力需求、工作量和阶段交付峰值。",
+    "contexts": [
+      {
+        "topic": "cn-project-resource-levelling",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "topic",
+    "title": "职业责任与保险",
+    "url": "topics/calculations-and-practice/cn-professional-indemnity/",
+    "aliases": [],
+    "summary": "认识职责分工、项目风险和保险条款需要核对的信息。",
+    "contexts": [
+      {
+        "topic": "cn-professional-indemnity",
+        "stage": "",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "用地红线",
+    "url": "reference/#site-boundary",
+    "aliases": [
+      "用地边界",
+      "site boundary"
+    ],
+    "summary": "标示项目建设用地边界的线。读指标表时，核对批准的地块范围和用地面积口径。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "室内采光",
+    "url": "reference/#daylight",
+    "aliases": [
+      "采光",
+      "daylight",
+      "天然采光"
+    ],
+    "summary": "考察自然光进入房间后的光环境，需查看窗和房间条件以及外部遮挡。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "日照分析",
+    "url": "reference/#sunlight-study",
+    "aliases": [
+      "日照间距",
+      "sunlight"
+    ],
+    "summary": "根据朝向、楼栋位置、遮挡及适用规则判断直射阳光能否到达需核对的位置。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "初步设计",
+    "url": "reference/#preliminary-design",
+    "aliases": [
+      "初设",
+      "preliminary design"
+    ],
+    "summary": "把方案深化为可协调的专业系统路线及概算基础，并记录尚待解决的事项。",
+    "contexts": [
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "施工图审查",
+    "url": "reference/#construction-drawing-review",
+    "aliases": [
+      "审图",
+      "drawing review"
+    ],
+    "summary": "按适用程序对施工图的相关内容进行审查，记录意见以及审查结果。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "施工许可证",
+    "url": "reference/#construction-permit",
+    "aliases": [
+      "施工许可",
+      "construction permit"
+    ],
+    "summary": "适用工程开工前按规定申请取得的施工许可文件。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "竣工图",
+    "url": "reference/#record-drawings",
+    "aliases": [
+      "as built",
+      "as-built drawings"
+    ],
+    "summary": "如实记录最终实施情况，并保留与已处理的图纸变更、实测和复查记录的联系。",
+    "contexts": [
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "planned"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "建筑面积",
+    "url": "reference/#building-area",
+    "aliases": [
+      "construction floor area",
+      "building area"
+    ],
+    "summary": "按适用测量规则计算并列在面积表内的建筑面积。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "计容面积",
+    "url": "reference/#far-counted-area",
+    "aliases": [
+      "计容",
+      "计容建筑面积",
+      "FAR-counted floor area"
+    ],
+    "summary": "按项目所在地适用的规划规则计入容积率分子的面积。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "容积率",
+    "url": "reference/#far",
+    "aliases": [
+      "FAR",
+      "floor area ratio",
+      "plot ratio"
+    ],
+    "summary": "用地开发强度指标。阅读指标表时，先确认计容面积和用地面积各自采用的口径。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "消防验收",
+    "url": "reference/#fire-acceptance",
+    "aliases": [
+      "fire acceptance",
+      "消防验收意见"
+    ],
+    "summary": "本课指特殊建设工程在竣工验收后，按适用建设工程消防程序申请的消防验收。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "消防验收备案",
+    "url": "reference/#fire-filing",
+    "aliases": [
+      "备案抽查",
+      "fire acceptance filing"
+    ],
+    "summary": "适用的其他建设工程报主管部门备案，之后按规定开展抽查。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "开业前消防安全检查",
+    "url": "reference/#opening-fire-safety",
+    "aliases": [
+      "公众聚集场所",
+      "pre-opening fire safety check"
+    ],
+    "summary": "适用的公众聚集场所在投入使用、营业前办理的消防安全检查。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "竣工联合验收",
+    "url": "reference/#joint-acceptance",
+    "aliases": [
+      "联合验收",
+      "joint completion acceptance"
+    ],
+    "summary": "把适用的多个部门的验收事项放在同一协同流程中办理。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "规划核实",
+    "url": "reference/#planning-verification",
+    "aliases": [
+      "规划条件核实",
+      "planning verification"
+    ],
+    "summary": "根据批准的规划文件及竣工证据核对实际建成情况。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "term",
+    "title": "移交",
+    "url": "reference/#handover",
+    "aliases": [
+      "合同移交",
+      "handover",
+      "缺陷责任期"
+    ],
+    "summary": "按合同或移交安排交接工程、资料与缺陷处理责任。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "日照与室内采光导读",
+    "url": "reference/sources/daylight-guide/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "区分两类分析，并说明窗、房间和场地所需资料。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《城市居住区规划设计标准》",
+    "url": "reference/sources/gb50180/",
+    "aliases": [
+      "住房和城乡建设部",
+      "GB 50180-2018",
+      "GB50180",
+      "住宅日照",
+      "日照间距"
+    ],
+    "summary": "居住区规划布局和住宅日照方面的标准入口。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《住宅项目规范》",
+    "url": "reference/sources/gb55038/",
+    "aliases": [
+      "住房和城乡建设部",
+      "GB 55038-2025",
+      "GB55038",
+      "住宅项目"
+    ],
+    "summary": "住宅项目的强制性工程建设要求。公告列出同时废止的旧版条文。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建筑环境通用规范》",
+    "url": "reference/sources/gb55016/",
+    "aliases": [
+      "住房和城乡建设部",
+      "GB 55016-2021",
+      "GB55016",
+      "室内采光",
+      "采光系数"
+    ],
+    "summary": "建筑声、光、热和室内空气环境的通用要求。",
+    "contexts": [
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "设计阶段成果与签发导读",
+    "url": "reference/sources/stage-deliverables/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "初步设计阶段的协调图纸、概算基础、阶段决定和成果签发。",
+    "contexts": [
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "施工图与意见回复导读",
+    "url": "reference/sources/construction-documentation/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "介绍施工图、审图意见、设计变更和版本控制记录。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《房屋建筑和市政基础设施工程施工图设计文件审查管理办法》",
+    "url": "reference/sources/drawing-review-measures/",
+    "aliases": [
+      "住房和城乡建设部",
+      "第13号令，经第24号、第46号令修正",
+      "审图合格书",
+      "施工图审查",
+      "drawing review"
+    ],
+    "summary": "涉及规定范围内的施工图审查、结果、施工图修改及与施工许可的关系。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建筑工程施工许可管理办法》",
+    "url": "reference/sources/construction-permit-measures/",
+    "aliases": [
+      "住房和城乡建设部",
+      "第18号令，经第42号、第52号令修正",
+      "施工许可证",
+      "construction permit"
+    ],
+    "summary": "说明施工许可办理适用范围、开工条件及许可证前置材料。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "构造图集阅读索引",
+    "url": "reference/sources/atlas-index/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "说明怎样从构造问题查找图集，并区分构造参考与规范依据。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建筑与市政工程防水通用规范》",
+    "url": "reference/sources/gb55030/",
+    "aliases": [
+      "住房和城乡建设部",
+      "GB 55030-2022",
+      "GB55030",
+      "GB 55030",
+      "防水通用规范"
+    ],
+    "summary": "建筑与市政工程防水的强制性通用要求。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "规划指标计算导读",
+    "url": "reference/sources/planning-formulas/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "说明建筑密度、容积率和绿地率的基础算式。",
+    "contexts": [
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "中国内地建筑实务总览",
+    "url": "reference/sources/master/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "项目阶段、常见术语与规范入口。",
+    "contexts": [
+      {
+        "topic": "cn-architect-foundations",
+        "stage": "",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-accessibility-design",
+        "stage": "",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-building-sustainability",
+        "stage": "",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建筑规范与建筑面积导读",
+    "url": "reference/sources/building-codes/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "区分规划指标与建筑面积计算，提示核对地方计容口径。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "空间规划与红线导读",
+    "url": "reference/sources/spatial-planning/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "认识控规、出让条件、用地红线和规划指标所需资料。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建筑工程建筑面积计算规范》阅读摘要",
+    "url": "reference/sources/gb50353-digest/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "摘要讨论 GB/T 50353-2013",
+      "GB/T 50353",
+      "GB/T 50353-2013",
+      "建筑面积"
+    ],
+    "summary": "摘要介绍建筑面积计算与地方计容口径的关系。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建筑防火通用规范》",
+    "url": "reference/sources/gb55037/",
+    "aliases": [
+      "住房和城乡建设部",
+      "GB 55037-2022",
+      "GB55037",
+      "GB 55037",
+      "General Code for Building Fire Protection"
+    ],
+    "summary": "建筑防火的通用要求，包括防火分隔和安全疏散。",
+    "contexts": [
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建设工程消防验收与备案导读",
+    "url": "reference/sources/fire-closeout/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "介绍消防路径分类和竣工消防证据。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建设工程消防设计审查验收管理暂行规定》",
+    "url": "reference/sources/fire-provisions/",
+    "aliases": [
+      "住房和城乡建设部",
+      "第51号令，经第58号令修正"
+    ],
+    "summary": "建设工程消防主管职责、特殊建设工程消防审查及验收、其他建设工程备案及抽查。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《中华人民共和国消防法》",
+    "url": "reference/sources/fire-law/",
+    "aliases": [
+      "全国人民代表大会常务委员会",
+      "2021年修正"
+    ],
+    "summary": "建设工程消防验收、备案抽查及公众聚集场所开业前消防安全检查。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "规划核实与土地条件收尾导读",
+    "url": "reference/sources/planning-closeout/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "区分规划资料、用地条件和收尾证据。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "竣工联合验收与备案导读",
+    "url": "reference/sources/joint-acceptance/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "整理竣工图、检查记录、检测报告和整改证据。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "合同移交与缺陷记录导读",
+    "url": "reference/sources/contractual-handover/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "解释合同移交、缺陷清单和缺陷责任期的作用。",
+    "contexts": [
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建筑项目阶段与阶段成果导读",
+    "url": "reference/sources/stage-planning/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "归纳方案、初设、施工图、施工配合和竣工阶段的工作重点。",
+    "contexts": [
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-concept-design",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-architect-calculator",
+        "stage": "scheme",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "preliminary",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-fire-acceptance-closeout",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-certificate-of-compliance",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-practical-completion-snagging",
+        "stage": "completion",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "报批报建与施工许可导读",
+    "url": "reference/sources/approval-scheduling/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "说明施工图审查、消防设计审查及施工许可的典型依赖。",
+    "contexts": [
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-consent-scheduling",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-building-envelope",
+        "stage": "drawings",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-deliverables-workstages",
+        "stage": "drawings",
+        "coverage": "reading"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "施工配合与现场记录导读",
+    "url": "reference/sources/site-supervision/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库内容）"
+    ],
+    "summary": "说明设计、施工、监理各角色和现场记录。",
+    "contexts": [
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fire-life-safety",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-op-submission-strategy",
+        "stage": "construction",
+        "coverage": "reading"
+      },
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "planned"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "construction",
+        "coverage": "planned"
+      }
+    ]
+  }
+]

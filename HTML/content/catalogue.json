@@ -1,0 +1,723 @@
+{
+  "groups": [
+    {
+      "id": "foundations-and-design",
+      "title": "建筑入门与方案设计"
+    },
+    {
+      "id": "land-and-existing-buildings",
+      "title": "土地、规划与既有建筑"
+    },
+    {
+      "id": "codes-and-performance",
+      "title": "建筑规范、技术与性能"
+    },
+    {
+      "id": "approvals-and-closeout",
+      "title": "报批、消防与竣工验收"
+    },
+    {
+      "id": "documentation-and-delivery",
+      "title": "出图、施工与交付"
+    },
+    {
+      "id": "calculations-and-practice",
+      "title": "计算、采购与执业管理"
+    }
+  ],
+  "topics": [
+    {
+      "id": "cn-architect-foundations",
+      "group_id": "foundations-and-design",
+      "title": "建筑实务入门",
+      "question": "初次看建筑项目，该从哪里开始？",
+      "overview": "从项目阶段、常见角色和规范层级认识建筑工作。",
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§4–§5"
+        }
+      ]
+    },
+    {
+      "id": "cn-design-theory",
+      "group_id": "foundations-and-design",
+      "title": "设计理论",
+      "question": "怎样解释一个设计为什么适合这里？",
+      "overview": "从场地、使用体验和设计思路理解设计取舍。",
+      "related_taught_topic_id": "cn-spatial-planning"
+    },
+    {
+      "id": "cn-building-programming",
+      "group_id": "foundations-and-design",
+      "title": "功能与面积需求",
+      "question": "一栋楼需要哪些房间，各要多大？",
+      "overview": "把任务书中的人数、功能、面积和相邻关系整理成可讨论的需求。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-building-typology",
+      "group_id": "foundations-and-design",
+      "title": "建筑类型",
+      "question": "住宅、办公楼和综合体为什么布局不同？",
+      "overview": "从用途、人流和空间组织理解常见建筑类型。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-concept-design",
+      "group_id": "foundations-and-design",
+      "title": "方案设计与体量",
+      "question": "怎样从地块和功能推到初步布局？",
+      "overview": "比较体量、平面和核心筒，理解不同布局的取舍。",
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5A、§5D"
+        }
+      ]
+    },
+    {
+      "id": "cn-spatial-planning",
+      "group_id": "land-and-existing-buildings",
+      "title": "空间规划与地块指标",
+      "question": "一块地的红线和规划指标从哪里来？",
+      "overview": "认识控规、出让条件、红线、容积率和日照分析。",
+      "related_topic_ids": [
+        "cn-building-codes",
+        "cn-daylighting-design",
+        "cn-lease-compliance"
+      ],
+      "aliases": [
+        "控规",
+        "容积率",
+        "FAR"
+      ],
+      "citations": [
+        {
+          "source_id": "spatial-planning",
+          "locator": "§1–§3"
+        }
+      ]
+    },
+    {
+      "id": "cn-lease-compliance",
+      "group_id": "land-and-existing-buildings",
+      "title": "土地使用与出让条件",
+      "question": "用地用途和项目条件写在哪里？",
+      "overview": "查看用地文件和出让条件，找出对项目的约束。",
+      "related_taught_topic_id": "cn-spatial-planning"
+    },
+    {
+      "id": "cn-heritage-conservation",
+      "group_id": "land-and-existing-buildings",
+      "title": "历史建筑与保护",
+      "question": "改造历史建筑时要先核对什么？",
+      "overview": "识别保护对象、保护范围及可能需要的沟通和审批。",
+      "related_taught_topic_id": "cn-spatial-planning"
+    },
+    {
+      "id": "cn-alterations-additions",
+      "group_id": "land-and-existing-buildings",
+      "title": "改造、扩建与装修",
+      "question": "在既有建筑上动工前要了解什么？",
+      "overview": "从现状资料、使用变化和施工范围判断要查的程序。",
+      "related_taught_topic_id": "cn-construction-documentation"
+    },
+    {
+      "id": "cn-minor-works",
+      "group_id": "land-and-existing-buildings",
+      "title": "小型工程",
+      "question": "工程规模较小，会走怎样的手续？",
+      "overview": "按当地适用范围了解简化程序和常规许可的选用条件。",
+      "related_taught_topic_id": "cn-construction-documentation"
+    },
+    {
+      "id": "cn-unauthorised-building-works",
+      "group_id": "land-and-existing-buildings",
+      "title": "违法建设与整改",
+      "question": "发现实际建成与批准图不一致怎么办？",
+      "overview": "查实批准文件和现场情况，整理差异并跟进整改。",
+      "related_taught_topic_id": "cn-site-supervision"
+    },
+    {
+      "id": "cn-building-codes",
+      "group_id": "codes-and-performance",
+      "title": "建筑规范与面积",
+      "question": "建筑面积和计容面积分别表示什么？",
+      "overview": "认识规范适用层级，并区分建筑面积测量与地方计容。",
+      "related_topic_ids": [
+        "cn-spatial-planning",
+        "cn-architect-calculator",
+        "cn-fire-life-safety"
+      ],
+      "aliases": [
+        "计容",
+        "建筑面积",
+        "building codes"
+      ],
+      "citations": [
+        {
+          "source_id": "building-codes",
+          "locator": "§1、§4"
+        }
+      ]
+    },
+    {
+      "id": "cn-fire-life-safety",
+      "group_id": "codes-and-performance",
+      "title": "建筑防火与疏散",
+      "question": "发生火灾时，建筑怎样帮助人员撤离？",
+      "overview": "查看疏散、防火分区和消防设施如何配合。",
+      "aliases": ["GB 55037", "建筑防火通用规范"],
+      "related_topic_ids": [
+        "cn-fire-acceptance-closeout",
+        "cn-building-services"
+      ],
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5A C.5、C.7；§7"
+        },
+        {
+          "source_id": "gb55037",
+          "locator": "住建部发布公告及所附规范"
+        }
+      ]
+    },
+    {
+      "id": "cn-accessibility-design",
+      "group_id": "codes-and-performance",
+      "title": "无障碍设计",
+      "question": "如何让不同使用者到达并使用建筑？",
+      "overview": "沿着入口、通行路线、电梯和卫生间检查使用障碍。",
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5D、§7"
+        }
+      ]
+    },
+    {
+      "id": "cn-building-sustainability",
+      "group_id": "codes-and-performance",
+      "title": "节能与绿色建筑",
+      "question": "建筑节能和绿色建筑评价各看什么？",
+      "overview": "了解节能要求、绿色建筑评价及当地政策。",
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5A C.9、§7"
+        }
+      ]
+    },
+    {
+      "id": "cn-building-envelope",
+      "group_id": "codes-and-performance",
+      "title": "外围护、幕墙与防水",
+      "question": "建筑外墙和屋面要解决哪些问题？",
+      "overview": "从隔热、防水、耐候和防火理解外围护构造。",
+      "citations": [
+        {"source_id": "gb55030", "locator": "住建部发布公告及所附规范"},
+        {"source_id": "atlas-index", "locator": "平屋面、地下防水条目"}
+      ]
+    },
+    {
+      "id": "cn-daylighting-design",
+      "group_id": "codes-and-performance",
+      "title": "室内采光与遮阳",
+      "question": "白天室内的天然光怎样评估？",
+      "overview": "从窗户、室内进深、遮挡和眩光了解采光。",
+      "related_topic_ids": [
+        "cn-spatial-planning",
+        "cn-building-envelope"
+      ],
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5D"
+        }
+      ]
+    },
+    {
+      "id": "cn-acoustic-design",
+      "group_id": "codes-and-performance",
+      "title": "建筑声环境",
+      "question": "怎样减少相邻房间听到的声音？",
+      "overview": "理解隔声、吸声和设备噪声在建筑中的作用。",
+      "related_taught_topic_id": "cn-daylighting-design"
+    },
+    {
+      "id": "cn-structural-systems",
+      "group_id": "codes-and-performance",
+      "title": "结构体系",
+      "question": "建筑的重量怎样传到地面？",
+      "overview": "从楼板、梁柱和基础理解荷载传递及结构协调。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-building-services",
+      "group_id": "codes-and-performance",
+      "title": "建筑机电系统",
+      "question": "通风、给排水和供电藏在哪里？",
+      "overview": "了解设备机房、竖井与管线如何占用和组织空间。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-material-selection",
+      "group_id": "codes-and-performance",
+      "title": "建筑材料选用",
+      "question": "选材料时除了外观还要看什么？",
+      "overview": "比较耐久性、防火性能、维护及适用位置。",
+      "related_taught_topic_id": "cn-building-codes"
+    },
+    {
+      "id": "cn-mic-dfma",
+      "group_id": "codes-and-performance",
+      "title": "装配式与模块化",
+      "question": "哪些部件可以在工厂先做好？",
+      "overview": "认识预制构件、模块、运输和现场装配之间的联系。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-consent-scheduling",
+      "group_id": "approvals-and-closeout",
+      "title": "报批与许可安排",
+      "question": "哪些手续互相依赖，哪些可以同时准备？",
+      "overview": "按阶段梳理规划报批、审图、消防审查和施工许可。",
+      "citations": [
+        {
+          "source_id": "approval-scheduling",
+          "locator": "§1–§3"
+        }
+      ]
+    },
+    {
+      "id": "cn-fire-acceptance-closeout",
+      "group_id": "approvals-and-closeout",
+      "title": "消防验收与备案",
+      "question": "消防验收、备案抽查和开业前检查各在何时适用？",
+      "overview": "按工程分类和场所性质找出分别需要核对的程序和证据。",
+      "related_topic_ids": [
+        "cn-fire-life-safety",
+        "cn-op-submission-strategy",
+        "cn-certificate-of-compliance",
+        "cn-practical-completion-snagging"
+      ],
+      "aliases": [
+        "cn-fsd-licensing-compliance",
+        "消防备案",
+        "fire acceptance"
+      ],
+      "citations": [
+        {
+          "source_id": "fire-closeout",
+          "locator": "§2–§3"
+        }
+      ]
+    },
+    {
+      "id": "cn-op-submission-strategy",
+      "group_id": "approvals-and-closeout",
+      "title": "竣工联合验收与备案",
+      "question": "竣工时为什么要准备多种记录？",
+      "overview": "梳理竣工图、检测报告、现场记录和联合验收的证据关系。",
+      "related_topic_ids": [
+        "cn-fire-acceptance-closeout",
+        "cn-certificate-of-compliance",
+        "cn-practical-completion-snagging"
+      ],
+      "citations": [
+        {
+          "source_id": "joint-acceptance",
+          "locator": "§2–§4"
+        }
+      ]
+    },
+    {
+      "id": "cn-certificate-of-compliance",
+      "group_id": "approvals-and-closeout",
+      "title": "规划核实与土地条件收尾",
+      "question": "建成后怎样核对当初的规划和用地条件？",
+      "overview": "把规划文件、用地条件、竣工测绘和现场证据对起来。",
+      "citations": [
+        {
+          "source_id": "planning-closeout",
+          "locator": "§2–§4"
+        }
+      ]
+    },
+    {
+      "id": "cn-construction-documentation",
+      "group_id": "documentation-and-delivery",
+      "title": "施工图与审查记录",
+      "question": "施工图要说明什么，审图意见怎样跟进？",
+      "overview": "把图纸、专篇和回复记录串成可追溯的文件链。",
+      "related_topic_ids": [
+        "cn-consent-scheduling",
+        "cn-deliverables-workstages",
+        "cn-site-supervision"
+      ],
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5、§5D"
+        }
+      ]
+    },
+    {
+      "id": "cn-plan-of-work",
+      "group_id": "documentation-and-delivery",
+      "title": "项目阶段与阶段决策",
+      "question": "从方案到竣工，每一步该确认什么？",
+      "overview": "按项目阶段看目标、关键决定和所需证据。",
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§2、§4–§5"
+        }
+      ]
+    },
+    {
+      "id": "cn-deliverables-workstages",
+      "group_id": "documentation-and-delivery",
+      "title": "阶段成果与签发",
+      "question": "不同阶段要向谁交付哪些文件？",
+      "overview": "按阶段整理成果目录、签发记录和责任分工。",
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5C、§5D"
+        }
+      ]
+    },
+    {
+      "id": "cn-site-establishment",
+      "group_id": "documentation-and-delivery",
+      "title": "开工准备与临时设施",
+      "question": "开工前，工地要具备哪些条件？",
+      "overview": "理解临水、临电、道路、围挡和既有管线的准备工作。",
+      "related_taught_topic_id": "cn-construction-documentation"
+    },
+    {
+      "id": "cn-construction-programme",
+      "group_id": "documentation-and-delivery",
+      "title": "施工计划与工序",
+      "question": "为什么有些工程可以穿插施工？",
+      "overview": "按工序、前置条件和检查点理解施工进度安排。",
+      "related_taught_topic_id": "cn-site-supervision"
+    },
+    {
+      "id": "cn-site-supervision",
+      "group_id": "documentation-and-delivery",
+      "title": "施工配合与现场记录",
+      "question": "现场出现疑问时，怎样把决定记录下来？",
+      "overview": "了解设计答复、现场记录和变更跟进如何衔接。",
+      "related_topic_ids": [
+        "cn-construction-documentation",
+        "cn-construction-programme",
+        "cn-practical-completion-snagging"
+      ],
+      "citations": [
+        {
+          "source_id": "site-supervision",
+          "locator": "§1–§3"
+        }
+      ]
+    },
+    {
+      "id": "cn-construction-health-safety",
+      "group_id": "documentation-and-delivery",
+      "title": "施工健康与安全",
+      "question": "哪些施工风险需要专门管理？",
+      "overview": "认识危大工程、专项方案及现场安全分工。",
+      "related_taught_topic_id": "cn-site-supervision"
+    },
+    {
+      "id": "cn-traffic-coordination",
+      "group_id": "documentation-and-delivery",
+      "title": "交通影响与施工交通",
+      "question": "建筑项目怎样影响周边道路？",
+      "overview": "区分规划阶段的交通影响和施工期间的临时交通安排。",
+      "related_taught_topic_id": "cn-spatial-planning"
+    },
+    {
+      "id": "cn-telecom-coordination",
+      "group_id": "documentation-and-delivery",
+      "title": "通信设施与管线协调",
+      "question": "开挖前怎样处理既有通信管线？",
+      "overview": "把既有管线保护、改迁和室内通信空间纳入协调。",
+      "related_taught_topic_id": "cn-site-supervision"
+    },
+    {
+      "id": "cn-practical-completion-snagging",
+      "group_id": "documentation-and-delivery",
+      "title": "合同移交与缺陷处理",
+      "question": "移交后发现遗留问题，谁负责跟进？",
+      "overview": "用缺陷清单、负责人和期限跟踪合同移交后的处理。",
+      "citations": [
+        {
+          "source_id": "contractual-handover",
+          "locator": "§1–§3、§6"
+        }
+      ]
+    },
+    {
+      "id": "cn-architect-calculator",
+      "group_id": "calculations-and-practice",
+      "title": "建筑计算与初步核对",
+      "question": "面积汇总和疏散估算能说明什么？",
+      "overview": "看懂计算输入、假设和使用范围。",
+      "citations": [
+        {
+          "source_id": "master",
+          "locator": "§5A C.3、C.5；§9"
+        }
+      ]
+    },
+    {
+      "id": "cn-procurement-strategy",
+      "group_id": "calculations-and-practice",
+      "title": "工程采购路径",
+      "question": "传统招标与工程总承包的分工有何不同？",
+      "overview": "从设计成熟度、责任和风险理解常见采购路线。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-tender-contract-administration",
+      "group_id": "calculations-and-practice",
+      "title": "招标、合同与变更",
+      "question": "一次变更怎样形成可以追溯的合同记录？",
+      "overview": "了解招标文件、变更、签证、索赔资料和结算之间的关系。",
+      "related_taught_topic_id": "cn-site-supervision"
+    },
+    {
+      "id": "cn-cost-consultancy",
+      "group_id": "calculations-and-practice",
+      "title": "工程造价",
+      "question": "概算、清单和结算各在什么时候用？",
+      "overview": "按项目阶段认识造价文件和建筑设计的接口。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-project-management",
+      "group_id": "calculations-and-practice",
+      "title": "项目管理",
+      "question": "如何同时跟进进度、预算和风险？",
+      "overview": "认识工作计划、风险登记和项目汇报。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-fee-proposal-strategy",
+      "group_id": "calculations-and-practice",
+      "title": "设计收费与服务范围",
+      "question": "怎样看清设计报价包含哪些服务？",
+      "overview": "从服务范围、阶段成果和额外服务理解设计费提案。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-cashflow-debt-recovery",
+      "group_id": "calculations-and-practice",
+      "title": "现金流与回款",
+      "question": "完成一个阶段后，怎样跟进付款？",
+      "overview": "按合同节点整理账单、回款记录和欠款跟进。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-project-resource-levelling",
+      "group_id": "calculations-and-practice",
+      "title": "人力和资源安排",
+      "question": "多个项目同时进入出图阶段怎么办？",
+      "overview": "比较人力需求、工作量和阶段交付峰值。",
+      "related_taught_topic_id": "cn-plan-of-work"
+    },
+    {
+      "id": "cn-professional-indemnity",
+      "group_id": "calculations-and-practice",
+      "title": "职业责任与保险",
+      "question": "为什么设计服务要明确责任和保险范围？",
+      "overview": "认识职责分工、项目风险和保险条款需要核对的信息。",
+      "related_taught_topic_id": "cn-site-supervision"
+    }
+  ],
+  "stages": [
+    {
+      "id": "scheme",
+      "title": "方案设计",
+      "overview": "用地块条件与使用需求比较不同的建筑方案。",
+      "people": [
+        "建设单位",
+        "设计团队",
+        "自然资源或规划主管部门（按程序）"
+      ],
+      "evidence": [
+        "用地红线和地块规划条件",
+        "方案总平面和指标表",
+        "初步消防策略"
+      ],
+      "dependencies": [
+        "先核对用地条件及方案涉及的报批要求。"
+      ],
+      "next_step": "落实方案阶段已确认的条件，再深化系统与造价。",
+      "topic_ids": [
+        "cn-spatial-planning",
+        "cn-building-codes",
+        "cn-concept-design"
+      ],
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§2 方案设计"
+        },
+        {
+          "source_id": "spatial-planning",
+          "locator": "§2–§3"
+        }
+      ]
+    },
+    {
+      "id": "preliminary",
+      "title": "初步设计",
+      "overview": "把方案深化到可以比较技术路线、专业接口和概算的程度。",
+      "people": [
+        "建设单位",
+        "设计项目负责人",
+        "建筑、结构、机电专业负责人"
+      ],
+      "evidence": [
+        "系统方案",
+        "各专业协调资料",
+        "概算与阶段成果"
+      ],
+      "dependencies": [
+        "依项目与当地要求核对是否需要初设审查。"
+      ],
+      "next_step": "确定设计基础和专业接口，进入施工图设计。",
+      "topic_ids": [
+        "cn-plan-of-work",
+        "cn-deliverables-workstages",
+        "cn-building-services"
+      ],
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§2、§4–§5"
+        }
+      ]
+    },
+    {
+      "id": "drawings",
+      "title": "施工图设计",
+      "overview": "把设计决定落实到图纸和说明中，并记录适用的审查意见及回复。",
+      "people": [
+        "设计团队",
+        "施工图审查机构（按适用要求）",
+        "有职责的行政主管部门"
+      ],
+      "evidence": [
+        "施工图及专篇",
+        "适用的审图意见、回复和结果",
+        "施工许可相关资料"
+      ],
+      "dependencies": [
+        "检查适用的施工图审查、特殊建设工程消防设计审查及施工许可要求。",
+        "可并行准备哪些材料取决于当地程序和项目条件。"
+      ],
+      "next_step": "核对适用的许可和开工条件，进入现场施工与设计配合。",
+      "topic_ids": [
+        "cn-construction-documentation",
+        "cn-consent-scheduling",
+        "cn-fire-life-safety"
+      ],
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§2、§4"
+        },
+        {
+          "source_id": "approval-scheduling",
+          "locator": "§1–§3"
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "title": "施工配合",
+      "overview": "答复现场问题，记录设计变更并保留检查和质量证据。",
+      "people": [
+        "建设单位",
+        "设计团队",
+        "施工单位",
+        "监理单位"
+      ],
+      "evidence": [
+        "设计答复及变更记录",
+        "现场检查记录",
+        "竣工图和检测记录"
+      ],
+      "dependencies": [
+        "现场变更涉及已批准内容时，核对是否需要重新办理审查或批准。"
+      ],
+      "next_step": "将实际建成情况与批准资料核对，整理竣工验收证据。",
+      "topic_ids": [
+        "cn-site-supervision",
+        "cn-construction-programme",
+        "cn-construction-documentation"
+      ],
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§2 施工配合"
+        },
+        {
+          "source_id": "site-supervision",
+          "locator": "§1–§3"
+        }
+      ]
+    },
+    {
+      "id": "completion",
+      "title": "竣工联合验收/备案",
+      "overview": "按适用路径组织竣工证据，跟进消防、规划、联合验收和合同移交。",
+      "people": [
+        "建设单位及参建各方",
+        "有职责的建设工程消防设计审查验收主管部门",
+        "规划及联合验收相关部门（按当地程序）"
+      ],
+      "evidence": [
+        "竣工图和检测记录",
+        "适用的消防验收意见或备案与抽查记录",
+        "规划核实或联合验收材料",
+        "合同移交与缺陷清单"
+      ],
+      "dependencies": [
+        "按工程分类确定消防路径。",
+        "另行核对是否适用公众聚集场所投入使用、营业前消防安全检查。"
+      ],
+      "next_step": "确认适用的手续和证据状态，按项目要求办理移交并跟进缺陷。",
+      "topic_ids": [
+        "cn-fire-acceptance-closeout",
+        "cn-op-submission-strategy",
+        "cn-certificate-of-compliance",
+        "cn-practical-completion-snagging"
+      ],
+      "citations": [
+        {
+          "source_id": "stage-planning",
+          "locator": "§2 竣工验收"
+        },
+        {
+          "source_id": "fire-provisions",
+          "locator": "第27–32条、第34–40条"
+        },
+        {
+          "source_id": "fire-law",
+          "locator": "第15条"
+        },
+        {
+          "source_id": "joint-acceptance",
+          "locator": "§2–§4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+[
+  {
+    "id": "planning-indicators",
+    "title": "看懂地块指标",
+    "summary": "在同一宗虚构地块上比较两种体量方案，看看面积如何变成三个规划指标。",
+    "note": "地块和面积均为教学假设。计容面积和绿地面积已按题设给定，实际项目须查当地口径、控规和地块条件。",
+    "site_area": 2000,
+    "presets": [
+      {
+        "id": "a",
+        "title": "方案 A",
+        "footprint": 600,
+        "counted_area": 2400,
+        "green_area": 700
+      },
+      {
+        "id": "b",
+        "title": "方案 B",
+        "footprint": 700,
+        "counted_area": 3500,
+        "green_area": 600
+      }
+    ],
+    "nodes": [
+      {
+        "id": "land",
+        "title": "用地红线",
+        "summary": "用地红线圈出本题的地块范围。两种方案都以同一宗 2,000 m² 的用地为分母。读实际图纸时，先核对批准的地块范围和用地面积。",
+        "topic_id": "cn-spatial-planning",
+        "citations": [
+          {
+            "source_id": "spatial-planning",
+            "locator": "§2 红线与指标、§6 所需资料"
+          },
+          {
+            "source_id": "planning-formulas",
+            "locator": "§5 指标公式"
+          }
+        ],
+        "lesson_id": "building-area-and-far"
+      },
+      {
+        "id": "footprint",
+        "title": "建筑基底面积",
+        "summary": "从平面看建筑在地面占了多少。题设基底面积是 A 方案 600 m²、B 方案 700 m²。用这项面积除以用地面积，得到示例建筑密度。",
+        "topic_id": "cn-spatial-planning",
+        "citations": [
+          {
+            "source_id": "spatial-planning",
+            "locator": "§2 红线与指标"
+          },
+          {
+            "source_id": "planning-formulas",
+            "locator": "§5 建筑密度公式"
+          }
+        ],
+        "lesson_id": "building-area-and-far"
+      },
+      {
+        "id": "counted-area",
+        "title": "计容建筑面积",
+        "summary": "把题设认定计容的各层面积加起来。A 方案 2,400 m²、B 方案 3,500 m²。用计容面积除以用地面积，得到示例容积率。实际项目的计容范围须核对当地口径。",
+        "topic_id": "cn-building-codes",
+        "citations": [
+          {
+            "source_id": "building-codes",
+            "locator": "§4 建筑面积"
+          },
+          {
+            "source_id": "planning-formulas",
+            "locator": "§5 容积率公式"
+          }
+        ],
+        "lesson_id": "building-area-and-far"
+      },
+      {
+        "id": "green-area",
+        "title": "计入绿地的面积",
+        "summary": "只用题设认定可计入的绿地面积。A 方案 700 m²、B 方案 600 m²。用这项面积除以用地面积，得到示例绿地率。实际哪些绿地可计入，须核对当地定义和地块条件。",
+        "topic_id": "cn-spatial-planning",
+        "citations": [
+          {
+            "source_id": "spatial-planning",
+            "locator": "§1–§2 控规与规划指标"
+          },
+          {
+            "source_id": "planning-formulas",
+            "locator": "§5 绿地率公式"
+          }
+        ],
+        "lesson_id": "building-area-and-far"
+      }
+    ]
+  },
+  {
+    "id": "reading-standards",
+    "title": "规范和文件怎么读",
+    "summary": "认清文件各自回答的问题，再找适用的条文、图纸或项目条件。",
+    "note": "图中按用途归组。判断适用性时核对强制要求、文件范围、版次及落实到项目的条件。",
+    "groups": [
+      {
+        "title": "全国规范",
+        "node_ids": [
+          "mandatory-code",
+          "supporting-standard"
+        ]
+      },
+      {
+        "title": "地方和项目",
+        "node_ids": [
+          "local-supplement",
+          "project-record"
+        ]
+      },
+      {
+        "title": "构造参考",
+        "node_ids": [
+          "detail-atlas"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "mandatory-code",
+        "title": "强制性通用规范",
+        "summary": "强制性通用规范给出须执行的工程建设要求。以建筑防火为例，先核对 GB 55037 的适用条文；配套标准与其不一致时按通用规范处理。",
+        "topic_id": "cn-fire-life-safety",
+        "citations": [
+          {
+            "source_id": "gb55037",
+            "locator": "住建部发布公告及所附规范"
+          }
+        ]
+      },
+      {
+        "id": "supporting-standard",
+        "title": "配套标准",
+        "summary": "专项标准能提供某一技术问题的计算或设计方法。建筑面积可先查相关测量标准及适用的强制性规定；当地规则和地块条件另行决定规划计容口径。",
+        "topic_id": "cn-building-codes",
+        "citations": [
+          {
+            "source_id": "gb50353-digest",
+            "locator": "Regulatory Overview、Critical Topics"
+          },
+          {
+            "source_id": "building-codes",
+            "locator": "§1、§4"
+          }
+        ],
+        "lesson_id": "building-area-and-far"
+      },
+      {
+        "id": "local-supplement",
+        "title": "地方补充规定",
+        "summary": "地方规定可能说明本地的计容方法或报审要求。地点尚不明确时，可以先了解国家层面的规则，然后列出待核对的当地资料。",
+        "topic_id": "cn-spatial-planning",
+        "citations": [
+          {
+            "source_id": "spatial-planning",
+            "locator": "§1、§6"
+          },
+          {
+            "source_id": "building-codes",
+            "locator": "§1、§4"
+          }
+        ],
+        "lesson_id": "building-area-and-far"
+      },
+      {
+        "id": "project-record",
+        "title": "项目文件",
+        "summary": "控规、地块规划条件、出让条件和批准图纸各有用途。拿到地块指标时，先记录对应文件、版本和适用地块，再和方案指标表逐项对照。",
+        "topic_id": "cn-spatial-planning",
+        "citations": [
+          {
+            "source_id": "spatial-planning",
+            "locator": "§1 控规和出让条件、§4 规划资料"
+          }
+        ]
+      },
+      {
+        "id": "detail-atlas",
+        "title": "图集 · 防水节点示例",
+        "summary": "以屋面女儿墙为例，构造图可帮助理解防水层在墙脚的转折与收头。要判定适用要求，先看防水规范，再核对拟选图集的版次、适用构造和项目条件。图中示意仅说明节点用途。",
+        "topic_id": "cn-building-envelope",
+        "citations": [
+          {
+            "source_id": "atlas-index",
+            "locator": "图集用途、平屋面条目"
+          },
+          {
+            "source_id": "gb55030",
+            "locator": "住建部发布公告及所附规范"
+          }
+        ],
+        "detail_example": true
+      }
+    ]
+  },
+  {
+    "id": "project-lifecycle",
+    "title": "项目从方案到竣工",
+    "summary": "沿设计与施工主线阅读五个阶段，再看审查、许可和可并行的准备事项。",
+    "note": "这是国家层面的教学路径。项目类别、所在地和审批安排会影响具体关口及并行方式。",
+    "groups": [
+      {
+        "title": "设计与现场",
+        "node_ids": [
+          "scheme",
+          "preliminary",
+          "drawings",
+          "construction",
+          "completion"
+        ]
+      },
+      {
+        "title": "审查与开工",
+        "node_ids": [
+          "drawing-review",
+          "fire-design-review",
+          "construction-permit"
+        ]
+      },
+      {
+        "title": "可并行准备",
+        "node_ids": [
+          "parallel-preparation"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "scheme",
+        "title": "方案设计",
+        "summary": "确认地块条件，比较功能、体量和关键规划指标，形成待深化的方案。",
+        "topic_id": "cn-plan-of-work",
+        "citations": [
+          {
+            "source_id": "stage-planning",
+            "locator": "§2 方案设计、§4 阶段关口"
+          }
+        ],
+        "stage_id": "scheme"
+      },
+      {
+        "id": "preliminary",
+        "title": "初步设计",
+        "summary": "选定专业系统和协调接口，同时检查概算与已确认的方案条件。",
+        "topic_id": "cn-plan-of-work",
+        "citations": [
+          {
+            "source_id": "stage-planning",
+            "locator": "§2 初步设计、§4 阶段关口"
+          }
+        ],
+        "stage_id": "preliminary"
+      },
+      {
+        "id": "drawings",
+        "title": "施工图设计",
+        "summary": "把各专业设计落实到可审查的施工图和说明，记录并回复适用的意见。",
+        "topic_id": "cn-construction-documentation",
+        "citations": [
+          {
+            "source_id": "stage-planning",
+            "locator": "§2 施工图设计"
+          }
+        ],
+        "stage_id": "drawings"
+      },
+      {
+        "id": "construction",
+        "title": "施工配合",
+        "summary": "施工过程中跟进变更、现场问题和验收证据，核对已批准文件。",
+        "topic_id": "cn-site-supervision",
+        "citations": [
+          {
+            "source_id": "stage-planning",
+            "locator": "§2 施工配合"
+          }
+        ],
+        "stage_id": "construction"
+      },
+      {
+        "id": "completion",
+        "title": "竣工联合验收/备案",
+        "summary": "在适用的程序中核对竣工图、检测记录、消防和规划资料，再跟进各项办结和移交。",
+        "topic_id": "cn-op-submission-strategy",
+        "citations": [
+          {
+            "source_id": "stage-planning",
+            "locator": "§2 竣工验收"
+          }
+        ],
+        "stage_id": "completion"
+      },
+      {
+        "id": "drawing-review",
+        "title": "施工图审查（适用时）",
+        "summary": "核对当地适用的施工图审查范围，及时记录、回复意见并取得所需结果。",
+        "topic_id": "cn-consent-scheduling",
+        "citations": [
+          {
+            "source_id": "approval-scheduling",
+            "locator": "§1–§2"
+          }
+        ],
+        "people": [
+          "建设单位",
+          "设计团队",
+          "适用的施工图审查机构"
+        ],
+        "evidence": [
+          "施工图及专篇",
+          "意见回复及适用的审查结果"
+        ],
+        "next_step": "把审查结果和其他适用材料一起纳入开工条件核对。"
+      },
+      {
+        "id": "fire-design-review",
+        "title": "消防设计审查（特殊建设工程）",
+        "summary": "按工程类别确认消防设计审查路径。实行施工图设计文件联合审查时，核对消防设计技术审查如何纳入。",
+        "topic_id": "cn-consent-scheduling",
+        "citations": [
+          {
+            "source_id": "fire-provisions",
+            "locator": "第14–16条、第25条"
+          },
+          {
+            "source_id": "approval-scheduling",
+            "locator": "§1–§2"
+          }
+        ],
+        "people": [
+          "建设单位",
+          "设计单位",
+          "有职责的消防设计审查验收主管部门"
+        ],
+        "evidence": [
+          "消防设计文件",
+          "适用的消防设计审查意见"
+        ],
+        "next_step": "在施工前核对审查结果与施工许可条件。"
+      },
+      {
+        "id": "construction-permit",
+        "title": "施工许可",
+        "summary": "把规划、审查等适用材料对照当地施工许可清单。核对许可和其他开工条件后再组织现场工作。",
+        "topic_id": "cn-consent-scheduling",
+        "citations": [
+          {
+            "source_id": "approval-scheduling",
+            "locator": "§1 法定流程、§2 施工许可前置条件"
+          }
+        ],
+        "people": [
+          "建设单位",
+          "施工许可主管部门"
+        ],
+        "evidence": [
+          "适用的规划文件及审查结果",
+          "当地清单要求的开工准备记录"
+        ],
+        "next_step": "确认已取得适用许可，并按当地要求完成开工条件检查。"
+      },
+      {
+        "id": "parallel-preparation",
+        "title": "招标准备与审查协调",
+        "summary": "编制招标资料可以与部分审查准备同步安排，具体取决于当地程序和项目组织。将仍待审查确认的资料在文件中标明。",
+        "topic_id": "cn-consent-scheduling",
+        "citations": [
+          {
+            "source_id": "approval-scheduling",
+            "locator": "§3 并行工作、§4.1 计划节点"
+          }
+        ],
+        "people": [
+          "建设单位",
+          "设计团队",
+          "招标或采购人员"
+        ],
+        "evidence": [
+          "招标资料及版本标识",
+          "审查进度和未决事项清单"
+        ],
+        "next_step": "对照审查结果更新招标或施工文件，保留批准和发放记录。"
+      }
+    ]
+  },
+  {
+    "id": "completion-and-handover",
+    "title": "竣工、消防与移交",
+    "summary": "把消防、规划与合同文件放在各自的处理路径里，认清每份记录能说明什么。",
+    "note": "以下路径按工程分类、场所性质和当地流程适用。图中的各行可同时存在，跨行排列不代表办理先后。",
+    "groups": [
+      {
+        "title": "特殊建设工程",
+        "node_ids": [
+          "special-design-review",
+          "special-acceptance"
+        ]
+      },
+      {
+        "title": "适用的其他建设工程",
+        "node_ids": [
+          "filing-spot-check"
+        ]
+      },
+      {
+        "title": "公众聚集场所（适用时另办）",
+        "node_ids": [
+          "opening-check"
+        ]
+      },
+      {
+        "title": "规划与联合验收",
+        "node_ids": [
+          "planning-verification",
+          "joint-acceptance"
+        ]
+      },
+      {
+        "title": "合同与交接",
+        "node_ids": [
+          "contract-handover",
+          "defects"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "special-design-review",
+        "title": "消防设计审查",
+        "summary": "这是特殊建设工程的施工前关口。竣工准备时要找回经审查的消防设计文件和审查意见，供核对实际建成情况。",
+        "topic_id": "cn-fire-acceptance-closeout",
+        "citations": [
+          {
+            "source_id": "fire-provisions",
+            "locator": "第14–16条、第31条"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "special-acceptance",
+        "title": "消防验收",
+        "summary": "对于依法须申请消防验收的特殊建设工程，建设单位在竣工验收后申请建设工程消防验收。调试记录可作为证据的一部分，使用前须核对消防验收结果。",
+        "topic_id": "cn-fire-acceptance-closeout",
+        "citations": [
+          {
+            "source_id": "fire-provisions",
+            "locator": "第27–31条"
+          },
+          {
+            "source_id": "fire-closeout",
+            "locator": "§3 竣工消防证据"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "filing-spot-check",
+        "title": "消防备案与抽查",
+        "summary": "适用的其他建设工程按规定办理消防备案并接受抽查。保留备案凭证并核对是否抽中和检查结果；抽查不合格须停止使用并按要求整改、复查。",
+        "topic_id": "cn-fire-acceptance-closeout",
+        "citations": [
+          {
+            "source_id": "fire-provisions",
+            "locator": "第34–40条"
+          },
+          {
+            "source_id": "fire-law",
+            "locator": "第13条"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "opening-check",
+        "title": "投入使用、营业前消防安全检查",
+        "summary": "场所符合公众聚集场所适用条件时，还要核对由消防救援机构办理的投入使用、营业前消防安全检查。确定路径时同时记录工程分类与场所性质。",
+        "topic_id": "cn-fire-acceptance-closeout",
+        "citations": [
+          {
+            "source_id": "fire-law",
+            "locator": "第15条"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "planning-verification",
+        "title": "规划核实",
+        "summary": "将实际建成情况、竣工测绘和批准的规划文件对应起来。适用的土地条件可以单列核对，并按当地清单跟踪办理状态。",
+        "topic_id": "cn-certificate-of-compliance",
+        "citations": [
+          {
+            "source_id": "planning-closeout",
+            "locator": "§2–§4"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "joint-acceptance",
+        "title": "竣工联合验收与备案",
+        "summary": "把适用的多部门事项、提交资料和结果放在同一份跟踪表里。表中明确竣工图、检测记录和各项办理结果，便于核对还缺哪些资料。",
+        "topic_id": "cn-op-submission-strategy",
+        "citations": [
+          {
+            "source_id": "joint-acceptance",
+            "locator": "§2–§4"
+          },
+          {
+            "source_id": "fire-provisions",
+            "locator": "第32条"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "contract-handover",
+        "title": "合同移交",
+        "summary": "移交单记录交接范围、资料和责任起点。跟进钥匙交接、设备资料、保修文件及仍需处理的事项；投入使用前同时核对各项适用手续。",
+        "topic_id": "cn-practical-completion-snagging",
+        "citations": [
+          {
+            "source_id": "contractual-handover",
+            "locator": "§1–§3"
+          },
+          {
+            "source_id": "fire-law",
+            "locator": "第13条、第15条"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      },
+      {
+        "id": "defects",
+        "title": "缺陷跟进",
+        "summary": "用缺陷清单记录位置、负责人和修复期限。缺陷责任期按合同和适用要求管理，修复后记录复查和关闭情况。",
+        "topic_id": "cn-practical-completion-snagging",
+        "citations": [
+          {
+            "source_id": "contractual-handover",
+            "locator": "§4–§6"
+          }
+        ],
+        "lesson_id": "fire-acceptance-and-handover"
+      }
+    ]
+  }
+]
