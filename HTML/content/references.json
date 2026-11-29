@@ -13,7 +13,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "mainland-architect-master/subskills/cn-daylighting-design/cn-daylighting-design.md",
-      "sha256": "9aec3318fe7d29d9f0b01e04bb0b96d4d4b800639bd97f7f99b924e6e036bbb8"
+      "sha256": "c45b6f147a92d5dd1885b54e84d10ee0cd56a181e86981a4454d7d61bae608da"
     },
     {
       "id": "gb50180",
@@ -28,7 +28,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "cn_s_reference/MOHURD/summaries/GB_50180_Sunlight_CS.md",
-      "sha256": "3f4174e2af90e2ddd55b3eaae08784286ef15fc34ce419b89b470218d09ab7e8",
+      "sha256": "4597649f325b22d692e2044ad4f4ccc0a0238dc7b8c4f9283ed49e7570a29b73",
       "checked_on": "2026-11-30",
       "official_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2018/art_17339_238590.html",
       "aliases": [
@@ -49,8 +49,8 @@
       "applicability_notes": "先确认工程适用性、当地过渡文件与项目审批时间，再确定采用版本。",
       "reviewed_on": "2026-11-30",
       "visibility": "public",
-      "path": "cn_s_reference/MOHURD/summaries/GB_50180_Sunlight_CS.md",
-      "sha256": "3f4174e2af90e2ddd55b3eaae08784286ef15fc34ce419b89b470218d09ab7e8",
+      "path": "cn_s_reference/MOHURD/summaries/GB_55038_2025_Residential_CS.md",
+      "sha256": "382e057f55e4a65183fa86bd7175ca27394764eae0d85679a8c46e72b3fa417f",
       "checked_on": "2026-11-30",
       "official_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2025/art_66adac27fa2144bb86f98fe4c297efd6.html",
       "aliases": [
@@ -93,7 +93,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "mainland-architect-master/subskills/cn-deliverables-workstages/cn-deliverables-workstages.md",
-      "sha256": "b886b7c47088e2db5d2aa2adbb38aa6c71035b834f49d8c105449cfc7b3e24e2"
+      "sha256": "395a2425591ebfe91ae7473164cad6f53164883db2a8c05481969a1f6468b3cf"
     },
     {
       "id": "construction-documentation",
@@ -108,7 +108,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "mainland-architect-master/subskills/cn-construction-documentation/cn-construction-documentation.md",
-      "sha256": "66550622b059c64468f5f5e6bbf7ea2dc0f78960d4828f718d5493505b588011"
+      "sha256": "ef7f1209acac99b3a2914e39e764ebf5af2b599aa78152092ce17f3fb579d38b"
     },
     {
       "id": "drawing-review-measures",
@@ -214,7 +214,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "mainland-architect-master/SKILL.md",
-      "sha256": "db02acb3da82315768bda9e00ffad3f7e29bd7a821dc814b826edbaf8dc369fa"
+      "sha256": "d5dd41d69790de0995da47b996255ee4002ff0733b2bc33dbab27e9a166f9897"
     },
     {
       "id": "building-codes",
@@ -229,7 +229,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "mainland-architect-master/subskills/cn-building-codes/cn-building-codes.md",
-      "sha256": "88de04797896f3084b00e247e71335aa55081e433b8711357fb3909b1760544f"
+      "sha256": "0798a5c618acfc1781b3c1191cf550c77f095b5b3424ff011520e1ff386ecad9"
     },
     {
       "id": "spatial-planning",
@@ -244,7 +244,7 @@
       "reviewed_on": "2026-11-30",
       "visibility": "public",
       "path": "mainland-architect-master/subskills/cn-spatial-planning/cn-spatial-planning.md",
-      "sha256": "ca6dcc70ba403dfc37785d57f664df3f7c7f677608790adfec927d6da0e56e44"
+      "sha256": "c1bbe981731620541f2cece905d17f93f04f0486f1874648e991aa4772e35cfa"
     },
     {
       "id": "gb50353-digest",

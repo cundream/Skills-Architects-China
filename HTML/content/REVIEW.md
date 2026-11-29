@@ -21,3 +21,7 @@ Reviewed 30 November 2026. The eight lessons each use a fictional case, a worked
 - Checked the construction fire provisions for fire design changes, acceptance and filing, and the Fire Protection Law for the separate opening check. The two handover practice items distinguish project category from premises type. [Construction fire provisions](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_774791.html) · [Fire Protection Law, articles 13–15](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/t20230726_3207767.html)
 
 The worked values are arithmetic from labelled fictional inputs. There are no official numeric compliance thresholds in these lessons or practice items. Standard numbers, article locators and drawing revision labels identify documents. Local definitions, approval records and transition documents remain project inputs. Official publication links and check dates appear in the cited reference records. [Source records](references.json)
+
+## Source review after upstream update
+
+On 30 November 2026, I reviewed the source changes in `c27fac8` against the affected pilot records. The changes add reference links and move the residential code announcement and repeal notes into a dedicated digest. The pilot's existing planning, daylight, and project-stage guidance still matches those sources. The GB 55038 reference now tracks the dedicated digest. [Residential project code digest](../../cn_s_reference/MOHURD/summaries/GB_55038_2025_Residential_CS.md)
