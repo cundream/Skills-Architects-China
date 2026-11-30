@@ -573,6 +573,1378 @@
           "url": "reference/sources/fire-provisions/"
         }
       ]
+    },
+    {
+      "id": "design-for-the-site-scenario",
+      "lesson_id": "design-for-the-site",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "两个入口方案都能遮雨。一个会缩窄排队区旁的通行路径。你怎样比较？",
+      "feedback": "用同一高峰情景比较排队、公共通行和维护，再说明取舍。证据与使用者的实际任务对应，结论也可复核。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "用同一高峰情景比较排队、公共通行和维护，再说明取舍。",
+          "reason": "证据与使用者的实际任务对应，结论也可复核。"
+        },
+        {
+          "id": "assume",
+          "label": "只比较两张同角度效果图。",
+          "reason": "效果图无法回答排队是否妨碍通行。"
+        },
+        {
+          "id": "omit",
+          "label": "直接选雨棚面积较大的方案。",
+          "reason": "覆盖面积只说明一个指标，未说明人流及维护影响。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-design-theory",
+          "locator": "§1 Critical Regionalism、§3 Practice-facing design principles、§7 Precedent and critique",
+          "title": "设计理论导读",
+          "url": "reference/sources/guide-design-theory/"
+        }
+      ]
+    },
+    {
+      "id": "design-for-the-site-recall",
+      "lesson_id": "design-for-the-site",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "如何说明入口方案回应了现场条件？",
+      "feedback": "用现场观察说明使用问题，比较备选做法对通行、雨天等候和维护的影响，并写出仍需验证的条件。",
+      "citations": [
+        {
+          "source_id": "guide-design-theory",
+          "locator": "§1 Critical Regionalism、§3 Practice-facing design principles、§7 Precedent and critique",
+          "title": "设计理论导读",
+          "url": "reference/sources/guide-design-theory/"
+        }
+      ]
+    },
+    {
+      "id": "from-brief-to-room-list-scenario",
+      "lesson_id": "from-brief-to-room-list",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "两种活动填写了相同的面积，但可能同时开课。房间表怎样处理？",
+      "feedback": "先分列两项需求，核对课表和运营方式后再决定是否合并。相同面积无法证明两个活动可在同一房间有序进行。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "按面积相同直接合并。",
+          "reason": "同时使用会造成空间冲突，表内没有处理需求。"
+        },
+        {
+          "id": "omit",
+          "label": "先按面积表合计直接填写报批建筑面积。",
+          "reason": "房间使用面积的汇总需要与建筑面积口径区分。"
+        },
+        {
+          "id": "verify",
+          "label": "先分列两项需求，核对课表和运营方式后再决定是否合并。",
+          "reason": "相同面积无法证明两个活动可在同一房间有序进行。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-building-programming",
+          "locator": "§1 Programming Framework、§2 Area Allocation Method、§5 Adjacency, room data, and site capacity",
+          "title": "功能与面积需求导读",
+          "url": "reference/sources/guide-building-programming/"
+        }
+      ]
+    },
+    {
+      "id": "from-brief-to-room-list-recall",
+      "lesson_id": "from-brief-to-room-list",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "判断两项活动能否共用房间要查什么？",
+      "feedback": "查使用时段是否重叠，核对人数、布置、设备、收储、出入口和管理权限，再确认是否真的可以共用。",
+      "citations": [
+        {
+          "source_id": "guide-building-programming",
+          "locator": "§1 Programming Framework、§2 Area Allocation Method、§5 Adjacency, room data, and site capacity",
+          "title": "功能与面积需求导读",
+          "url": "reference/sources/guide-building-programming/"
+        }
+      ]
+    },
+    {
+      "id": "separate-mixed-use-flows-scenario",
+      "lesson_id": "separate-mixed-use-flows",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "方案让送货车在办公入口旁排队。你应先提交什么讨论？",
+      "feedback": "标出人车交汇点和高峰时段，比较后侧进场方案并请运营及相关专业核对。图面、使用时段与负责人的信息能支持明确的方案取舍。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "只统计项目总面积。",
+          "reason": "汇总面积无法说明各类流线如何相遇。"
+        },
+        {
+          "id": "verify",
+          "label": "标出人车交汇点和高峰时段，比较后侧进场方案并请运营及相关专业核对。",
+          "reason": "图面、使用时段与负责人的信息能支持明确的方案取舍。"
+        },
+        {
+          "id": "assume",
+          "label": "只加一块共享入口的导向牌。",
+          "reason": "导向牌无法解决道路或人行范围的实际冲突。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-building-typology",
+          "locator": "§2 Office and Commercial Towers、§3 Mixed-Use Complexes、§8 Typology Selection Matrix",
+          "title": "建筑类型导读",
+          "url": "reference/sources/guide-building-typology/"
+        }
+      ]
+    },
+    {
+      "id": "separate-mixed-use-flows-recall",
+      "lesson_id": "separate-mixed-use-flows",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "混合用途项目为什么要把送货和访客动线分别画出来？",
+      "feedback": "两类人有不同的目的、通行时段和权限。分别画到目的地，可以找出门厅、通道或电梯上的冲突。",
+      "citations": [
+        {
+          "source_id": "guide-building-typology",
+          "locator": "§2 Office and Commercial Towers、§3 Mixed-Use Complexes、§8 Typology Selection Matrix",
+          "title": "建筑类型导读",
+          "url": "reference/sources/guide-building-typology/"
+        }
+      ]
+    },
+    {
+      "id": "check-land-and-planning-records-scenario",
+      "lesson_id": "check-land-and-planning-records",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "业主拟新增商业用途，但你只有出让合同和新任务书。接下来怎么办？",
+      "feedback": "索取规划条件及许可附件，把新增用途列为待确认并安排书面核对。这可保留设计讨论，同时避免将未确认的用途作为报审依据。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "索取规划条件及许可附件，把新增用途列为待确认并安排书面核对。",
+          "reason": "这可保留设计讨论，同时避免将未确认的用途作为报审依据。"
+        },
+        {
+          "id": "assume",
+          "label": "把新任务书当作批准文件。",
+          "reason": "任务书无法证明规划条件或合同已依法调整。"
+        },
+        {
+          "id": "omit",
+          "label": "看邻地有同类商铺就沿用。",
+          "reason": "邻地的约束和审批条件可能不同。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-lease-compliance",
+          "locator": "§1 Three-Tier Compliance Framework、§3 Common Constraint-Conflict Matrix、§4 Compliance Workflow",
+          "title": "土地使用与出让条件导读",
+          "url": "reference/sources/guide-lease-compliance/"
+        },
+        {
+          "source_id": "urban-planning-law-land-conditions",
+          "locator": "第38、43条",
+          "title": "《中华人民共和国城乡规划法》",
+          "url": "reference/sources/urban-planning-law-land-conditions/"
+        }
+      ]
+    },
+    {
+      "id": "check-land-and-planning-records-recall",
+      "lesson_id": "check-land-and-planning-records",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "任务书和出让合同对用途表述不同时，应怎样核对？",
+      "feedback": "列出差异和各文件版本，补齐当前规划条件、许可及正式变更记录，由建设单位向主管部门核对适用依据。",
+      "citations": [
+        {
+          "source_id": "guide-lease-compliance",
+          "locator": "§1 Three-Tier Compliance Framework、§3 Common Constraint-Conflict Matrix、§4 Compliance Workflow",
+          "title": "土地使用与出让条件导读",
+          "url": "reference/sources/guide-lease-compliance/"
+        },
+        {
+          "source_id": "urban-planning-law-land-conditions",
+          "locator": "第38、43条",
+          "title": "《中华人民共和国城乡规划法》",
+          "url": "reference/sources/urban-planning-law-land-conditions/"
+        }
+      ]
+    },
+    {
+      "id": "check-heritage-before-reuse-scenario",
+      "lesson_id": "check-heritage-before-reuse",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "运营方想在被列名建筑的临街立面加装外部设备。第一步是什么？",
+      "feedback": "用图则和测绘图定位影响，比较其他位置，并按适用程序核对审批。保护资料和拟改动的对照是研究方案及报批的依据。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "先固定位置施工，再补照片。",
+          "reason": "施工后补照片无法消除对保护要素的影响。"
+        },
+        {
+          "id": "omit",
+          "label": "因为设备可拆，就不核对保护条件。",
+          "reason": "设备是否可拆不能代替保护要求和审批判断。"
+        },
+        {
+          "id": "verify",
+          "label": "用图则和测绘图定位影响，比较其他位置，并按适用程序核对审批。",
+          "reason": "保护资料和拟改动的对照是研究方案及报批的依据。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-heritage-conservation",
+          "locator": "§2 Heritage Level and Project Implications、§4 Adaptive Reuse Submission Strategy、§5 Conservation Intervention Principles",
+          "title": "历史建筑与保护导读",
+          "url": "reference/sources/guide-heritage-conservation/"
+        },
+        {
+          "source_id": "historic-protection-rules",
+          "locator": "第32–36条",
+          "title": "《历史文化名城名镇名村保护条例》",
+          "url": "reference/sources/historic-protection-rules/"
+        }
+      ]
+    },
+    {
+      "id": "check-heritage-before-reuse-recall",
+      "lesson_id": "check-heritage-before-reuse",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "改造历史建筑时，为什么应先查名录和保护图则？",
+      "feedback": "名录说明保护身份。保护图则和档案帮助确认受保护的内容及范围，使团队能判断哪处改动应提请复核。",
+      "citations": [
+        {
+          "source_id": "guide-heritage-conservation",
+          "locator": "§2 Heritage Level and Project Implications、§4 Adaptive Reuse Submission Strategy、§5 Conservation Intervention Principles",
+          "title": "历史建筑与保护导读",
+          "url": "reference/sources/guide-heritage-conservation/"
+        },
+        {
+          "source_id": "historic-protection-rules",
+          "locator": "第32–36条",
+          "title": "《历史文化名城名镇名村保护条例》",
+          "url": "reference/sources/historic-protection-rules/"
+        }
+      ]
+    },
+    {
+      "id": "survey-before-alterations-scenario",
+      "lesson_id": "survey-before-alterations",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "业主给了一张老办公图，要求直接发教学改造施工图。你会怎样推进？",
+      "feedback": "先核准图纸版本、现状和批准用途，列出结构、消防与手续所需资料。缺少依据时先收资可防止把未核实的现场或用途假定写进施工图。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "只问装修预算后确定改造范围。",
+          "reason": "预算不解决结构、用途及消防等前提。"
+        },
+        {
+          "id": "verify",
+          "label": "先核准图纸版本、现状和批准用途，列出结构、消防与手续所需资料。",
+          "reason": "缺少依据时先收资可防止把未核实的现场或用途假定写进施工图。"
+        },
+        {
+          "id": "assume",
+          "label": "按旧图直接发布施工图。",
+          "reason": "无法从旧图确认现场和现行批准条件。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-alterations-additions",
+          "locator": "§1 Regulatory Pathways、§2 Structural & GFA Considerations、§4 Coordination & Management",
+          "title": "改造、扩建与装修导读",
+          "url": "reference/sources/guide-alterations-additions/"
+        }
+      ]
+    },
+    {
+      "id": "survey-before-alterations-recall",
+      "lesson_id": "survey-before-alterations",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "为什么既有建筑改造要分三张状态图？",
+      "feedback": "已批准图说明批准依据，现状图说明现场事实，拟改造图说明打算改变什么。三者对照可以识别偏差和新增影响。",
+      "citations": [
+        {
+          "source_id": "guide-alterations-additions",
+          "locator": "§1 Regulatory Pathways、§2 Structural & GFA Considerations、§4 Coordination & Management",
+          "title": "改造、扩建与装修导读",
+          "url": "reference/sources/guide-alterations-additions/"
+        }
+      ]
+    },
+    {
+      "id": "classify-small-works-by-impact-scenario",
+      "lesson_id": "classify-small-works-by-impact",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "报价很小，但现有门可能是防火门。下一步怎么做？",
+      "feedback": "核对批准消防图和门的作用，确认更换要求及所在地程序，再确定范围。风险来自门承担的功能，不能由报价大小判断。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "核对批准消防图和门的作用，确认更换要求及所在地程序，再确定范围。",
+          "reason": "风险来自门承担的功能，不能由报价大小判断。"
+        },
+        {
+          "id": "assume",
+          "label": "直接订购同尺寸普通门。",
+          "reason": "尺寸一致不能证明防火、闭门及其他功能等同。"
+        },
+        {
+          "id": "omit",
+          "label": "用报价单证明工程免办手续。",
+          "reason": "报价单无法说明该工程的类别或适用的手续。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-minor-works",
+          "locator": "§1 Scope Triage、§2 High-risk “small works”、§3 Practical Compliance Workflow",
+          "title": "小型工程导读",
+          "url": "reference/sources/guide-minor-works/"
+        }
+      ]
+    },
+    {
+      "id": "classify-small-works-by-impact-recall",
+      "lesson_id": "classify-small-works-by-impact",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "评估小型工程时，要先查哪些可能改变程序的影响？",
+      "feedback": "先查结构、消防分隔与系统、疏散、外部公共安全及用途是否变化，再查所在地及工程类别对应的程序。",
+      "citations": [
+        {
+          "source_id": "guide-minor-works",
+          "locator": "§1 Scope Triage、§2 High-risk “small works”、§3 Practical Compliance Workflow",
+          "title": "小型工程导读",
+          "url": "reference/sources/guide-minor-works/"
+        }
+      ]
+    },
+    {
+      "id": "record-approved-and-built-differences-scenario",
+      "lesson_id": "record-approved-and-built-differences",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "外廊已围合，图纸会审记录只讨论过围合想法。怎样处理？",
+      "feedback": "记录实际情况、比对批准图并收齐变更证据，通知责任人核实处理路径。讨论记录只能说明曾讨论，无法证明所需审批已经完成。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "把会审讨论当成批准变更。",
+          "reason": "会审记录与所需批准凭证的作用不同。"
+        },
+        {
+          "id": "omit",
+          "label": "只把新围合画进竣工图。",
+          "reason": "竣工图记录现状，无法代替对差异的处理。"
+        },
+        {
+          "id": "verify",
+          "label": "记录实际情况、比对批准图并收齐变更证据，通知责任人核实处理路径。",
+          "reason": "讨论记录只能说明曾讨论，无法证明所需审批已经完成。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-unauthorised-building-works",
+          "locator": "§2 Identification and Initial Screening、§5 Rectification and Regularization Strategies、§7 Working Protocol",
+          "title": "违法建设与整改导读",
+          "url": "reference/sources/guide-unauthorised-building-works/"
+        }
+      ]
+    },
+    {
+      "id": "record-approved-and-built-differences-recall",
+      "lesson_id": "record-approved-and-built-differences",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "怎样记录一项可能与批准不符的现场施工？",
+      "feedback": "保留批准图版本、现场测量及照片，逐项描述差异，收集正式变更凭证，安排相关专业及主管部门确认处理方式。",
+      "citations": [
+        {
+          "source_id": "guide-unauthorised-building-works",
+          "locator": "§2 Identification and Initial Screening、§5 Rectification and Regularization Strategies、§7 Working Protocol",
+          "title": "违法建设与整改导读",
+          "url": "reference/sources/guide-unauthorised-building-works/"
+        }
+      ]
+    },
+    {
+      "id": "trace-sound-paths-scenario",
+      "lesson_id": "trace-sound-paths",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "隔墙规格看似满足设计约定，门缝附近仍能听清隔壁谈话。先做什么？",
+      "feedback": "查门缝、连通吊顶和穿孔等实际路径，再与设计构造核对。施工和侧向路径的证据能帮助缩小原因。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "只重复查看隔墙的材料目录。",
+          "reason": "单项材料资料无法说明接缝、洞口和整体施工情况。"
+        },
+        {
+          "id": "verify",
+          "label": "查门缝、连通吊顶和穿孔等实际路径，再与设计构造核对。",
+          "reason": "施工和侧向路径的证据能帮助缩小原因。"
+        },
+        {
+          "id": "assume",
+          "label": "先把所有墙面换成吸声板。",
+          "reason": "室内吸声和房间之间的隔声要解决不同问题。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-acoustic-design",
+          "locator": "§1 Acoustic Design Scope、§2 Design Workflow、§3 Typical Control Measures",
+          "title": "建筑声环境导读",
+          "url": "reference/sources/guide-acoustic-design/"
+        },
+        {
+          "source_id": "gb55016",
+          "locator": "发布公告及声环境章节入口",
+          "title": "《建筑环境通用规范》",
+          "url": "reference/sources/gb55016/"
+        }
+      ]
+    },
+    {
+      "id": "trace-sound-paths-recall",
+      "lesson_id": "trace-sound-paths",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "听到隔壁的谈话声，可以先检查哪些路径？",
+      "feedback": "检查门缝、墙体、吊顶上方和机电穿孔或风管，结合现场信息找声音绕行或直接传过来的可能路线。",
+      "citations": [
+        {
+          "source_id": "guide-acoustic-design",
+          "locator": "§1 Acoustic Design Scope、§2 Design Workflow、§3 Typical Control Measures",
+          "title": "建筑声环境导读",
+          "url": "reference/sources/guide-acoustic-design/"
+        },
+        {
+          "source_id": "gb55016",
+          "locator": "发布公告及声环境章节入口",
+          "title": "《建筑环境通用规范》",
+          "url": "reference/sources/gb55016/"
+        }
+      ]
+    },
+    {
+      "id": "coordinate-structure-early-scenario",
+      "lesson_id": "coordinate-structure-early",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "业主希望撤掉首层一根柱，团队还缺上部荷载资料。接下来怎么做？",
+      "feedback": "把移柱需求列为待比较方案，提供叠合图并请结构专业核对传力和荷载。先补齐项目依据，才有条件评价调整的可行性。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "把移柱需求列为待比较方案，提供叠合图并请结构专业核对传力和荷载。",
+          "reason": "先补齐项目依据，才有条件评价调整的可行性。"
+        },
+        {
+          "id": "assume",
+          "label": "照用另一个项目的梁高和做法。",
+          "reason": "类似平面无法代替本项目的荷载与传力分析。"
+        },
+        {
+          "id": "omit",
+          "label": "先从出图中删柱，再让现场决定。",
+          "reason": "现场无法用图纸删除来解决结构责任和施工安全。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-structural-systems",
+          "locator": "§1 Structural Strategy Principles、§3 High-Risk Coordination Topics、§6 Required Inputs",
+          "title": "结构体系导读",
+          "url": "reference/sources/guide-structural-systems/"
+        }
+      ]
+    },
+    {
+      "id": "coordinate-structure-early-recall",
+      "lesson_id": "coordinate-structure-early",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "建筑团队向结构专业提交无柱空间要求时，应带什么资料？",
+      "feedback": "提交上下层平面叠合、拟定用途与功能限制、设备和荷载资料、洞口接口，以及希望比较的空间方案。",
+      "citations": [
+        {
+          "source_id": "guide-structural-systems",
+          "locator": "§1 Structural Strategy Principles、§3 High-Risk Coordination Topics、§6 Required Inputs",
+          "title": "结构体系导读",
+          "url": "reference/sources/guide-structural-systems/"
+        }
+      ]
+    },
+    {
+      "id": "reserve-services-and-access-scenario",
+      "lesson_id": "reserve-services-and-access",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "设备可以摆进机房，但最窄通道不足以说明能否搬入大型部件。设计会上应提出什么？",
+      "feedback": "核对设备分段尺寸和运输维修路线，并同步调整机房或开口方案。设备尺寸和替换路径是同一个空间问题的两部分。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "只让供应商确认设备平面外形。",
+          "reason": "设备平面外形无法验证运输、安装及检修。"
+        },
+        {
+          "id": "omit",
+          "label": "发图后让物业自行处理。",
+          "reason": "后置可能使无法改变的开口和路径成为障碍。"
+        },
+        {
+          "id": "verify",
+          "label": "核对设备分段尺寸和运输维修路线，并同步调整机房或开口方案。",
+          "reason": "设备尺寸和替换路径是同一个空间问题的两部分。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-building-services",
+          "locator": "§1 System Coordination Principles、§2 HVAC Strategy Checklist、§4 Water and Drainage",
+          "title": "建筑机电系统导读",
+          "url": "reference/sources/guide-building-services/"
+        }
+      ]
+    },
+    {
+      "id": "reserve-services-and-access-recall",
+      "lesson_id": "reserve-services-and-access",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "预留机房时，除了设备外形还要核对什么？",
+      "feedback": "还要核对运输与替换路线、安装和检修空间，以及设备连接和运行约束。",
+      "citations": [
+        {
+          "source_id": "guide-building-services",
+          "locator": "§1 System Coordination Principles、§2 HVAC Strategy Checklist、§4 Water and Drainage",
+          "title": "建筑机电系统导读",
+          "url": "reference/sources/guide-building-services/"
+        }
+      ]
+    },
+    {
+      "id": "compare-material-substitutions-scenario",
+      "lesson_id": "compare-material-substitutions",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "替代饰面样板已获外观认可，但安装构造和所需性能资料不齐。应怎样记录？",
+      "feedback": "保留样板结论，将技术接受列为待确认并收集构造和性能证据。这样能区分外观确认与技术接受，也能让申请继续推进。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "因价格较低，直接替换规格表。",
+          "reason": "价格与等效性用途不同，规格更新还需要受控记录。"
+        },
+        {
+          "id": "verify",
+          "label": "保留样板结论，将技术接受列为待确认并收集构造和性能证据。",
+          "reason": "这样能区分外观确认与技术接受，也能让申请继续推进。"
+        },
+        {
+          "id": "assume",
+          "label": "把样板确认直接作为现场安装批准。",
+          "reason": "样板确认的范围只有外观，无法覆盖完整技术要求。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-material-selection",
+          "locator": "§1 Material Selection Priorities、§3 Specification and Substitution Control、§4 Typical High-Risk Material Interfaces",
+          "title": "建筑材料选用导读",
+          "url": "reference/sources/guide-material-selection/"
+        }
+      ]
+    },
+    {
+      "id": "compare-material-substitutions-recall",
+      "lesson_id": "compare-material-substitutions",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "申请材料替代时，为什么还要看安装节点？",
+      "feedback": "相同外观和产品指标无法说明与基层及相邻材料的配合。安装节点关系到整体性能、使用及维护。",
+      "citations": [
+        {
+          "source_id": "guide-material-selection",
+          "locator": "§1 Material Selection Priorities、§3 Specification and Substitution Control、§4 Typical High-Risk Material Interfaces",
+          "title": "建筑材料选用导读",
+          "url": "reference/sources/guide-material-selection/"
+        }
+      ]
+    },
+    {
+      "id": "check-module-interfaces-scenario",
+      "lesson_id": "check-module-interfaces",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "厂家确认能生产加宽模块，但运输口和楼层进场条件尚未确认。怎么处理？",
+      "feedback": "先列出运输和安装限制，由相关负责方证明可行后再冻结模块尺寸。模块生产与现场能否交付需要分别核对。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "先列出运输和安装限制，由相关负责方证明可行后再冻结模块尺寸。",
+          "reason": "模块生产与现场能否交付需要分别核对。"
+        },
+        {
+          "id": "assume",
+          "label": "立即按厂家最大尺寸锁定图纸。",
+          "reason": "生产上限未涵盖运输或现场限制。"
+        },
+        {
+          "id": "omit",
+          "label": "把运输入楼留到交付时再查。",
+          "reason": "后续发现限制可能导致改制和重做接口。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-mic-dfma",
+          "locator": "§2 Early Feasibility Checks、§3 DfMA Design Coordination Checklist、§4 Logistics and Site Interface Planning、§5 Deliverable Essentials",
+          "title": "装配式与模块化导读",
+          "url": "reference/sources/guide-mic-dfma/"
+        }
+      ]
+    },
+    {
+      "id": "check-module-interfaces-recall",
+      "lesson_id": "check-module-interfaces",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "决定一个部件能否预制，除了工厂制造能力还要核对什么？",
+      "feedback": "核对运输、进场与吊装条件、安装顺序、专业接口和分阶段检验证据。",
+      "citations": [
+        {
+          "source_id": "guide-mic-dfma",
+          "locator": "§2 Early Feasibility Checks、§3 DfMA Design Coordination Checklist、§4 Logistics and Site Interface Planning、§5 Deliverable Essentials",
+          "title": "装配式与模块化导读",
+          "url": "reference/sources/guide-mic-dfma/"
+        }
+      ]
+    },
+    {
+      "id": "check-site-readiness-scenario",
+      "lesson_id": "check-site-readiness",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "围挡已经安装，临电接通，但没有明确可进行土方作业的文件。怎样记录？",
+      "feedback": "把土方标为待核对开工依据，同时跟进临时设施确认。已经完成的准备工作并不证明具备开展土方的依据和条件。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "把临电接通作为土方开工许可。",
+          "reason": "接电记录只能说明相关设施状态。"
+        },
+        {
+          "id": "omit",
+          "label": "只看施工队是否已经到场。",
+          "reason": "人员到场不能证明作业符合许可范围。"
+        },
+        {
+          "id": "verify",
+          "label": "把土方标为待核对开工依据，同时跟进临时设施确认。",
+          "reason": "已经完成的准备工作并不证明具备开展土方的依据和条件。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-site-establishment",
+          "locator": "§2 Pre-Construction Readiness Gate、§5 Utility and Undertaker Liaison、§7 Mobilisation Pack",
+          "title": "开工准备与临时设施导读",
+          "url": "reference/sources/guide-site-establishment/"
+        }
+      ]
+    },
+    {
+      "id": "check-site-readiness-recall",
+      "lesson_id": "check-site-readiness",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "为什么许可文件和现场就绪记录要分开？",
+      "feedback": "许可或其他书面依据说明允许哪些作业，现场记录说明作业条件是否具备。两者不能互相代替。",
+      "citations": [
+        {
+          "source_id": "guide-site-establishment",
+          "locator": "§2 Pre-Construction Readiness Gate、§5 Utility and Undertaker Liaison、§7 Mobilisation Pack",
+          "title": "开工准备与临时设施导读",
+          "url": "reference/sources/guide-site-establishment/"
+        }
+      ]
+    },
+    {
+      "id": "plan-around-inspection-holds-scenario",
+      "lesson_id": "plan-around-inspection-holds",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "A层待隐蔽检查，B层有独立工作面。怎样压缩工期？",
+      "feedback": "保留A层的封板前检查，核对B层准入后安排不同工作面的可并行任务。能压缩的是符合条件的并行工作，检查节点仍需保留。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "只根据施工队的人数分配。",
+          "reason": "人数说明资源，无法证明工作面和前置条件成立。"
+        },
+        {
+          "id": "verify",
+          "label": "保留A层的封板前检查，核对B层准入后安排不同工作面的可并行任务。",
+          "reason": "能压缩的是符合条件的并行工作，检查节点仍需保留。"
+        },
+        {
+          "id": "assume",
+          "label": "两层同一天封板，随后一并补检查。",
+          "reason": "先封闭会使相关隐蔽内容无法按原计划核查。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-construction-programme",
+          "locator": "§2 Swimlane Index、§5 Interface Rules、§7 Six Checks Before Accepting a Programme Narrative",
+          "title": "施工计划与工序导读",
+          "url": "reference/sources/guide-construction-programme/"
+        }
+      ]
+    },
+    {
+      "id": "plan-around-inspection-holds-recall",
+      "lesson_id": "plan-around-inspection-holds",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "判断两道工序能否穿插，要在计划上查哪些信息？",
+      "feedback": "查工作面是否冲突、前置成果和相关检查是否完成、责任人和安全条件是否明确。",
+      "citations": [
+        {
+          "source_id": "guide-construction-programme",
+          "locator": "§2 Swimlane Index、§5 Interface Rules、§7 Six Checks Before Accepting a Programme Narrative",
+          "title": "施工计划与工序导读",
+          "url": "reference/sources/guide-construction-programme/"
+        }
+      ]
+    },
+    {
+      "id": "raise-site-safety-gates-scenario",
+      "lesson_id": "raise-site-safety-gates",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "风险清单写了邻近建筑，但专项资料没有收到。怎样报告进度？",
+      "feedback": "把拟作业列为待确认，要求责任方补齐风险判定和适用专项资料。记录需要解决的资料和程序问题，便于责任方核查。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "把拟作业列为待确认，要求责任方补齐风险判定和适用专项资料。",
+          "reason": "记录需要解决的资料和程序问题，便于责任方核查。"
+        },
+        {
+          "id": "assume",
+          "label": "把风险登记表当成专项方案。",
+          "reason": "风险表识别问题，不能替代专项方案及相关程序。"
+        },
+        {
+          "id": "omit",
+          "label": "没有人反馈就按日程开工。",
+          "reason": "沉默无法证明前置程序和作业条件已经具备。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-construction-health-safety",
+          "locator": "§2 Health and Safety Strategy、§3 Risk Assessments、§7 Design and Management Coordination",
+          "title": "施工健康与安全导读",
+          "url": "reference/sources/guide-construction-health-safety/"
+        },
+        {
+          "source_id": "construction-high-risk-works-rules",
+          "locator": "第5–7、10–12条",
+          "title": "《危险性较大的分部分项工程安全管理规定》",
+          "url": "reference/sources/construction-high-risk-works-rules/"
+        }
+      ]
+    },
+    {
+      "id": "raise-site-safety-gates-recall",
+      "lesson_id": "raise-site-safety-gates",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "收到可能涉及危大工程的线索后，要补什么资料？",
+      "feedback": "补齐项目和周边条件，明确责任方的类别判断，核对适用的专项方案及施工前的审核和实施准备。",
+      "citations": [
+        {
+          "source_id": "guide-construction-health-safety",
+          "locator": "§2 Health and Safety Strategy、§3 Risk Assessments、§7 Design and Management Coordination",
+          "title": "施工健康与安全导读",
+          "url": "reference/sources/guide-construction-health-safety/"
+        },
+        {
+          "source_id": "construction-high-risk-works-rules",
+          "locator": "第5–7、10–12条",
+          "title": "《危险性较大的分部分项工程安全管理规定》",
+          "url": "reference/sources/construction-high-risk-works-rules/"
+        }
+      ]
+    },
+    {
+      "id": "separate-traffic-assessments-scenario",
+      "lesson_id": "separate-traffic-assessments",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "报告已评价运营时的车流，但承包商要临时占用路侧装卸区。怎样处理？",
+      "feedback": "另列临时装卸与行人保护方案，核对所在地的道路使用和协调条件。运营研究的范围无法覆盖临时装卸的作业和审批。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "拿运营报告直接代替施工准备材料。",
+          "reason": "两类文件服务于不同阶段和目的。"
+        },
+        {
+          "id": "omit",
+          "label": "只在施工平面图上圈出路侧位置。",
+          "reason": "标位置还需时段、交通组织和适用程序。"
+        },
+        {
+          "id": "verify",
+          "label": "另列临时装卸与行人保护方案，核对所在地的道路使用和协调条件。",
+          "reason": "运营研究的范围无法覆盖临时装卸的作业和审批。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-traffic-coordination",
+          "locator": "§1 Scope、§4 Planning-Stage TIA、§5 Construction Traffic Management、§6 Submission Workflow",
+          "title": "交通影响与施工交通导读",
+          "url": "reference/sources/guide-traffic-coordination/"
+        }
+      ]
+    },
+    {
+      "id": "separate-traffic-assessments-recall",
+      "lesson_id": "separate-traffic-assessments",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "运营交通研究和施工交通方案分别回答什么？",
+      "feedback": "运营研究看项目投用后的持续影响，施工方案看临时人车流线、运输和道路占用等施工条件。",
+      "citations": [
+        {
+          "source_id": "guide-traffic-coordination",
+          "locator": "§1 Scope、§4 Planning-Stage TIA、§5 Construction Traffic Management、§6 Submission Workflow",
+          "title": "交通影响与施工交通导读",
+          "url": "reference/sources/guide-traffic-coordination/"
+        }
+      ]
+    },
+    {
+      "id": "confirm-telecom-before-digging-scenario",
+      "lesson_id": "confirm-telecom-before-digging",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "旧图无管线，现场却发现一个通信井。如何安排下一步？",
+      "feedback": "暂停受影响范围的开挖安排，联系责任方补充资料与现场定位。应先查明位置和状态，再由负责方确认处理条件。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "自行移动井周相关设施后再通知。",
+          "reason": "未经确认的移动可能损坏在用设施，也没有确定权属和保护要求。"
+        },
+        {
+          "id": "verify",
+          "label": "暂停受影响范围的开挖安排，联系责任方补充资料与现场定位。",
+          "reason": "应先查明位置和状态，再由负责方确认处理条件。"
+        },
+        {
+          "id": "assume",
+          "label": "按旧图把井的影响忽略。",
+          "reason": "旧图可能过时，现场证据已经表明需要核实。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-telecom-coordination",
+          "locator": "§3 Coordination Framework、§4 Site-Establishment Interface、§5 Construction Coordination",
+          "title": "通信设施与管线协调导读",
+          "url": "reference/sources/guide-telecom-coordination/"
+        }
+      ]
+    },
+    {
+      "id": "confirm-telecom-before-digging-recall",
+      "lesson_id": "confirm-telecom-before-digging",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "开挖前发现图纸没有标注的通信井盖，应找谁和查什么？",
+      "feedback": "联系建设单位及通信权属或运营方，补齐管线记录和现场复核，并明确该作业范围的保护或迁改要求。",
+      "citations": [
+        {
+          "source_id": "guide-telecom-coordination",
+          "locator": "§3 Coordination Framework、§4 Site-Establishment Interface、§5 Construction Coordination",
+          "title": "通信设施与管线协调导读",
+          "url": "reference/sources/guide-telecom-coordination/"
+        }
+      ]
+    },
+    {
+      "id": "compare-delivery-routes-scenario",
+      "lesson_id": "compare-delivery-routes",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "业主赶工，但未明确设计决定权和项目适用的招采约束。下一步是什么？",
+      "feedback": "先补齐阶段、业主控制要求与适用招采条件，再比较路径和风险分配。工期可参与比较，但仍需核对决定权与发包前提。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "先补齐阶段、业主控制要求与适用招采条件，再比较路径和风险分配。",
+          "reason": "工期可参与比较，但仍需核对决定权与发包前提。"
+        },
+        {
+          "id": "assume",
+          "label": "直接建议采用工程总承包。",
+          "reason": "缺少前提无法证明模式适合这个项目。"
+        },
+        {
+          "id": "omit",
+          "label": "只比较两个承包商的单价。",
+          "reason": "单价无法说明合同范围、责任分配和审批条件。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-procurement-strategy",
+          "locator": "§1 Route Decision Guide、§2 Summary Comparison、§6 Stage-Gate Outputs",
+          "title": "工程采购路径导读",
+          "url": "reference/sources/guide-procurement-strategy/"
+        },
+        {
+          "source_id": "building-epc-measures",
+          "locator": "第3、7、9条",
+          "title": "《房屋建筑和市政基础设施项目工程总承包管理办法》",
+          "url": "reference/sources/building-epc-measures/"
+        }
+      ]
+    },
+    {
+      "id": "compare-delivery-routes-recall",
+      "lesson_id": "compare-delivery-routes",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "比较传统招采与工程总承包时，哪些前提应先确认？",
+      "feedback": "确认业主的设计控制、工期和成本目标、项目阶段、资金与适用招采规则，以及拟发包要求和接口责任。",
+      "citations": [
+        {
+          "source_id": "guide-procurement-strategy",
+          "locator": "§1 Route Decision Guide、§2 Summary Comparison、§6 Stage-Gate Outputs",
+          "title": "工程采购路径导读",
+          "url": "reference/sources/guide-procurement-strategy/"
+        },
+        {
+          "source_id": "building-epc-measures",
+          "locator": "第3、7、9条",
+          "title": "《房屋建筑和市政基础设施项目工程总承包管理办法》",
+          "url": "reference/sources/building-epc-measures/"
+        }
+      ]
+    },
+    {
+      "id": "document-a-contract-change-scenario",
+      "lesson_id": "document-a-contract-change",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "承包商提交一份会议纪要，要求立即计入新增饰面款。应先核对什么？",
+      "feedback": "核对合同授权、正式变更资料和量价依据，再按合同程序处理。会议记录可以证明讨论过事项，仍应查找相应指令和计量证据。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "凭会议纪要直接确认新增款。",
+          "reason": "讨论内容并不能证明金额和授权已确定。"
+        },
+        {
+          "id": "omit",
+          "label": "把替代后的颜色写入图纸就结束。",
+          "reason": "图纸更新尚需与合同、实施和计量记录协调。"
+        },
+        {
+          "id": "verify",
+          "label": "核对合同授权、正式变更资料和量价依据，再按合同程序处理。",
+          "reason": "会议记录可以证明讨论过事项，仍应查找相应指令和计量证据。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-tender-contract-administration",
+          "locator": "§5 Tender Queries, Addenda, and Assessment、§7 Variations and Change Control、§8 Certification and Payment Interfaces",
+          "title": "招标、合同与变更导读",
+          "url": "reference/sources/guide-tender-contract-administration/"
+        }
+      ]
+    },
+    {
+      "id": "document-a-contract-change-recall",
+      "lesson_id": "document-a-contract-change",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "合同变更为什么要区分现场签认和正式指令？",
+      "feedback": "签认通常用于记录现场事实或数量，正式指令须核对合同授权。文件作用要按该合同确定，不能凭文件名称推定量价和工期结论。",
+      "citations": [
+        {
+          "source_id": "guide-tender-contract-administration",
+          "locator": "§5 Tender Queries, Addenda, and Assessment、§7 Variations and Change Control、§8 Certification and Payment Interfaces",
+          "title": "招标、合同与变更导读",
+          "url": "reference/sources/guide-tender-contract-administration/"
+        }
+      ]
+    },
+    {
+      "id": "read-cost-plan-and-boq-scenario",
+      "lesson_id": "read-cost-plan-and-boq",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "业主问两个方案哪一个更接近预算，但目前只有初设信息。怎样答复？",
+      "feedback": "在统一范围和假设下比较估算，列出影响结果的未确定系统与工程量。这个结论支持选方案，还需随着设计深化继续核对。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "只比较两份表格的总价。",
+          "reason": "范围与计量假设不同会使总价失去可比性。"
+        },
+        {
+          "id": "verify",
+          "label": "在统一范围和假设下比较估算，列出影响结果的未确定系统与工程量。",
+          "reason": "这个结论支持选方案，还需随着设计深化继续核对。"
+        },
+        {
+          "id": "assume",
+          "label": "把估算数当成确定的招标清单金额。",
+          "reason": "现有信息无法支持该深度的价格与工程量。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-cost-consultancy",
+          "locator": "§2 Feasibility, Benchmarking, and Budget、§3 Design-Stage Cost Control、§5 Cost Plans, Cash Flow, and Bills",
+          "title": "工程造价导读",
+          "url": "reference/sources/guide-cost-consultancy/"
+        },
+        {
+          "source_id": "boq-pricing-announcement",
+          "locator": "发布公告及采用版本核对",
+          "title": "《建设工程工程量清单计价标准》发布公告",
+          "url": "reference/sources/boq-pricing-announcement/"
+        }
+      ]
+    },
+    {
+      "id": "read-cost-plan-and-boq-recall",
+      "lesson_id": "read-cost-plan-and-boq",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "为什么不能把估算数字直接当成工程量清单？",
+      "feedback": "估算用于前期比较，常含尚未落实的数量和假设。清单需对应设计范围、项目描述、计量口径和可追溯的数量。",
+      "citations": [
+        {
+          "source_id": "guide-cost-consultancy",
+          "locator": "§2 Feasibility, Benchmarking, and Budget、§3 Design-Stage Cost Control、§5 Cost Plans, Cash Flow, and Bills",
+          "title": "工程造价导读",
+          "url": "reference/sources/guide-cost-consultancy/"
+        },
+        {
+          "source_id": "boq-pricing-announcement",
+          "locator": "发布公告及采用版本核对",
+          "title": "《建设工程工程量清单计价标准》发布公告",
+          "url": "reference/sources/boq-pricing-announcement/"
+        }
+      ]
+    },
+    {
+      "id": "turn-risk-into-decisions-scenario",
+      "lesson_id": "turn-risk-into-decisions",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "周报只写设备选型有风险，下周相关图纸要发出。怎样改周报？",
+      "feedback": "写清影响哪份图纸、谁补什么证据、何时作决定，及延期时的影响。具体责任和期限使风险能够进入实际决策。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "写清影响哪份图纸、谁补什么证据、何时作决定，及延期时的影响。",
+          "reason": "具体责任和期限使风险能够进入实际决策。"
+        },
+        {
+          "id": "assume",
+          "label": "把风险改写为一般提醒。",
+          "reason": "提示仍缺少下一动作和负责方。"
+        },
+        {
+          "id": "omit",
+          "label": "等发图后再更新。",
+          "reason": "届时可能已把未确认条件写进发出的图纸。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-project-management",
+          "locator": "§4 Project Delivery Plan、§5 Risk, Value, and Design Review、§10 Client Reporting",
+          "title": "项目管理导读",
+          "url": "reference/sources/guide-project-management/"
+        }
+      ]
+    },
+    {
+      "id": "turn-risk-into-decisions-recall",
+      "lesson_id": "turn-risk-into-decisions",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "一条可跟进的风险记录至少需要哪些内容？",
+      "feedback": "记录事实和影响、需要决定的事项、负责人、日期、处理证据与更新后的状态。",
+      "citations": [
+        {
+          "source_id": "guide-project-management",
+          "locator": "§4 Project Delivery Plan、§5 Risk, Value, and Design Review、§10 Client Reporting",
+          "title": "项目管理导读",
+          "url": "reference/sources/guide-project-management/"
+        }
+      ]
+    },
+    {
+      "id": "read-design-fee-scope-scenario",
+      "lesson_id": "read-design-fee-scope",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "两份报价差很多，其中一份没有写修改轮次。怎样比较？",
+      "feedback": "让两方用同一份清单澄清成果和轮次，再比较价格和新增服务条件。数字只有在所含工作和假设清楚时才具有可比性。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "先选低价，再默认含一样的轮次。",
+          "reason": "未写明的范围仍有不确定性。"
+        },
+        {
+          "id": "omit",
+          "label": "按行业平均价格推定服务内容。",
+          "reason": "行业比较不能确定这两份报价的具体承诺。"
+        },
+        {
+          "id": "verify",
+          "label": "让两方用同一份清单澄清成果和轮次，再比较价格和新增服务条件。",
+          "reason": "数字只有在所含工作和假设清楚时才具有可比性。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-fee-proposal-strategy",
+          "locator": "§3 Scope Framing for Fee Bids、§4 Scope Creep Management、§5 Additional Services Definition",
+          "title": "设计收费与服务范围导读",
+          "url": "reference/sources/guide-fee-proposal-strategy/"
+        }
+      ]
+    },
+    {
+      "id": "read-design-fee-scope-recall",
+      "lesson_id": "read-design-fee-scope",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "在比较设计费之前，先对齐哪些范围条件？",
+      "feedback": "对齐主要成果、提交阶段、修改与协调轮次、现场配合、依赖的业主资料和新增服务确认方式。",
+      "citations": [
+        {
+          "source_id": "guide-fee-proposal-strategy",
+          "locator": "§3 Scope Framing for Fee Bids、§4 Scope Creep Management、§5 Additional Services Definition",
+          "title": "设计收费与服务范围导读",
+          "url": "reference/sources/guide-fee-proposal-strategy/"
+        }
+      ]
+    },
+    {
+      "id": "track-design-invoice-evidence-scenario",
+      "lesson_id": "track-design-invoice-evidence",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "成果已发送，但约定的签收证据暂缺。应怎样更新回款表？",
+      "feedback": "保留交付记录，将付款条件列为待核对并指定跟进签收的责任人。发出与签收是不同状态，按记录可查的事实处理。",
+      "choices": [
+        {
+          "id": "omit",
+          "label": "只记录发出时间，不再跟进。",
+          "reason": "签收和付款条件缺失仍需要有人补齐。"
+        },
+        {
+          "id": "verify",
+          "label": "保留交付记录，将付款条件列为待核对并指定跟进签收的责任人。",
+          "reason": "发出与签收是不同状态，按记录可查的事实处理。"
+        },
+        {
+          "id": "assume",
+          "label": "直接把全部款项列为逾期。",
+          "reason": "没有确认合同触发条件和应付日期。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-cashflow-debt-recovery",
+          "locator": "§2 Milestone-Linked Billing、§3 Invoicing Execution Standard、§4 Aged Debt Control Framework",
+          "title": "现金流与回款导读",
+          "url": "reference/sources/guide-cashflow-debt-recovery/"
+        }
+      ]
+    },
+    {
+      "id": "track-design-invoice-evidence-recall",
+      "lesson_id": "track-design-invoice-evidence",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "发现设计费尚未到账，要先核对哪些状态？",
+      "feedback": "查约定的付款条件、相关交付或确认、发票送达及对方的处理反馈，再判断该款项应如何跟进。",
+      "citations": [
+        {
+          "source_id": "guide-cashflow-debt-recovery",
+          "locator": "§2 Milestone-Linked Billing、§3 Invoicing Execution Standard、§4 Aged Debt Control Framework",
+          "title": "现金流与回款导读",
+          "url": "reference/sources/guide-cashflow-debt-recovery/"
+        }
+      ]
+    },
+    {
+      "id": "level-design-team-capacity-scenario",
+      "lesson_id": "level-design-team-capacity",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "两项目同天下午需要同一人复核。其他绘图人员还有空位，怎样调度？",
+      "feedback": "单列复核冲突，比较错峰或经确认的替补，同时把可转移绘图任务另作安排。把冲突定位到角色与时段，才能选有效调整。",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "单列复核冲突，比较错峰或经确认的替补，同时把可转移绘图任务另作安排。",
+          "reason": "把冲突定位到角色与时段，才能选有效调整。"
+        },
+        {
+          "id": "assume",
+          "label": "把空闲绘图人员直接视为可签发的复核人。",
+          "reason": "绘图可用时间与所需复核资格或授权不同。"
+        },
+        {
+          "id": "omit",
+          "label": "把两项目所有任务都延期。",
+          "reason": "可以先判断哪些工作可并行并只调整真正冲突的环节。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-project-resource-levelling",
+          "locator": "§2 Profit vs Progress Framework、§5 Resource Levelling Actions、§6 Reporting Cadence and Ownership",
+          "title": "人力和资源安排导读",
+          "url": "reference/sources/guide-project-resource-levelling/"
+        }
+      ]
+    },
+    {
+      "id": "level-design-team-capacity-recall",
+      "lesson_id": "level-design-team-capacity",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "同时出图时，为什么不能只用总人数安排任务？",
+      "feedback": "复核、专业对接和关键决策往往依赖指定角色及共同时间。总人数无法覆盖这些具体瓶颈。",
+      "citations": [
+        {
+          "source_id": "guide-project-resource-levelling",
+          "locator": "§2 Profit vs Progress Framework、§5 Resource Levelling Actions、§6 Reporting Cadence and Ownership",
+          "title": "人力和资源安排导读",
+          "url": "reference/sources/guide-project-resource-levelling/"
+        }
+      ]
+    },
+    {
+      "id": "compare-appointment-and-pi-cover-scenario",
+      "lesson_id": "compare-appointment-and-pi-cover",
+      "revision": 1,
+      "kind": "scenario",
+      "prompt": "业主要求签一份面向新增相关方的承诺函，现有保单范围不明。怎么推进？",
+      "feedback": "把新增承诺与约定服务列成对照，先请相应负责人、保险专业人员与法律人员核对。这样可以明确谁可依赖、服务范围及保险缺口。",
+      "choices": [
+        {
+          "id": "assume",
+          "label": "现有保单在有效期内就直接签。",
+          "reason": "有效期不能确定新服务或额外相关方受到覆盖。"
+        },
+        {
+          "id": "omit",
+          "label": "只把函件标题改成确认函。",
+          "reason": "文件名称无法解决实际承诺和覆盖范围的问题。"
+        },
+        {
+          "id": "verify",
+          "label": "把新增承诺与约定服务列成对照，先请相应负责人、保险专业人员与法律人员核对。",
+          "reason": "这样可以明确谁可依赖、服务范围及保险缺口。"
+        }
+      ],
+      "correct_choice_id": "verify",
+      "citations": [
+        {
+          "source_id": "guide-professional-indemnity",
+          "locator": "§2 PI Insurance for High-Rise Projects、§4 Duty of Care Letters、§5 Risk Coordination Workflow",
+          "title": "职业责任与保险导读",
+          "url": "reference/sources/guide-professional-indemnity/"
+        }
+      ]
+    },
+    {
+      "id": "compare-appointment-and-pi-cover-recall",
+      "lesson_id": "compare-appointment-and-pi-cover",
+      "revision": 1,
+      "kind": "recall",
+      "prompt": "发现第三方拟依赖设计成果时，先核对哪些文件？",
+      "feedback": "对照聘任文件、对方提出的依赖范围、保单及相关批单，再交给负责方、保险专业人员与法律人员确认。",
+      "citations": [
+        {
+          "source_id": "guide-professional-indemnity",
+          "locator": "§2 PI Insurance for High-Rise Projects、§4 Duty of Care Letters、§5 Risk Coordination Workflow",
+          "title": "职业责任与保险导读",
+          "url": "reference/sources/guide-professional-indemnity/"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -689,6 +2061,318 @@
       ],
       "stages": [
         "construction"
+      ]
+    },
+    {
+      "id": "design-for-the-site",
+      "title": "让方案回应场地",
+      "url": "lessons/design-for-the-site/",
+      "topics": [
+        "cn-design-theory",
+        "cn-spatial-planning"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "from-brief-to-room-list",
+      "title": "把任务书变成房间表",
+      "url": "lessons/from-brief-to-room-list/",
+      "topics": [
+        "cn-building-programming",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "separate-mixed-use-flows",
+      "title": "综合体怎样组织人流",
+      "url": "lessons/separate-mixed-use-flows/",
+      "topics": [
+        "cn-building-typology",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "check-land-and-planning-records",
+      "title": "土地出让条件怎么核对",
+      "url": "lessons/check-land-and-planning-records/",
+      "topics": [
+        "cn-lease-compliance",
+        "cn-spatial-planning"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "check-heritage-before-reuse",
+      "title": "历史建筑改造先查什么",
+      "url": "lessons/check-heritage-before-reuse/",
+      "topics": [
+        "cn-heritage-conservation",
+        "cn-spatial-planning"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "survey-before-alterations",
+      "title": "既有建筑改造前要查什么",
+      "url": "lessons/survey-before-alterations/",
+      "topics": [
+        "cn-alterations-additions",
+        "cn-construction-documentation"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "classify-small-works-by-impact",
+      "title": "小工程先分清影响",
+      "url": "lessons/classify-small-works-by-impact/",
+      "topics": [
+        "cn-minor-works",
+        "cn-construction-documentation"
+      ],
+      "stages": [
+        "drawings"
+      ]
+    },
+    {
+      "id": "record-approved-and-built-differences",
+      "title": "发现与批准图不符怎么办",
+      "url": "lessons/record-approved-and-built-differences/",
+      "topics": [
+        "cn-unauthorised-building-works",
+        "cn-site-supervision"
+      ],
+      "stages": [
+        "construction"
+      ]
+    },
+    {
+      "id": "trace-sound-paths",
+      "title": "隔声问题先找声音路径",
+      "url": "lessons/trace-sound-paths/",
+      "topics": [
+        "cn-acoustic-design",
+        "cn-daylighting-design"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "coordinate-structure-early",
+      "title": "结构方案先协调什么",
+      "url": "lessons/coordinate-structure-early/",
+      "topics": [
+        "cn-structural-systems",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "reserve-services-and-access",
+      "title": "机电系统要留哪些空间",
+      "url": "lessons/reserve-services-and-access/",
+      "topics": [
+        "cn-building-services",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "compare-material-substitutions",
+      "title": "材料替代先比哪些证据",
+      "url": "lessons/compare-material-substitutions/",
+      "topics": [
+        "cn-material-selection",
+        "cn-building-codes"
+      ],
+      "stages": [
+        "drawings"
+      ]
+    },
+    {
+      "id": "check-module-interfaces",
+      "title": "预制模块怎样从工厂到现场",
+      "url": "lessons/check-module-interfaces/",
+      "topics": [
+        "cn-mic-dfma",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "check-site-readiness",
+      "title": "开工前核对哪些现场条件",
+      "url": "lessons/check-site-readiness/",
+      "topics": [
+        "cn-site-establishment",
+        "cn-construction-documentation"
+      ],
+      "stages": [
+        "construction"
+      ]
+    },
+    {
+      "id": "plan-around-inspection-holds",
+      "title": "施工工序什么时候能穿插",
+      "url": "lessons/plan-around-inspection-holds/",
+      "topics": [
+        "cn-construction-programme",
+        "cn-site-supervision"
+      ],
+      "stages": [
+        "construction"
+      ]
+    },
+    {
+      "id": "raise-site-safety-gates",
+      "title": "施工风险怎样进入专项管理",
+      "url": "lessons/raise-site-safety-gates/",
+      "topics": [
+        "cn-construction-health-safety",
+        "cn-site-supervision"
+      ],
+      "stages": [
+        "construction"
+      ]
+    },
+    {
+      "id": "separate-traffic-assessments",
+      "title": "规划交通和施工交通分别看什么",
+      "url": "lessons/separate-traffic-assessments/",
+      "topics": [
+        "cn-traffic-coordination",
+        "cn-spatial-planning"
+      ],
+      "stages": [
+        "scheme"
+      ]
+    },
+    {
+      "id": "confirm-telecom-before-digging",
+      "title": "开挖前怎样核对通信管线",
+      "url": "lessons/confirm-telecom-before-digging/",
+      "topics": [
+        "cn-telecom-coordination",
+        "cn-site-supervision"
+      ],
+      "stages": [
+        "construction"
+      ]
+    },
+    {
+      "id": "compare-delivery-routes",
+      "title": "传统招采与工程总承包怎样比较",
+      "url": "lessons/compare-delivery-routes/",
+      "topics": [
+        "cn-procurement-strategy",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "document-a-contract-change",
+      "title": "合同变更怎样留齐记录",
+      "url": "lessons/document-a-contract-change/",
+      "topics": [
+        "cn-tender-contract-administration",
+        "cn-site-supervision"
+      ],
+      "stages": [
+        "construction"
+      ]
+    },
+    {
+      "id": "read-cost-plan-and-boq",
+      "title": "造价估算与工程量清单怎么用",
+      "url": "lessons/read-cost-plan-and-boq/",
+      "topics": [
+        "cn-cost-consultancy",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "turn-risk-into-decisions",
+      "title": "项目风险如何转成决定",
+      "url": "lessons/turn-risk-into-decisions/",
+      "topics": [
+        "cn-project-management",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "read-design-fee-scope",
+      "title": "设计报价怎样看服务范围",
+      "url": "lessons/read-design-fee-scope/",
+      "topics": [
+        "cn-fee-proposal-strategy",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "preliminary"
+      ]
+    },
+    {
+      "id": "track-design-invoice-evidence",
+      "title": "怎样跟进设计阶段回款",
+      "url": "lessons/track-design-invoice-evidence/",
+      "topics": [
+        "cn-cashflow-debt-recovery",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "completion"
+      ]
+    },
+    {
+      "id": "level-design-team-capacity",
+      "title": "多项目同时出图怎样排人",
+      "url": "lessons/level-design-team-capacity/",
+      "topics": [
+        "cn-project-resource-levelling",
+        "cn-plan-of-work"
+      ],
+      "stages": [
+        "drawings"
+      ]
+    },
+    {
+      "id": "compare-appointment-and-pi-cover",
+      "title": "设计责任怎样与保险范围对照",
+      "url": "lessons/compare-appointment-and-pi-cover/",
+      "topics": [
+        "cn-professional-indemnity",
+        "cn-site-supervision"
+      ],
+      "stages": [
+        "preliminary"
       ]
     }
   ],

@@ -25,3 +25,11 @@ The worked values are arithmetic from labelled fictional inputs. There are no of
 ## Source review after upstream update
 
 On 30 November 2026, I reviewed the source changes in `c27fac8` against the affected pilot records. The changes add reference links and move the residential code announcement and repeal notes into a dedicated digest. The pilot's existing planning, daylight, and project-stage guidance still matches those sources. The GB 55038 reference now tracks the dedicated digest. [Residential project code digest](../../cn_s_reference/MOHURD/summaries/GB_55038_2025_Residential_CS.md)
+
+## Catalogue expansion
+
+The 26 topics formerly marked **待编写** now each have a lesson, a fictional worked example, a scored scenario, and a recall card. Every lesson cites the relevant section of its corresponding Mainland sub-skill and identifies evidence that the learner would still need on a real project. The twelve **延伸阅读** topics retain their existing reading pointers.
+
+- The planning and heritage cases distinguish the design brief, formal site conditions, building records, and the applicable approval route. [Urban and Rural Planning Law](https://www.fxtp.gov.cn/content/2026/708554.html) · [Historic places protection regulation](https://xzfg.moj.gov.cn/front/law/detail?LawID=212&Query=)
+- The site safety case asks the learner to identify missing information, responsible parties, and the applicable procedure for higher-risk work. [Ministry rules on higher-risk construction work](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_775475.html)
+- The procurement and cost cases compare decision rights, tender prerequisites, estimate assumptions, and bill-of-quantities evidence. [Engineering procurement and construction measures](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2019/art_17339_243363.html) · [Bill-of-quantities standard announcement](https://zjj.hd.gov.cn/html/tongzhigonggao/7673.html)

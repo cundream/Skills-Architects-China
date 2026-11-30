@@ -258,7 +258,7 @@ async function practiceAndRevision(page) {
   await page.getByRole("link", { name: "建筑规范、技术与性能" }).click();
   await page.getByRole("link", { name: "建筑规范与面积", exact: true }).click();
   await page.getByRole("link", { name: "练习本主题" }).click();
-  await expectVisible(page.getByText("本组共 10 题。", { exact: true }));
+  await expectVisible(page.getByText("本组共 12 题。", { exact: true }));
   await page.goBack();
   await page.getByRole("link", { name: "建筑面积与计容面积", exact: true }).click();
   assert.equal(page.url(), areaLesson);
@@ -268,7 +268,7 @@ async function practiceAndRevision(page) {
   await nav.getByRole("link", { name: "按项目阶段" }).click();
   await page.getByRole("link", { name: "方案设计", exact: true }).click();
   await page.getByRole("link", { name: "练习本阶段" }).click();
-  await expectVisible(page.getByText("本组共 6 题。", { exact: true }));
+  await expectVisible(page.getByText("本组共 18 题。", { exact: true }));
   await page.goBack();
   await page.getByRole("link", { name: "建筑面积与计容面积", exact: true }).click();
   assert.equal(page.url(), areaLesson);

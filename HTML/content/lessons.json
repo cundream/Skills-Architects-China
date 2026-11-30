@@ -662,5 +662,1723 @@
       }
     ],
     "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "design-for-the-site",
+    "title": "让方案回应场地",
+    "primary_topic_id": "cn-design-theory",
+    "related_topic_ids": [
+      "cn-spatial-planning"
+    ],
+    "stage_ids": [
+      "scheme"
+    ],
+    "aliases": [
+      "场地回应",
+      "遮雨",
+      "设计取舍"
+    ],
+    "objective": "从天气、人流与维护条件解释一项设计取舍。",
+    "explanation": "方案说明应把现场观察、设计动作和预期效果连起来。先说清谁在何时遇到什么问题，再用同一组条件比较备选方案。",
+    "misconception": "选一张相似的效果图，就能解释本项目为何采用该形式。相似的外观无法证明它解决同样的使用问题。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "方案设计",
+      "use_scale": "一座临街社区活动室",
+      "available_evidence": [
+        "雨天入口排队观察",
+        "入口和公交站的位置图"
+      ],
+      "missing_evidence": [
+        "高峰期人流观察",
+        "雨棚排水及维护条件"
+      ]
+    },
+    "example": {
+      "title": "从观察到方案取舍",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "雨天等候队伍集中在入口",
+          "比较有遮蔽的等候区与调整入口位置"
+        ],
+        [
+          "入口靠公共人行道",
+          "比较两案的排队范围和通行影响"
+        ],
+        [
+          "物业需清理排水设施",
+          "在方案比较中加入检修可达性"
+        ]
+      ],
+      "takeaway": "说明所依据的观察和还没验证的条件，再用现场资料核对预期效果。"
+    },
+    "recall_prompt": "如何说明入口方案回应了现场条件？",
+    "citations": [
+      {
+        "source_id": "guide-design-theory",
+        "locator": "§1 Critical Regionalism、§3 Practice-facing design principles、§7 Precedent and critique"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "from-brief-to-room-list",
+    "title": "把任务书变成房间表",
+    "primary_topic_id": "cn-building-programming",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "scheme"
+    ],
+    "aliases": [
+      "房间表",
+      "功能策划",
+      "相邻关系",
+      "space programme"
+    ],
+    "objective": "把人数、使用时段和相邻关系转成可核对的需求。",
+    "explanation": "房间表要记录使用者、活动、设备、可否共享和与其他空间的关系。房间需求汇总后另列交通和后勤空间，再与项目控制条件协调。",
+    "misconception": "把所有房间的使用面积直接当成报批的建筑面积，会漏掉口径差别及配套空间。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "方案设计",
+      "use_scale": "一个带夜校和社区服务的小型公共项目",
+      "available_evidence": [
+        "运营方给出的课程安排",
+        "初版房间清单"
+      ],
+      "missing_evidence": [
+        "课程重叠时段",
+        "设备、储物和安全管理要求"
+      ]
+    },
+    "example": {
+      "title": "比较两间活动室能否共享",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "夜校教室",
+          "晚间使用，需核对与物业开放时间"
+        ],
+        [
+          "社区活动室",
+          "可能与夜校重叠，需核对并发人数"
+        ],
+        [
+          "器材库",
+          "独立上锁，宜靠近活动空间"
+        ]
+      ],
+      "takeaway": "共享需要时段、设备和管理条件同时成立。把假设写入房间表，留待运营方确认。"
+    },
+    "recall_prompt": "判断两项活动能否共用房间要查什么？",
+    "citations": [
+      {
+        "source_id": "guide-building-programming",
+        "locator": "§1 Programming Framework、§2 Area Allocation Method、§5 Adjacency, room data, and site capacity"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "separate-mixed-use-flows",
+    "title": "综合体怎样组织人流",
+    "primary_topic_id": "cn-building-typology",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "scheme"
+    ],
+    "aliases": [
+      "业态",
+      "人流组织",
+      "混合用途",
+      "mixed-use"
+    ],
+    "objective": "用一张动线表找出不同用途之间的接口。",
+    "explanation": "按人员、时段和目的画出从城市界面到目的地的路线。把办公访客、商场顾客和卸货人员分别标注，逐段检查相遇的位置、管理安排和是否需要专业复核。",
+    "misconception": "商业与办公都需要入口，不等于可以直接沿用同一个门厅运营方案。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "方案设计",
+      "use_scale": "一栋底层零售、上部办公的虚构综合体",
+      "available_evidence": [
+        "租户和运营时段清单",
+        "两处出入口的平面草图"
+      ],
+      "missing_evidence": [
+        "卸货路径与管理时段",
+        "各业态的疏散和消防接口复核"
+      ]
+    },
+    "example": {
+      "title": "给三条路线标明目的",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "办公访客",
+          "市政步道 → 门厅登记 → 办公电梯"
+        ],
+        [
+          "商场顾客",
+          "街角入口 → 零售大厅 → 店铺"
+        ],
+        [
+          "送货人员",
+          "后侧入口 → 收货点 → 服务通道"
+        ]
+      ],
+      "takeaway": "把共享节点标在同一张图上，邀请运营和相关专业先核对交接条件。"
+    },
+    "recall_prompt": "混合用途项目为什么要把送货和访客动线分别画出来？",
+    "citations": [
+      {
+        "source_id": "guide-building-typology",
+        "locator": "§2 Office and Commercial Towers、§3 Mixed-Use Complexes、§8 Typology Selection Matrix"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "check-land-and-planning-records",
+    "title": "土地出让条件怎么核对",
+    "primary_topic_id": "cn-lease-compliance",
+    "related_topic_ids": [
+      "cn-spatial-planning"
+    ],
+    "stage_ids": [
+      "scheme"
+    ],
+    "aliases": [
+      "土地出让合同",
+      "规划条件",
+      "控规",
+      "用地性质"
+    ],
+    "objective": "分清合同义务、规划控制和技术条件。",
+    "explanation": "从当前地块的正式文件整理用地性质、相关指标和合同义务，每行写明依据、口径和版本。若文件表述不一致，先记录差异并由建设单位向主管部门核对适用文件。",
+    "misconception": "设计任务书更新了用途，就可以直接按新用途报审。任务书记录业主需求，仍需核对正式约束及变更手续。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "方案设计",
+      "use_scale": "一宗已出让的虚构办公用地",
+      "available_evidence": [
+        "业主修订后的任务书",
+        "土地出让合同正本"
+      ],
+      "missing_evidence": [
+        "有效的规划条件及附件",
+        "已有许可和经确认的变更记录"
+      ]
+    },
+    "example": {
+      "title": "同一个用途问题查三份记录",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "业主任务书",
+          "列出希望新增的用途"
+        ],
+        [
+          "合同及随附条件",
+          "查地块义务和书面约定"
+        ],
+        [
+          "许可和正式变更记录",
+          "确认设计采用的依据是否已有书面确认"
+        ]
+      ],
+      "takeaway": "先列出文件差异和缺件。未核实前，在方案表中将用途标为待确认。"
+    },
+    "recall_prompt": "任务书和出让合同对用途表述不同时，应怎样核对？",
+    "citations": [
+      {
+        "source_id": "guide-lease-compliance",
+        "locator": "§1 Three-Tier Compliance Framework、§3 Common Constraint-Conflict Matrix、§4 Compliance Workflow"
+      },
+      {
+        "source_id": "urban-planning-law-land-conditions",
+        "locator": "第38、43条"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "check-heritage-before-reuse",
+    "title": "历史建筑改造先查什么",
+    "primary_topic_id": "cn-heritage-conservation",
+    "related_topic_ids": [
+      "cn-spatial-planning"
+    ],
+    "stage_ids": [
+      "scheme"
+    ],
+    "aliases": [
+      "历史建筑",
+      "保护图则",
+      "活化利用",
+      "heritage"
+    ],
+    "objective": "在设计前核对保护身份、范围，以及拟改动会碰到的保护要素。",
+    "explanation": "先查公布名录、保护图则和建档资料，识别这栋楼及其周边受什么保护。以现状测绘和照片标出拟改动部位。外部修缮、增设设施、结构或用途变化，应按确认的保护身份和当地规定核对审批路径。",
+    "misconception": "室内功能改善涉及的外墙、出入口和设备也可能碰到保护要素。只看室内平面无法发现这些影响。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "方案设计",
+      "use_scale": "拟把一座列名历史建筑用作社区展厅",
+      "available_evidence": [
+        "公布名录条目",
+        "现状立面测绘与照片"
+      ],
+      "missing_evidence": [
+        "保护图则及价值要素",
+        "拟增设设备的保护和消防复核意见"
+      ]
+    },
+    "example": {
+      "title": "把新动作叠在保护资料上",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "沿街门窗",
+          "在测绘图上标明原有构件与拟保留范围"
+        ],
+        [
+          "外部设备",
+          "先比较已有位置及对保护立面的影响"
+        ],
+        [
+          "开放用途",
+          "同步记录使用变化和需复核的安全条件"
+        ]
+      ],
+      "takeaway": "把保留、待研究、待审批三类范围标清，再比较干预较少的方案。"
+    },
+    "recall_prompt": "改造历史建筑时，为什么应先查名录和保护图则？",
+    "citations": [
+      {
+        "source_id": "guide-heritage-conservation",
+        "locator": "§2 Heritage Level and Project Implications、§4 Adaptive Reuse Submission Strategy、§5 Conservation Intervention Principles"
+      },
+      {
+        "source_id": "historic-protection-rules",
+        "locator": "第32–36条"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "survey-before-alterations",
+    "title": "既有建筑改造前要查什么",
+    "primary_topic_id": "cn-alterations-additions",
+    "related_topic_ids": [
+      "cn-construction-documentation"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "改造",
+      "扩建",
+      "改变使用功能",
+      "既有建筑"
+    ],
+    "objective": "按拟改动影响确定收资与专业复核任务。",
+    "explanation": "把现状、已批准状态和拟改造状态分开。拟动结构、改变使用功能或增加建筑范围时，请相关专业核对依据、风险和报批影响。现状测绘说明看到什么，无法证明现场等同于批准状态。",
+    "misconception": "只在原建筑图上改房间名称，就能代表现状和新用途的条件。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "拟改作教学用途的一层既有办公楼",
+      "available_evidence": [
+        "拟用平面草案",
+        "现状走访记录"
+      ],
+      "missing_evidence": [
+        "已批准用途与图纸版本",
+        "结构资料及拟用条件下的消防复核"
+      ]
+    },
+    "example": {
+      "title": "划分拟改造的影响",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "房间重新分隔",
+          "核对疏散及消防系统接口"
+        ],
+        [
+          "设备新增",
+          "请结构专业核对荷载和既有资料"
+        ],
+        [
+          "使用功能拟改变",
+          "对照批准用途并核实适用程序"
+        ]
+      ],
+      "takeaway": "以影响清单安排测绘和专业调查，再确定设计范围与需要核对的手续。"
+    },
+    "recall_prompt": "为什么既有建筑改造要分三张状态图？",
+    "citations": [
+      {
+        "source_id": "guide-alterations-additions",
+        "locator": "§1 Regulatory Pathways、§2 Structural & GFA Considerations、§4 Coordination & Management"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "classify-small-works-by-impact",
+    "title": "小工程先分清影响",
+    "primary_topic_id": "cn-minor-works",
+    "related_topic_ids": [
+      "cn-construction-documentation"
+    ],
+    "stage_ids": [
+      "drawings"
+    ],
+    "aliases": [
+      "小型工程",
+      "装修范围",
+      "防火门",
+      "小工程手续"
+    ],
+    "objective": "用改动的性质判断需要收集的证据。",
+    "explanation": "用改动性质做初筛。一般饰面更新、涉及防火分隔、涉及结构和改变用途分别列项。再根据城市、建筑用途、原审批和实际改动范围核对适用程序。",
+    "misconception": "金额或面积小，就把结构和防火部位的改动也归为普通装修处理。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工图设计",
+      "use_scale": "拟更新入口饰面并更换一扇走道门的小商铺",
+      "available_evidence": [
+        "换门及饰面项目清单",
+        "现状照片"
+      ],
+      "missing_evidence": [
+        "门在原消防图上的定位",
+        "当地关于本类工程的手续要求"
+      ]
+    },
+    "example": {
+      "title": "逐项写明待核对的影响",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "墙面饰面更新",
+          "查材料性能要求及相邻部位"
+        ],
+        [
+          "走道门更换",
+          "核对该门是否承担防火分隔功能"
+        ],
+        [
+          "机电点位移动",
+          "确认是否影响报警、喷水或其他系统"
+        ]
+      ],
+      "takeaway": "先把可能触及结构、消防或用途的项目单独列出。手续取决于经核实的范围及所在地。"
+    },
+    "recall_prompt": "评估小型工程时，要先查哪些可能改变程序的影响？",
+    "citations": [
+      {
+        "source_id": "guide-minor-works",
+        "locator": "§1 Scope Triage、§2 High-risk “small works”、§3 Practical Compliance Workflow"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "record-approved-and-built-differences",
+    "title": "发现与批准图不符怎么办",
+    "primary_topic_id": "cn-unauthorised-building-works",
+    "related_topic_ids": [
+      "cn-site-supervision"
+    ],
+    "stage_ids": [
+      "construction"
+    ],
+    "aliases": [
+      "违法建设",
+      "批建不符",
+      "现状测绘",
+      "整改"
+    ],
+    "objective": "把差异记录到可供复核的问题清单。",
+    "explanation": "把批准图、现场测量和经批准的变更凭证放在一起逐项比对。先客观描述差异及可能影响，及时通知建设单位和相关专业，确认当地主管部门要求的处理路径。",
+    "misconception": "把竣工图改成现场样子，就能使未经确认的差异取得批准。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工配合",
+      "use_scale": "现场发现外廊围合位置与审批附件不一致的虚构项目",
+      "available_evidence": [
+        "批准图附件索引",
+        "带位置和日期的现场照片"
+      ],
+      "missing_evidence": [
+        "可靠测量与原变更记录",
+        "建设单位及主管部门对处理路径的意见"
+      ]
+    },
+    "example": {
+      "title": "差异清单必须可追溯",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "批准状态",
+          "记下批准图号、日期和外廊范围"
+        ],
+        [
+          "现场状态",
+          "记下围合位置、测量和照片索引"
+        ],
+        [
+          "待办状态",
+          "请责任方复核规划、结构和消防影响"
+        ]
+      ],
+      "takeaway": "把现场记录保留为事实，待处理意见明确后再定整改方案和竣工记录。"
+    },
+    "recall_prompt": "怎样记录一项可能与批准不符的现场施工？",
+    "citations": [
+      {
+        "source_id": "guide-unauthorised-building-works",
+        "locator": "§2 Identification and Initial Screening、§5 Rectification and Regularization Strategies、§7 Working Protocol"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "trace-sound-paths",
+    "title": "隔声问题先找声音路径",
+    "primary_topic_id": "cn-acoustic-design",
+    "related_topic_ids": [
+      "cn-daylighting-design"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "空气声",
+      "撞击声",
+      "侧向传声",
+      "隔声"
+    ],
+    "objective": "从声源到受影响房间，识别空气声、撞击声和侧向传声。",
+    "explanation": "先确认何时听到什么声音，再画出声源、可能的传播路径和受影响的位置。门缝、吊顶连通和穿孔都值得检查。不同路径可能需要不同复核资料。",
+    "misconception": "提高隔墙材料的单项隔声指标，就能解决所有房间之间的声音问题。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "相邻的两间虚构会议室",
+      "available_evidence": [
+        "两个房间的平面图",
+        "使用者对串音时段的记录"
+      ],
+      "missing_evidence": [
+        "隔墙和吊顶的实际构造",
+        "门缝与机电穿孔的检查结果"
+      ]
+    },
+    "example": {
+      "title": "用投诉现象确定调查点",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "隔壁谈话声",
+          "检查门缝、墙体和连通吊顶"
+        ],
+        [
+          "楼上传来脚步声",
+          "请专业人员检查楼板及面层路径"
+        ],
+        [
+          "风口附近更明显",
+          "复核风管或吊顶是否连通"
+        ]
+      ],
+      "takeaway": "用路径假设安排现场核对，确认原因后再定措施或测试。"
+    },
+    "recall_prompt": "听到隔壁的谈话声，可以先检查哪些路径？",
+    "citations": [
+      {
+        "source_id": "guide-acoustic-design",
+        "locator": "§1 Acoustic Design Scope、§2 Design Workflow、§3 Typical Control Measures"
+      },
+      {
+        "source_id": "gb55016",
+        "locator": "发布公告及声环境章节入口"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "coordinate-structure-early",
+    "title": "结构方案先协调什么",
+    "primary_topic_id": "cn-structural-systems",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "柱网",
+      "结构体系",
+      "荷载",
+      "抗侧力"
+    ],
+    "objective": "在专业复核前找出柱网、竖向传力与机电接口的冲突。",
+    "explanation": "方案阶段先把空间功能、柱网、上下层对应关系和设备需求画在一起。发现柱、核心筒、洞口或重设备位置有变化，就把原因和依据交给结构专业共同复核。",
+    "misconception": "只要平面更灵活，就可以从类似项目复制构件尺寸或移柱。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "一栋首层共享、上部为办公室的虚构建筑",
+      "available_evidence": [
+        "各层叠合草图",
+        "业主提出的首层无柱区"
+      ],
+      "missing_evidence": [
+        "设备及使用荷载资料",
+        "结构专业对传力与可行性的意见"
+      ]
+    },
+    "example": {
+      "title": "用叠合图找三类冲突",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "首层无柱区",
+          "与上部柱网叠合，提交专业比较"
+        ],
+        [
+          "机电竖井",
+          "标出跨层连续位置和洞口需求"
+        ],
+        [
+          "屋面设备",
+          "收集设备重量、支座及检修条件"
+        ]
+      ],
+      "takeaway": "把方案保留和需比较的条件列清，构件尺寸待结构专业用项目依据确认。"
+    },
+    "recall_prompt": "建筑团队向结构专业提交无柱空间要求时，应带什么资料？",
+    "citations": [
+      {
+        "source_id": "guide-structural-systems",
+        "locator": "§1 Structural Strategy Principles、§3 High-Risk Coordination Topics、§6 Required Inputs"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "reserve-services-and-access",
+    "title": "机电系统要留哪些空间",
+    "primary_topic_id": "cn-building-services",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "机电",
+      "机房",
+      "竖井",
+      "检修空间",
+      "MEP"
+    ],
+    "objective": "用剖面串起设备、管井、使用空间和检修路线。",
+    "explanation": "把各层设备和管线的服务路线画在同一张平剖面上，留出可验证的检修与更换路径。将设备表、系统图和空间预留的版本一起协调。",
+    "misconception": "能把设备画进机房，就证明将来能安装、检修和更换。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "一栋设有集中机房的虚构办公楼",
+      "available_evidence": [
+        "暖通方案图",
+        "建筑剖面及吊顶范围"
+      ],
+      "missing_evidence": [
+        "设备外形及检修要求",
+        "结构梁和其他系统的综合定位"
+      ]
+    },
+    "example": {
+      "title": "按服务路线核对空间",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "机房",
+          "确定设备与门、检修通道的关系"
+        ],
+        [
+          "竖井",
+          "核对跨层连续性和各专业分区"
+        ],
+        [
+          "走道吊顶",
+          "叠合梁、风管、其他管线及可开启位置"
+        ]
+      ],
+      "takeaway": "在综合图上记录每一处冲突的负责专业和确认期限。"
+    },
+    "recall_prompt": "预留机房时，除了设备外形还要核对什么？",
+    "citations": [
+      {
+        "source_id": "guide-building-services",
+        "locator": "§1 System Coordination Principles、§2 HVAC Strategy Checklist、§4 Water and Drainage"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "compare-material-substitutions",
+    "title": "材料替代先比哪些证据",
+    "primary_topic_id": "cn-material-selection",
+    "related_topic_ids": [
+      "cn-building-codes"
+    ],
+    "stage_ids": [
+      "drawings"
+    ],
+    "aliases": [
+      "材料替代",
+      "技术规格",
+      "检验报告",
+      "样板"
+    ],
+    "objective": "用同一份证据清单比较原选材和替代选材。",
+    "explanation": "先找规格中与使用位置相关的性能、耐久和安装要求，再核对替代品资料与完整构造。样板可比较外观和实际节点，确认范围后再按变更流程留痕。",
+    "misconception": "替代材料颜色相同、单价更低，就可以视为等效。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工图设计",
+      "use_scale": "虚构公共门厅的墙面材料替代申请",
+      "available_evidence": [
+        "原技术规格和现有样板",
+        "替代品报价及厂商资料"
+      ],
+      "missing_evidence": [
+        "适用于使用位置和构造的检验资料",
+        "收口节点及维护说明"
+      ]
+    },
+    "example": {
+      "title": "把替代申请拆成三列证据",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "性能",
+          "对照规格和相应检验资料"
+        ],
+        [
+          "施工适配",
+          "复核基层、固定及与相邻材料的接口"
+        ],
+        [
+          "运维",
+          "比较清洁维护和后续换补条件"
+        ]
+      ],
+      "takeaway": "将缺件和待确认项分开。只有按项目流程确认后，才更新图纸和材料表。"
+    },
+    "recall_prompt": "申请材料替代时，为什么还要看安装节点？",
+    "citations": [
+      {
+        "source_id": "guide-material-selection",
+        "locator": "§1 Material Selection Priorities、§3 Specification and Substitution Control、§4 Typical High-Risk Material Interfaces"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "check-module-interfaces",
+    "title": "预制模块怎样从工厂到现场",
+    "primary_topic_id": "cn-mic-dfma",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "装配式",
+      "模块",
+      "DfMA",
+      "工厂验收"
+    ],
+    "objective": "把模块设计、运输和现场接口放进同一个核对表。",
+    "explanation": "从工厂制造到现场安装画出交接点。先确认尺寸限制、运输条件、安装顺序和结构机电接口，把工厂检验和现场连接的证据分别列清。",
+    "misconception": "工厂能做出模块，就等于模块能送到现场并完成安装。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "使用组装式卫浴模块的虚构宿舍项目",
+      "available_evidence": [
+        "模块平面草图",
+        "拟定楼层安装标高"
+      ],
+      "missing_evidence": [
+        "运输路线和现场吊装条件",
+        "连接、临时固定和检验证据要求"
+      ]
+    },
+    "example": {
+      "title": "沿物件移动核对四个环节",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "工厂",
+          "确认可制造尺寸、接口和出厂检验记录"
+        ],
+        [
+          "运输",
+          "核对通行条件、转弯和卸货位置"
+        ],
+        [
+          "现场",
+          "核对吊点、进场时段及安装顺序，由负责方审核"
+        ],
+        [
+          "连接",
+          "对照专业图纸和现场接头检查记录"
+        ]
+      ],
+      "takeaway": "把不能顺利交接的项目在设计冻结前列明，交给对应的负责方确认。"
+    },
+    "recall_prompt": "决定一个部件能否预制，除了工厂制造能力还要核对什么？",
+    "citations": [
+      {
+        "source_id": "guide-mic-dfma",
+        "locator": "§2 Early Feasibility Checks、§3 DfMA Design Coordination Checklist、§4 Logistics and Site Interface Planning、§5 Deliverable Essentials"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "check-site-readiness",
+    "title": "开工前核对哪些现场条件",
+    "primary_topic_id": "cn-site-establishment",
+    "related_topic_ids": [
+      "cn-construction-documentation"
+    ],
+    "stage_ids": [
+      "construction"
+    ],
+    "aliases": [
+      "三通一平",
+      "临水临电",
+      "围挡",
+      "开工准备"
+    ],
+    "objective": "把允许开工的文件与现场就绪的证据分别核对。",
+    "explanation": "开工准备表分别记录允许实施的工作范围、已交接的场地条件和临时设施的验收或确认。接水、接电和进场道路由负责单位按项目及当地要求落实，明确堵点和责任人。",
+    "misconception": "围挡和施工电源已到位，就可以直接启动任何土建工作。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工配合",
+      "use_scale": "一处准备进场的虚构办公项目",
+      "available_evidence": [
+        "现场围挡已完成的照片",
+        "拟用道路和临时设施布置图"
+      ],
+      "missing_evidence": [
+        "与作业范围相符的开工依据",
+        "临时设施的交接和核验记录"
+      ]
+    },
+    "example": {
+      "title": "区分三个准备状态",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "允许实施的工作",
+          "核对相应许可或书面依据和覆盖范围"
+        ],
+        [
+          "场地移交",
+          "核对现场边界、管线资料与进场条件"
+        ],
+        [
+          "临水、临电和通道",
+          "核对负责方的接驳及验收记录"
+        ]
+      ],
+      "takeaway": "让准备事项与允许开展的作业范围相互对应。有缺项时先列清责任和待补材料。"
+    },
+    "recall_prompt": "为什么许可文件和现场就绪记录要分开？",
+    "citations": [
+      {
+        "source_id": "guide-site-establishment",
+        "locator": "§2 Pre-Construction Readiness Gate、§5 Utility and Undertaker Liaison、§7 Mobilisation Pack"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "plan-around-inspection-holds",
+    "title": "施工工序什么时候能穿插",
+    "primary_topic_id": "cn-construction-programme",
+    "related_topic_ids": [
+      "cn-site-supervision"
+    ],
+    "stage_ids": [
+      "construction"
+    ],
+    "aliases": [
+      "施工计划",
+      "工序穿插",
+      "验收节点",
+      "look-ahead"
+    ],
+    "objective": "区分能并行的工作和必须等前置条件完成的工作。",
+    "explanation": "给每道工序写清工作面、责任人、进入条件和检查节点。并行有效的前提是工作面不冲突、前序成果明确、相应检查保留。单看横道图颜色无法判断。",
+    "misconception": "把两道工序画在同一周，就证明现场可以安全并行。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工配合",
+      "use_scale": "虚构办公楼的两层吊顶交叉施工",
+      "available_evidence": [
+        "两层的工序计划",
+        "隐蔽工程检查点列表"
+      ],
+      "missing_evidence": [
+        "各层实际完成和准入状态",
+        "施工、监理及设计相关责任人的接口确认"
+      ]
+    },
+    "example": {
+      "title": "同一周两层能做什么",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "上层",
+          "设备安装已完成，等待封板前核查"
+        ],
+        [
+          "下层",
+          "独立区域可以进行经安排的材料准备"
+        ],
+        [
+          "封板",
+          "对应工作面在检查与确认完成后安排"
+        ]
+      ],
+      "takeaway": "并行安排是按工作面确认的。尚未完成的检查节点应保留在计划中。"
+    },
+    "recall_prompt": "判断两道工序能否穿插，要在计划上查哪些信息？",
+    "citations": [
+      {
+        "source_id": "guide-construction-programme",
+        "locator": "§2 Swimlane Index、§5 Interface Rules、§7 Six Checks Before Accepting a Programme Narrative"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "raise-site-safety-gates",
+    "title": "施工风险怎样进入专项管理",
+    "primary_topic_id": "cn-construction-health-safety",
+    "related_topic_ids": [
+      "cn-site-supervision"
+    ],
+    "stage_ids": [
+      "construction"
+    ],
+    "aliases": [
+      "危大工程",
+      "专项施工方案",
+      "现场安全",
+      "风险清单"
+    ],
+    "objective": "从风险线索识别缺失的责任、专项评估和作业文件。",
+    "explanation": "用场地资料、拟施工活动和周边条件整理风险项。发现可能属于危大工程的作业时，由责任方按适用规则判定，核对所需专项方案与实施前的程序。学习案例不作现场批准。",
+    "misconception": "风险表只写一句注意安全，就可以用来批准有重大风险的作业。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工配合",
+      "use_scale": "紧邻已有建筑、拟开挖的虚构场地",
+      "available_evidence": [
+        "初步开挖范围和邻近建筑位置",
+        "现场风险登记表"
+      ],
+      "missing_evidence": [
+        "完整勘察和周边资料",
+        "负责方的工程类别判断及对应专项资料"
+      ]
+    },
+    "example": {
+      "title": "风险登记要能够追到处理人",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "邻近已有建筑",
+          "记录位置及缺少的周边资料"
+        ],
+        [
+          "拟开挖作业",
+          "请责任方核对类别与专项要求"
+        ],
+        [
+          "拟开始日期",
+          "与专项程序、交底和现场条件核对"
+        ]
+      ],
+      "takeaway": "作业条件不能用概括性提示替代。尚未确认时，把作业前置条件和负责方写进台账。"
+    },
+    "recall_prompt": "收到可能涉及危大工程的线索后，要补什么资料？",
+    "citations": [
+      {
+        "source_id": "guide-construction-health-safety",
+        "locator": "§2 Health and Safety Strategy、§3 Risk Assessments、§7 Design and Management Coordination"
+      },
+      {
+        "source_id": "construction-high-risk-works-rules",
+        "locator": "第5–7、10–12条"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "separate-traffic-assessments",
+    "title": "规划交通和施工交通分别看什么",
+    "primary_topic_id": "cn-traffic-coordination",
+    "related_topic_ids": [
+      "cn-spatial-planning"
+    ],
+    "stage_ids": [
+      "scheme"
+    ],
+    "aliases": [
+      "交通影响评价",
+      "施工交通",
+      "占道",
+      "人车分流"
+    ],
+    "objective": "区分运营时的交通影响和施工阶段的临时交通。",
+    "explanation": "把将来使用时的车流、人流和停车影响，与施工期间的运输、出入口、行人保护及临时占道分开记录。是否需专项评价或审批，由项目内容和所在地规则决定。",
+    "misconception": "运营交通评价已做，就可用同一份文件作为施工临时占道的依据。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "方案设计",
+      "use_scale": "靠近公交站的虚构公共建筑改建",
+      "available_evidence": [
+        "拟建出入口草图",
+        "拟用施工车辆路线"
+      ],
+      "missing_evidence": [
+        "高峰期周边道路和行人现状",
+        "所在地交通评价和临时道路使用要求"
+      ]
+    },
+    "example": {
+      "title": "为不同阶段选择对应证据",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "投用以后",
+          "核对访客、停车、公交站和道路的运营影响"
+        ],
+        [
+          "施工期间",
+          "检查运输时段、出入口及绕行保护"
+        ],
+        [
+          "用到公共道路",
+          "向负责方核对当地临时占用和协调程序"
+        ]
+      ],
+      "takeaway": "在总平面分别标注长期和临时方案，避免把一个阶段的结论直接用于另一阶段。"
+    },
+    "recall_prompt": "运营交通研究和施工交通方案分别回答什么？",
+    "citations": [
+      {
+        "source_id": "guide-traffic-coordination",
+        "locator": "§1 Scope、§4 Planning-Stage TIA、§5 Construction Traffic Management、§6 Submission Workflow"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "confirm-telecom-before-digging",
+    "title": "开挖前怎样核对通信管线",
+    "primary_topic_id": "cn-telecom-coordination",
+    "related_topic_ids": [
+      "cn-site-supervision"
+    ],
+    "stage_ids": [
+      "construction"
+    ],
+    "aliases": [
+      "通信管线",
+      "运营商",
+      "管线探测",
+      "迁改"
+    ],
+    "objective": "把运营商记录、现场复核和书面交底连起来。",
+    "explanation": "先查询已有地下管线资料并联系设施权属或运营单位。将资料与经负责方确认的现场探测结果对照，在作业前明确保护、迁改或继续复核的范围。",
+    "misconception": "旧平面没画一条线，就能断定该处没有在用通信设施。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工配合",
+      "use_scale": "拟开挖入口沟槽的虚构改造项目",
+      "available_evidence": [
+        "旧竣工图和开挖范围草图",
+        "附近井盖的现场照片"
+      ],
+      "missing_evidence": [
+        "运营商或权属单位记录",
+        "经负责方确认的现场定位与保护要求"
+      ]
+    },
+    "example": {
+      "title": "记录每条证据能回答的问题",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "旧图",
+          "提供查找线索及版本线索"
+        ],
+        [
+          "井盖与现场复核",
+          "帮助核对设施位置和实际状态"
+        ],
+        [
+          "权属方书面确认",
+          "说明联络渠道及保护或迁改要求"
+        ]
+      ],
+      "takeaway": "让施工、业主和权属单位清楚现场已知的管线、未核实的范围与下一步。"
+    },
+    "recall_prompt": "开挖前发现图纸没有标注的通信井盖，应找谁和查什么？",
+    "citations": [
+      {
+        "source_id": "guide-telecom-coordination",
+        "locator": "§3 Coordination Framework、§4 Site-Establishment Interface、§5 Construction Coordination"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "compare-delivery-routes",
+    "title": "传统招采与工程总承包怎样比较",
+    "primary_topic_id": "cn-procurement-strategy",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "传统招标",
+      "工程总承包",
+      "EPC",
+      "发包人要求"
+    ],
+    "objective": "用设计控制、工期和责任分配比较两种承发包路径。",
+    "explanation": "比较方案时先写清业主希望控制什么、已有设计到什么深度、接口责任如何分配。将适用的招采约束和审批阶段作为独立核对项，再讨论合同与发包范围。",
+    "misconception": "只看到希望尽快开工，就能直接选工程总承包。工期目标无法回答设计控制和招采前提。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "业主尚未确定交付方式的虚构公共项目",
+      "available_evidence": [
+        "初步的工期和造价目标",
+        "业主列出的功能要求"
+      ],
+      "missing_evidence": [
+        "投资和招采适用条件",
+        "业主拟保留的设计决定及发包人要求"
+      ]
+    },
+    "example": {
+      "title": "用相同问题比较两种路径",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "设计控制",
+          "明确哪些决定由业主保留，哪些交由承包范围"
+        ],
+        [
+          "接口责任",
+          "列出设计、采购、施工职责和交接条件"
+        ],
+        [
+          "发包条件",
+          "核对现有设计深度、审批和适用招采要求"
+        ]
+      ],
+      "takeaway": "把两种路径按相同条件比较。发现关键前提未确认时，记录需补齐的决定。"
+    },
+    "recall_prompt": "比较传统招采与工程总承包时，哪些前提应先确认？",
+    "citations": [
+      {
+        "source_id": "guide-procurement-strategy",
+        "locator": "§1 Route Decision Guide、§2 Summary Comparison、§6 Stage-Gate Outputs"
+      },
+      {
+        "source_id": "building-epc-measures",
+        "locator": "第3、7、9条"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "document-a-contract-change",
+    "title": "合同变更怎样留齐记录",
+    "primary_topic_id": "cn-tender-contract-administration",
+    "related_topic_ids": [
+      "cn-site-supervision"
+    ],
+    "stage_ids": [
+      "construction"
+    ],
+    "aliases": [
+      "合同变更",
+      "工程签证",
+      "变更指令",
+      "合同管理"
+    ],
+    "objective": "分清讨论、正式指令、现场事实和后续计量。",
+    "explanation": "从变化提出到批准、实施和计量分阶段留痕。项目适用合同决定谁能指示、哪份文件用于确认量价和工期。现场签认记录事实，也要确认其授权和用途。",
+    "misconception": "聊天里有人同意，现场记录就自动证明新增费用已获批准。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工配合",
+      "use_scale": "拟调整门厅饰面的虚构施工合同",
+      "available_evidence": [
+        "原合同技术要求",
+        "变更会会议记录"
+      ],
+      "missing_evidence": [
+        "合同列明的授权及变更程序",
+        "正式指令和量价、工期影响资料"
+      ]
+    },
+    "example": {
+      "title": "一项改动需要哪些记录",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "提出改动",
+          "记录提出人、原因和涉及图纸"
+        ],
+        [
+          "授权和指令",
+          "按合同确认谁能发出及批准范围"
+        ],
+        [
+          "实施和计量",
+          "记录实际工作，并分别核对量价和工期"
+        ]
+      ],
+      "takeaway": "把待评估、已指示和已实施分开记录，便于核查责任与后续计量。"
+    },
+    "recall_prompt": "合同变更为什么要区分现场签认和正式指令？",
+    "citations": [
+      {
+        "source_id": "guide-tender-contract-administration",
+        "locator": "§5 Tender Queries, Addenda, and Assessment、§7 Variations and Change Control、§8 Certification and Payment Interfaces"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "read-cost-plan-and-boq",
+    "title": "造价估算与工程量清单怎么用",
+    "primary_topic_id": "cn-cost-consultancy",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "造价",
+      "成本计划",
+      "工程量清单",
+      "BoQ"
+    ],
+    "objective": "看懂不同设计深度下造价文件能回答的问题。",
+    "explanation": "估算用已知规模、设计方向和假设判断预算风险，随设计成熟迭代。工程量清单要有可追溯的计量口径、项目描述和数量来源。不同阶段的预算比较应对齐范围和假设。",
+    "misconception": "把概算或估算中的一笔总额改个标题，就可以作为招标清单发出。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "虚构展厅项目前期造价交流",
+      "available_evidence": [
+        "初步平面和面积信息",
+        "业主预算目标与估算说明"
+      ],
+      "missing_evidence": [
+        "施工图及对应技术规格",
+        "项目采用的计量依据和数量来源"
+      ]
+    },
+    "example": {
+      "title": "区别文件的用途和精度",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "前期估算",
+          "比较方案方向和预算风险，记录关键假设"
+        ],
+        [
+          "设计阶段成本计划",
+          "跟踪调整的系统和用量，对齐预算范围"
+        ],
+        [
+          "工程量清单",
+          "根据设计及计量依据说明项目和数量"
+        ]
+      ],
+      "takeaway": "当设计深度有限时记录估算依据与不确定项，待资料达到清单需要后再编制。"
+    },
+    "recall_prompt": "为什么不能把估算数字直接当成工程量清单？",
+    "citations": [
+      {
+        "source_id": "guide-cost-consultancy",
+        "locator": "§2 Feasibility, Benchmarking, and Budget、§3 Design-Stage Cost Control、§5 Cost Plans, Cash Flow, and Bills"
+      },
+      {
+        "source_id": "boq-pricing-announcement",
+        "locator": "发布公告及采用版本核对"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "turn-risk-into-decisions",
+    "title": "项目风险如何转成决定",
+    "primary_topic_id": "cn-project-management",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "项目管理",
+      "风险台账",
+      "决策日志",
+      "开工条件"
+    ],
+    "objective": "用日期、负责人和证据把风险转成行动。",
+    "explanation": "把风险的当前事实、影响、待决定事项、责任人和期限分开。例会检查旧事项是否有可查的证据关单，变化同步回写到计划及预算。",
+    "misconception": "把风险列进会议纪要，就说明它已有可执行的处理计划。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "虚构公共建筑的初设项目",
+      "available_evidence": [
+        "会议记录和目标工期",
+        "各专业当前的任务列表"
+      ],
+      "missing_evidence": [
+        "设备供应和报批节点的核实结果",
+        "每个待决定事项的负责人和期限"
+      ]
+    },
+    "example": {
+      "title": "把一条风险拆成可跟进的记录",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "事实",
+          "设备选型尚未确认，机房尺寸依赖结果"
+        ],
+        [
+          "影响",
+          "建筑和机电详图无法同时冻结"
+        ],
+        [
+          "下一步",
+          "明确负责方、提交资料和决策截止时间"
+        ]
+      ],
+      "takeaway": "把确认决定的证据放进台账，再更新受影响的工序和图纸。"
+    },
+    "recall_prompt": "一条可跟进的风险记录至少需要哪些内容？",
+    "citations": [
+      {
+        "source_id": "guide-project-management",
+        "locator": "§4 Project Delivery Plan、§5 Risk, Value, and Design Review、§10 Client Reporting"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "read-design-fee-scope",
+    "title": "设计报价怎样看服务范围",
+    "primary_topic_id": "cn-fee-proposal-strategy",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "设计收费",
+      "服务范围",
+      "追加服务",
+      "设计报价"
+    ],
+    "objective": "比较报价时，核对成果、轮次、假设和新增工作处理。",
+    "explanation": "把报价拆成阶段成果、专业接口、意见轮次及附加服务。对不清楚的条件写明假设，新增事项记录对范围、进度和费用的影响，再按约定确认。",
+    "misconception": "两个报价都写含方案设计，就意味着交付成果、修改次数和配合服务完全一致。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "虚构业主比较两份初设阶段报价",
+      "available_evidence": [
+        "两份书面报价",
+        "业主初步的交付清单"
+      ],
+      "missing_evidence": [
+        "各报价假定的审查轮次",
+        "专业配合、驻场与新增工作的书面处理方式"
+      ]
+    },
+    "example": {
+      "title": "把报价放到相同的范围表",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "成果",
+          "逐项核对图纸、表格和提交版本"
+        ],
+        [
+          "服务条件",
+          "核对轮次、接口和业主提供资料"
+        ],
+        [
+          "新增工作",
+          "记录触发条件以及确认方式"
+        ]
+      ],
+      "takeaway": "先对齐服务范围，再比较同口径的报价，最终按双方书面约定执行。"
+    },
+    "recall_prompt": "在比较设计费之前，先对齐哪些范围条件？",
+    "citations": [
+      {
+        "source_id": "guide-fee-proposal-strategy",
+        "locator": "§3 Scope Framing for Fee Bids、§4 Scope Creep Management、§5 Additional Services Definition"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "track-design-invoice-evidence",
+    "title": "怎样跟进设计阶段回款",
+    "primary_topic_id": "cn-cashflow-debt-recovery",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "completion"
+    ],
+    "aliases": [
+      "回款",
+      "付款节点",
+      "对账",
+      "设计发票"
+    ],
+    "objective": "把交付、付款条件、开票和催办分开记录。",
+    "explanation": "先查合同约定的付款触发条件，再收集签收、核验或其他相应证据。用一张表分别记录交付日期、开票、应付日期和对方反馈。出现争议时保留记录并按项目流程转办。",
+    "misconception": "文件已发给对方，就可以把所有尚未付款的款项直接记为逾期。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "竣工联合验收/备案",
+      "use_scale": "虚构项目交付阶段的设计费对账",
+      "available_evidence": [
+        "设计成果发出记录",
+        "合同付款条目"
+      ],
+      "missing_evidence": [
+        "客户签收或相应核验资料",
+        "已提交发票及客户付款流程状态"
+      ]
+    },
+    "example": {
+      "title": "拆开四个回款状态",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "交付",
+          "保存发文编号和送达记录"
+        ],
+        [
+          "付款条件",
+          "对照合同核对证据和处理时间"
+        ],
+        [
+          "开票与跟进",
+          "记录发票、送达、对方答复和下一次跟进"
+        ]
+      ],
+      "takeaway": "用事实跟进缺少的环节，并在需要时交给负责方评估进一步安排。"
+    },
+    "recall_prompt": "发现设计费尚未到账，要先核对哪些状态？",
+    "citations": [
+      {
+        "source_id": "guide-cashflow-debt-recovery",
+        "locator": "§2 Milestone-Linked Billing、§3 Invoicing Execution Standard、§4 Aged Debt Control Framework"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "level-design-team-capacity",
+    "title": "多项目同时出图怎样排人",
+    "primary_topic_id": "cn-project-resource-levelling",
+    "related_topic_ids": [
+      "cn-plan-of-work"
+    ],
+    "stage_ids": [
+      "drawings"
+    ],
+    "aliases": [
+      "资源平衡",
+      "人力计划",
+      "出图容量",
+      "复核工时"
+    ],
+    "objective": "按任务、技能和复核窗口分配有限的团队时间。",
+    "explanation": "先列各任务的交付窗口、所需人员角色和复核条件，再把可用时间按人员与日期展开。发现冲突时，比较错峰、转移可分开的工作或请负责方调整交付安排。",
+    "misconception": "团队总人数够用，就能应付所有同一时段的专业复核。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "施工图设计",
+      "use_scale": "两个虚构项目安排在同一周发图",
+      "available_evidence": [
+        "两份发图计划",
+        "设计、绘图和复核人员的可用时间"
+      ],
+      "missing_evidence": [
+        "两项目共用复核人的确认窗口",
+        "能否错开的交付项及责任人意见"
+      ]
+    },
+    "example": {
+      "title": "把需求定位到某类人员和时段",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "图纸编制",
+          "列可以独立分配的绘图任务"
+        ],
+        [
+          "跨专业协调",
+          "安排设计人和对接人同时可用的时段"
+        ],
+        [
+          "出图复核",
+          "单列共有复核人的窗口和冲突"
+        ]
+      ],
+      "takeaway": "优先解决不可替代的复核冲突，调整后确认新的发图条件和负责人。"
+    },
+    "recall_prompt": "同时出图时，为什么不能只用总人数安排任务？",
+    "citations": [
+      {
+        "source_id": "guide-project-resource-levelling",
+        "locator": "§2 Profit vs Progress Framework、§5 Resource Levelling Actions、§6 Reporting Cadence and Ownership"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "compare-appointment-and-pi-cover",
+    "title": "设计责任怎样与保险范围对照",
+    "primary_topic_id": "cn-professional-indemnity",
+    "related_topic_ids": [
+      "cn-site-supervision"
+    ],
+    "stage_ids": [
+      "preliminary"
+    ],
+    "aliases": [
+      "职业责任保险",
+      "责任范围",
+      "依赖函",
+      "PI"
+    ],
+    "objective": "用服务、相关方、除外情形和书面确认识别责任与保险的缺口。",
+    "explanation": "把合同草案、服务范围、允许依赖成果的相关方和保单条件并排对照。发现新增责任或未覆盖的事项，记录并交给负责方、保险专业人员和法律人员核对。案例只演示收资与协调。",
+    "misconception": "已有职业责任保险，就可以默认所有项目、服务和第三方承诺都有覆盖。",
+    "case_context": {
+      "fictional": true,
+      "city_district": "虚构项目，未给定城市或区县",
+      "stage": "初步设计",
+      "use_scale": "需向额外使用方提供设计成果的虚构办公项目",
+      "available_evidence": [
+        "设计聘任草案",
+        "业主要求额外使用设计成果的来函"
+      ],
+      "missing_evidence": [
+        "保单合同及批单",
+        "书面确认谁可依赖、范围及审查意见"
+      ]
+    },
+    "example": {
+      "title": "用问题表识别缺口",
+      "note": "本例的项目、文件和情况用于练习。实际项目应核对相应的依据和现场资料。",
+      "columns": [
+        "检查对象",
+        "怎样核对"
+      ],
+      "rows": [
+        [
+          "服务范围",
+          "核对新增义务与原聘任约定"
+        ],
+        [
+          "可以依赖的相关方",
+          "记录对象、用途和需确认的支持范围"
+        ],
+        [
+          "保险条件",
+          "由负责方核对保单、除外、期限和批单"
+        ]
+      ],
+      "takeaway": "把未经确认的新增承诺列为待书面审查，再由相应负责人决定如何回复。"
+    },
+    "recall_prompt": "发现第三方拟依赖设计成果时，先核对哪些文件？",
+    "citations": [
+      {
+        "source_id": "guide-professional-indemnity",
+        "locator": "§2 PI Insurance for High-Rise Projects、§4 Duty of Care Letters、§5 Risk Coordination Workflow"
+      }
+    ],
+    "reviewed_on": "2026-11-30"
   }
 ]

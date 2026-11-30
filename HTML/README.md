@@ -1,6 +1,6 @@
 # 建筑实务图册 · Mainland China Architecture Revision Atlas
 
-The pilot is a Simplified Chinese study site built from the Mainland architect skill. It includes a catalogue of 45 topics, five project stages, eight lessons, 16 practice items and four interactive atlas views. Readers can reach the same lessons through **按主题** or **按项目阶段**.
+The atlas is a Simplified Chinese study site built from the Mainland architect skill. It includes 45 topics, five project stages, 34 lessons, 68 practice items and four interactive atlas views. It includes the eight starter lessons and lessons for all 26 topics previously marked **待编写**. The 12 **延伸阅读** topics retain their reviewed reading pointers. Readers can reach the same lessons through **按主题** or **按项目阶段**.
 
 ## Build and serve
 
@@ -37,7 +37,7 @@ For a local subdirectory check, copy the contents of `public/` into an `atlas/` 
 
 1. Edit the authored records in `content/`. Keep lesson and question IDs stable, and increment a question’s revision when its answer changes.
 2. Check the lesson, feedback and source locators against the Mainland skill and applicable publications. If a source fingerprint changes, the build identifies the dependent records. Re-review them before updating the fingerprint and review date. The comparison normalizes line endings for text sources.
-3. Rebuild and rerun the checks. The pilot profile requires a taught lesson from each stage and one scored scenario and one recall card per lesson.
+3. Rebuild and rerun the checks. The `pilot` build profile requires the eight starter lessons, a taught lesson from each stage, and one scored scenario and one recall card per lesson.
 
 The [specification](SPEC.md), [pilot plan](PILOT-PLAN.md), and [editorial review](content/REVIEW.md) document the intended journeys, verification results, and source checks.
 

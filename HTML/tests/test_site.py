@@ -116,7 +116,9 @@ class SiteTests(unittest.TestCase):
 
     def test_practice_publishes_both_kinds_and_local_citations(self):
         data = json.loads((self.output / "practice/revision-data.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(data["lessons"]), 8)
+        self.assertGreaterEqual(len(data["lessons"]), 34)
+        for lesson in data["lessons"]:
+            self.assertTrue(self.destination(self.output / "index.html", lesson["url"]).is_file(), lesson["url"])
         self.assertCountEqual([(item["lesson_id"], item["kind"]) for item in data["questions"]],
                               [(lesson["id"], kind) for lesson in data["lessons"] for kind in ("recall", "scenario")])
         for item in data["questions"]:

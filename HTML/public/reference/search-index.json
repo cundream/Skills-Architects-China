@@ -292,6 +292,630 @@
     ]
   },
   {
+    "kind": "lesson",
+    "title": "让方案回应场地",
+    "url": "lessons/design-for-the-site/",
+    "aliases": [
+      "场地回应",
+      "遮雨",
+      "设计取舍"
+    ],
+    "summary": "从天气、人流与维护条件解释一项设计取舍。",
+    "contexts": [
+      {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "把任务书变成房间表",
+    "url": "lessons/from-brief-to-room-list/",
+    "aliases": [
+      "房间表",
+      "功能策划",
+      "相邻关系",
+      "space programme"
+    ],
+    "summary": "把人数、使用时段和相邻关系转成可核对的需求。",
+    "contexts": [
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "综合体怎样组织人流",
+    "url": "lessons/separate-mixed-use-flows/",
+    "aliases": [
+      "业态",
+      "人流组织",
+      "混合用途",
+      "mixed-use"
+    ],
+    "summary": "用一张动线表找出不同用途之间的接口。",
+    "contexts": [
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "土地出让条件怎么核对",
+    "url": "lessons/check-land-and-planning-records/",
+    "aliases": [
+      "土地出让合同",
+      "规划条件",
+      "控规",
+      "用地性质"
+    ],
+    "summary": "分清合同义务、规划控制和技术条件。",
+    "contexts": [
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "历史建筑改造先查什么",
+    "url": "lessons/check-heritage-before-reuse/",
+    "aliases": [
+      "历史建筑",
+      "保护图则",
+      "活化利用",
+      "heritage"
+    ],
+    "summary": "在设计前核对保护身份、范围，以及拟改动会碰到的保护要素。",
+    "contexts": [
+      {
+        "topic": "cn-heritage-conservation",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "既有建筑改造前要查什么",
+    "url": "lessons/survey-before-alterations/",
+    "aliases": [
+      "改造",
+      "扩建",
+      "改变使用功能",
+      "既有建筑"
+    ],
+    "summary": "按拟改动影响确定收资与专业复核任务。",
+    "contexts": [
+      {
+        "topic": "cn-alterations-additions",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "小工程先分清影响",
+    "url": "lessons/classify-small-works-by-impact/",
+    "aliases": [
+      "小型工程",
+      "装修范围",
+      "防火门",
+      "小工程手续"
+    ],
+    "summary": "用改动的性质判断需要收集的证据。",
+    "contexts": [
+      {
+        "topic": "cn-minor-works",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "发现与批准图不符怎么办",
+    "url": "lessons/record-approved-and-built-differences/",
+    "aliases": [
+      "违法建设",
+      "批建不符",
+      "现状测绘",
+      "整改"
+    ],
+    "summary": "把差异记录到可供复核的问题清单。",
+    "contexts": [
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "隔声问题先找声音路径",
+    "url": "lessons/trace-sound-paths/",
+    "aliases": [
+      "空气声",
+      "撞击声",
+      "侧向传声",
+      "隔声"
+    ],
+    "summary": "从声源到受影响房间，识别空气声、撞击声和侧向传声。",
+    "contexts": [
+      {
+        "topic": "cn-acoustic-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "结构方案先协调什么",
+    "url": "lessons/coordinate-structure-early/",
+    "aliases": [
+      "柱网",
+      "结构体系",
+      "荷载",
+      "抗侧力"
+    ],
+    "summary": "在专业复核前找出柱网、竖向传力与机电接口的冲突。",
+    "contexts": [
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "机电系统要留哪些空间",
+    "url": "lessons/reserve-services-and-access/",
+    "aliases": [
+      "机电",
+      "机房",
+      "竖井",
+      "检修空间",
+      "MEP"
+    ],
+    "summary": "用剖面串起设备、管井、使用空间和检修路线。",
+    "contexts": [
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "材料替代先比哪些证据",
+    "url": "lessons/compare-material-substitutions/",
+    "aliases": [
+      "材料替代",
+      "技术规格",
+      "检验报告",
+      "样板"
+    ],
+    "summary": "用同一份证据清单比较原选材和替代选材。",
+    "contexts": [
+      {
+        "topic": "cn-material-selection",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "预制模块怎样从工厂到现场",
+    "url": "lessons/check-module-interfaces/",
+    "aliases": [
+      "装配式",
+      "模块",
+      "DfMA",
+      "工厂验收"
+    ],
+    "summary": "把模块设计、运输和现场接口放进同一个核对表。",
+    "contexts": [
+      {
+        "topic": "cn-mic-dfma",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "开工前核对哪些现场条件",
+    "url": "lessons/check-site-readiness/",
+    "aliases": [
+      "三通一平",
+      "临水临电",
+      "围挡",
+      "开工准备"
+    ],
+    "summary": "把允许开工的文件与现场就绪的证据分别核对。",
+    "contexts": [
+      {
+        "topic": "cn-site-establishment",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "施工工序什么时候能穿插",
+    "url": "lessons/plan-around-inspection-holds/",
+    "aliases": [
+      "施工计划",
+      "工序穿插",
+      "验收节点",
+      "look-ahead"
+    ],
+    "summary": "区分能并行的工作和必须等前置条件完成的工作。",
+    "contexts": [
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "施工风险怎样进入专项管理",
+    "url": "lessons/raise-site-safety-gates/",
+    "aliases": [
+      "危大工程",
+      "专项施工方案",
+      "现场安全",
+      "风险清单"
+    ],
+    "summary": "从风险线索识别缺失的责任、专项评估和作业文件。",
+    "contexts": [
+      {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "规划交通和施工交通分别看什么",
+    "url": "lessons/separate-traffic-assessments/",
+    "aliases": [
+      "交通影响评价",
+      "施工交通",
+      "占道",
+      "人车分流"
+    ],
+    "summary": "区分运营时的交通影响和施工阶段的临时交通。",
+    "contexts": [
+      {
+        "topic": "cn-traffic-coordination",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "开挖前怎样核对通信管线",
+    "url": "lessons/confirm-telecom-before-digging/",
+    "aliases": [
+      "通信管线",
+      "运营商",
+      "管线探测",
+      "迁改"
+    ],
+    "summary": "把运营商记录、现场复核和书面交底连起来。",
+    "contexts": [
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "传统招采与工程总承包怎样比较",
+    "url": "lessons/compare-delivery-routes/",
+    "aliases": [
+      "传统招标",
+      "工程总承包",
+      "EPC",
+      "发包人要求"
+    ],
+    "summary": "用设计控制、工期和责任分配比较两种承发包路径。",
+    "contexts": [
+      {
+        "topic": "cn-procurement-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "合同变更怎样留齐记录",
+    "url": "lessons/document-a-contract-change/",
+    "aliases": [
+      "合同变更",
+      "工程签证",
+      "变更指令",
+      "合同管理"
+    ],
+    "summary": "分清讨论、正式指令、现场事实和后续计量。",
+    "contexts": [
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "造价估算与工程量清单怎么用",
+    "url": "lessons/read-cost-plan-and-boq/",
+    "aliases": [
+      "造价",
+      "成本计划",
+      "工程量清单",
+      "BoQ"
+    ],
+    "summary": "看懂不同设计深度下造价文件能回答的问题。",
+    "contexts": [
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "项目风险如何转成决定",
+    "url": "lessons/turn-risk-into-decisions/",
+    "aliases": [
+      "项目管理",
+      "风险台账",
+      "决策日志",
+      "开工条件"
+    ],
+    "summary": "用日期、负责人和证据把风险转成行动。",
+    "contexts": [
+      {
+        "topic": "cn-project-management",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "设计报价怎样看服务范围",
+    "url": "lessons/read-design-fee-scope/",
+    "aliases": [
+      "设计收费",
+      "服务范围",
+      "追加服务",
+      "设计报价"
+    ],
+    "summary": "比较报价时，核对成果、轮次、假设和新增工作处理。",
+    "contexts": [
+      {
+        "topic": "cn-fee-proposal-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "怎样跟进设计阶段回款",
+    "url": "lessons/track-design-invoice-evidence/",
+    "aliases": [
+      "回款",
+      "付款节点",
+      "对账",
+      "设计发票"
+    ],
+    "summary": "把交付、付款条件、开票和催办分开记录。",
+    "contexts": [
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "多项目同时出图怎样排人",
+    "url": "lessons/level-design-team-capacity/",
+    "aliases": [
+      "资源平衡",
+      "人力计划",
+      "出图容量",
+      "复核工时"
+    ],
+    "summary": "按任务、技能和复核窗口分配有限的团队时间。",
+    "contexts": [
+      {
+        "topic": "cn-project-resource-levelling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "lesson",
+    "title": "设计责任怎样与保险范围对照",
+    "url": "lessons/compare-appointment-and-pi-cover/",
+    "aliases": [
+      "职业责任保险",
+      "责任范围",
+      "依赖函",
+      "PI"
+    ],
+    "summary": "用服务、相关方、除外情形和书面确认识别责任与保险的缺口。",
+    "contexts": [
+      {
+        "topic": "cn-professional-indemnity",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
     "kind": "topic",
     "title": "建筑实务入门",
     "url": "topics/foundations-and-design/cn-architect-foundations/",
@@ -314,8 +938,8 @@
     "contexts": [
       {
         "topic": "cn-design-theory",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "scheme",
+        "coverage": "lesson"
       }
     ]
   },
@@ -328,8 +952,8 @@
     "contexts": [
       {
         "topic": "cn-building-programming",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "scheme",
+        "coverage": "lesson"
       }
     ]
   },
@@ -342,8 +966,8 @@
     "contexts": [
       {
         "topic": "cn-building-typology",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "scheme",
+        "coverage": "lesson"
       }
     ]
   },
@@ -394,7 +1018,7 @@
       {
         "topic": "cn-lease-compliance",
         "stage": "scheme",
-        "coverage": "planned"
+        "coverage": "lesson"
       }
     ]
   },
@@ -407,8 +1031,8 @@
     "contexts": [
       {
         "topic": "cn-heritage-conservation",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "scheme",
+        "coverage": "lesson"
       }
     ]
   },
@@ -421,8 +1045,8 @@
     "contexts": [
       {
         "topic": "cn-alterations-additions",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -435,8 +1059,8 @@
     "contexts": [
       {
         "topic": "cn-minor-works",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "drawings",
+        "coverage": "lesson"
       }
     ]
   },
@@ -449,8 +1073,8 @@
     "contexts": [
       {
         "topic": "cn-unauthorised-building-works",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "construction",
+        "coverage": "lesson"
       }
     ]
   },
@@ -550,6 +1174,11 @@
     "contexts": [
       {
         "topic": "cn-daylighting-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
         "stage": "scheme",
         "coverage": "lesson"
       }
@@ -564,8 +1193,8 @@
     "contexts": [
       {
         "topic": "cn-acoustic-design",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -579,7 +1208,7 @@
       {
         "topic": "cn-structural-systems",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
       }
     ]
   },
@@ -593,7 +1222,7 @@
       {
         "topic": "cn-building-services",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
       }
     ]
   },
@@ -606,8 +1235,8 @@
     "contexts": [
       {
         "topic": "cn-material-selection",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "drawings",
+        "coverage": "lesson"
       }
     ]
   },
@@ -620,8 +1249,8 @@
     "contexts": [
       {
         "topic": "cn-mic-dfma",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -706,6 +1335,11 @@
         "topic": "cn-construction-documentation",
         "stage": "drawings",
         "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -718,7 +1352,22 @@
     "contexts": [
       {
         "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
         "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
         "coverage": "lesson"
       }
     ]
@@ -751,8 +1400,8 @@
     "contexts": [
       {
         "topic": "cn-site-establishment",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "construction",
+        "coverage": "lesson"
       }
     ]
   },
@@ -766,7 +1415,7 @@
       {
         "topic": "cn-construction-programme",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       }
     ]
   },
@@ -781,6 +1430,11 @@
         "topic": "cn-site-supervision",
         "stage": "construction",
         "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -793,8 +1447,8 @@
     "contexts": [
       {
         "topic": "cn-construction-health-safety",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "construction",
+        "coverage": "lesson"
       }
     ]
   },
@@ -807,8 +1461,8 @@
     "contexts": [
       {
         "topic": "cn-traffic-coordination",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "scheme",
+        "coverage": "lesson"
       }
     ]
   },
@@ -821,8 +1475,8 @@
     "contexts": [
       {
         "topic": "cn-telecom-coordination",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "construction",
+        "coverage": "lesson"
       }
     ]
   },
@@ -863,8 +1517,8 @@
     "contexts": [
       {
         "topic": "cn-procurement-strategy",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -877,8 +1531,8 @@
     "contexts": [
       {
         "topic": "cn-tender-contract-administration",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "construction",
+        "coverage": "lesson"
       }
     ]
   },
@@ -892,7 +1546,7 @@
       {
         "topic": "cn-cost-consultancy",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
       }
     ]
   },
@@ -906,7 +1560,12 @@
       {
         "topic": "cn-project-management",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -919,8 +1578,8 @@
     "contexts": [
       {
         "topic": "cn-fee-proposal-strategy",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -933,8 +1592,8 @@
     "contexts": [
       {
         "topic": "cn-cashflow-debt-recovery",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "completion",
+        "coverage": "lesson"
       }
     ]
   },
@@ -947,8 +1606,8 @@
     "contexts": [
       {
         "topic": "cn-project-resource-levelling",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "drawings",
+        "coverage": "lesson"
       }
     ]
   },
@@ -961,8 +1620,8 @@
     "contexts": [
       {
         "topic": "cn-professional-indemnity",
-        "stage": "",
-        "coverage": "planned"
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   },
@@ -1007,17 +1666,42 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-concept-design",
         "stage": "scheme",
         "coverage": "reading"
       },
       {
-        "topic": "cn-lease-compliance",
+        "topic": "cn-heritage-conservation",
         "stage": "scheme",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-traffic-coordination",
         "stage": "scheme",
         "coverage": "lesson"
       },
@@ -1129,6 +1813,36 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-concept-design",
         "stage": "scheme",
         "coverage": "reading"
@@ -1141,7 +1855,12 @@
       {
         "topic": "cn-lease-compliance",
         "stage": "scheme",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-heritage-conservation",
+        "stage": "scheme",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-building-codes",
@@ -1154,19 +1873,39 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-traffic-coordination",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-architect-calculator",
         "stage": "scheme",
         "coverage": "reading"
       },
       {
-        "topic": "cn-structural-systems",
+        "topic": "cn-alterations-additions",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
-        "topic": "cn-building-services",
+        "topic": "cn-daylighting-design",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-acoustic-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-mic-dfma",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "preliminary",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-deliverables-workstages",
@@ -1174,12 +1913,37 @@
         "coverage": "reading"
       },
       {
-        "topic": "cn-cost-consultancy",
+        "topic": "cn-site-supervision",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-procurement-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fee-proposal-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-professional-indemnity",
+        "stage": "preliminary",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-minor-works",
         "stage": "drawings",
         "coverage": "lesson"
       },
@@ -1199,6 +1963,11 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-material-selection",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-consent-scheduling",
         "stage": "drawings",
         "coverage": "reading"
@@ -1212,6 +1981,16 @@
         "topic": "cn-deliverables-workstages",
         "stage": "drawings",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-project-resource-levelling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "construction",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-fire-life-safety",
@@ -1229,9 +2008,14 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-site-establishment",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-construction-programme",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-site-supervision",
@@ -1239,9 +2023,24 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-project-management",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-fire-acceptance-closeout",
@@ -1264,8 +2063,8 @@
         "coverage": "reading"
       },
       {
-        "topic": "cn-plan-of-work",
-        "stage": "scheme",
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
         "coverage": "lesson"
       }
     ]
@@ -1395,6 +2194,16 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-site-supervision",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-fire-life-safety",
         "stage": "construction",
         "coverage": "reading"
@@ -1405,14 +2214,29 @@
         "coverage": "reading"
       },
       {
-        "topic": "cn-construction-programme",
+        "topic": "cn-site-establishment",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
-        "topic": "cn-project-management",
+        "topic": "cn-construction-programme",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "construction",
+        "coverage": "lesson"
       }
     ]
   },
@@ -1548,17 +2372,42 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-concept-design",
         "stage": "scheme",
         "coverage": "reading"
       },
       {
-        "topic": "cn-lease-compliance",
+        "topic": "cn-heritage-conservation",
         "stage": "scheme",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-traffic-coordination",
         "stage": "scheme",
         "coverage": "lesson"
       },
@@ -1635,9 +2484,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-consent-scheduling",
@@ -1717,9 +2576,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-consent-scheduling",
@@ -1774,9 +2643,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       }
     ]
   },
@@ -1826,9 +2705,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       }
     ]
   },
@@ -2039,6 +2928,16 @@
       {
         "topic": "cn-concept-design",
         "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-acoustic-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "preliminary",
         "coverage": "lesson"
       }
     ]
@@ -2397,6 +3296,11 @@
       },
       {
         "topic": "cn-daylighting-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
         "stage": "scheme",
         "coverage": "lesson"
       },
@@ -2408,6 +3312,11 @@
       {
         "topic": "cn-construction-documentation",
         "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "preliminary",
         "coverage": "lesson"
       },
       {
@@ -2520,17 +3429,42 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-concept-design",
         "stage": "scheme",
         "coverage": "reading"
       },
       {
-        "topic": "cn-lease-compliance",
+        "topic": "cn-heritage-conservation",
         "stage": "scheme",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-daylighting-design",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-traffic-coordination",
         "stage": "scheme",
         "coverage": "lesson"
       },
@@ -2724,9 +3658,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-consent-scheduling",
@@ -2781,9 +3725,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       }
     ]
   },
@@ -2870,9 +3824,19 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-practical-completion-snagging",
         "stage": "completion",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
       }
     ]
   },
@@ -2949,6 +3913,36 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-concept-design",
         "stage": "scheme",
         "coverage": "reading"
@@ -2961,7 +3955,12 @@
       {
         "topic": "cn-lease-compliance",
         "stage": "scheme",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-heritage-conservation",
+        "stage": "scheme",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-building-codes",
@@ -2974,19 +3973,39 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-traffic-coordination",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-architect-calculator",
         "stage": "scheme",
         "coverage": "reading"
       },
       {
-        "topic": "cn-structural-systems",
+        "topic": "cn-alterations-additions",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
-        "topic": "cn-building-services",
+        "topic": "cn-daylighting-design",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-acoustic-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-mic-dfma",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "preliminary",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-deliverables-workstages",
@@ -2994,12 +4013,37 @@
         "coverage": "reading"
       },
       {
-        "topic": "cn-cost-consultancy",
+        "topic": "cn-site-supervision",
         "stage": "preliminary",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-procurement-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-project-management",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-fee-proposal-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-professional-indemnity",
+        "stage": "preliminary",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-spatial-planning",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-minor-works",
         "stage": "drawings",
         "coverage": "lesson"
       },
@@ -3019,6 +4063,11 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-material-selection",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-consent-scheduling",
         "stage": "drawings",
         "coverage": "reading"
@@ -3032,6 +4081,16 @@
         "topic": "cn-deliverables-workstages",
         "stage": "drawings",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-project-resource-levelling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "construction",
+        "coverage": "lesson"
       },
       {
         "topic": "cn-fire-life-safety",
@@ -3049,9 +4108,14 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-site-establishment",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-construction-programme",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-site-supervision",
@@ -3059,9 +4123,24 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-project-management",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
         "topic": "cn-fire-acceptance-closeout",
@@ -3084,8 +4163,8 @@
         "coverage": "reading"
       },
       {
-        "topic": "cn-plan-of-work",
-        "stage": "scheme",
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
         "coverage": "lesson"
       }
     ]
@@ -3131,6 +4210,11 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-minor-works",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-fire-life-safety",
         "stage": "drawings",
         "coverage": "reading"
@@ -3141,9 +4225,24 @@
         "coverage": "reading"
       },
       {
+        "topic": "cn-material-selection",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-deliverables-workstages",
         "stage": "drawings",
         "coverage": "reading"
+      },
+      {
+        "topic": "cn-project-resource-levelling",
+        "stage": "drawings",
+        "coverage": "lesson"
       }
     ]
   },
@@ -3183,6 +4282,16 @@
         "coverage": "lesson"
       },
       {
+        "topic": "cn-site-supervision",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
         "topic": "cn-fire-life-safety",
         "stage": "construction",
         "coverage": "reading"
@@ -3193,14 +4302,711 @@
         "coverage": "reading"
       },
       {
-        "topic": "cn-construction-programme",
+        "topic": "cn-site-establishment",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
       },
       {
-        "topic": "cn-project-management",
+        "topic": "cn-construction-programme",
         "stage": "construction",
-        "coverage": "planned"
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "设计理论导读",
+    "url": "reference/sources/guide-design-theory/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "从天气、人流与维护条件解释一项设计取舍。",
+    "contexts": [
+      {
+        "topic": "cn-design-theory",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "功能与面积需求导读",
+    "url": "reference/sources/guide-building-programming/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "把人数、使用时段和相邻关系转成可核对的需求。",
+    "contexts": [
+      {
+        "topic": "cn-building-programming",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建筑类型导读",
+    "url": "reference/sources/guide-building-typology/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用一张动线表找出不同用途之间的接口。",
+    "contexts": [
+      {
+        "topic": "cn-building-typology",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "土地使用与出让条件导读",
+    "url": "reference/sources/guide-lease-compliance/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "分清合同义务、规划控制和技术条件。",
+    "contexts": [
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "历史建筑与保护导读",
+    "url": "reference/sources/guide-heritage-conservation/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "在设计前核对保护身份、范围，以及拟改动会碰到的保护要素。",
+    "contexts": [
+      {
+        "topic": "cn-heritage-conservation",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "改造、扩建与装修导读",
+    "url": "reference/sources/guide-alterations-additions/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "按拟改动影响确定收资与专业复核任务。",
+    "contexts": [
+      {
+        "topic": "cn-alterations-additions",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "小型工程导读",
+    "url": "reference/sources/guide-minor-works/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用改动的性质判断需要收集的证据。",
+    "contexts": [
+      {
+        "topic": "cn-minor-works",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "违法建设与整改导读",
+    "url": "reference/sources/guide-unauthorised-building-works/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "把差异记录到可供复核的问题清单。",
+    "contexts": [
+      {
+        "topic": "cn-unauthorised-building-works",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建筑声环境导读",
+    "url": "reference/sources/guide-acoustic-design/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "从声源到受影响房间，识别空气声、撞击声和侧向传声。",
+    "contexts": [
+      {
+        "topic": "cn-acoustic-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-daylighting-design",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "结构体系导读",
+    "url": "reference/sources/guide-structural-systems/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "在专业复核前找出柱网、竖向传力与机电接口的冲突。",
+    "contexts": [
+      {
+        "topic": "cn-structural-systems",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建筑机电系统导读",
+    "url": "reference/sources/guide-building-services/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用剖面串起设备、管井、使用空间和检修路线。",
+    "contexts": [
+      {
+        "topic": "cn-building-services",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "建筑材料选用导读",
+    "url": "reference/sources/guide-material-selection/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用同一份证据清单比较原选材和替代选材。",
+    "contexts": [
+      {
+        "topic": "cn-material-selection",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-building-codes",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "装配式与模块化导读",
+    "url": "reference/sources/guide-mic-dfma/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "把模块设计、运输和现场接口放进同一个核对表。",
+    "contexts": [
+      {
+        "topic": "cn-mic-dfma",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "开工准备与临时设施导读",
+    "url": "reference/sources/guide-site-establishment/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "把允许开工的文件与现场就绪的证据分别核对。",
+    "contexts": [
+      {
+        "topic": "cn-site-establishment",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-construction-documentation",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "施工计划与工序导读",
+    "url": "reference/sources/guide-construction-programme/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "区分能并行的工作和必须等前置条件完成的工作。",
+    "contexts": [
+      {
+        "topic": "cn-construction-programme",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "施工健康与安全导读",
+    "url": "reference/sources/guide-construction-health-safety/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "从风险线索识别缺失的责任、专项评估和作业文件。",
+    "contexts": [
+      {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "交通影响与施工交通导读",
+    "url": "reference/sources/guide-traffic-coordination/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "区分运营时的交通影响和施工阶段的临时交通。",
+    "contexts": [
+      {
+        "topic": "cn-traffic-coordination",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "通信设施与管线协调导读",
+    "url": "reference/sources/guide-telecom-coordination/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "把运营商记录、现场复核和书面交底连起来。",
+    "contexts": [
+      {
+        "topic": "cn-telecom-coordination",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "工程采购路径导读",
+    "url": "reference/sources/guide-procurement-strategy/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用设计控制、工期和责任分配比较两种承发包路径。",
+    "contexts": [
+      {
+        "topic": "cn-procurement-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "招标、合同与变更导读",
+    "url": "reference/sources/guide-tender-contract-administration/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "分清讨论、正式指令、现场事实和后续计量。",
+    "contexts": [
+      {
+        "topic": "cn-tender-contract-administration",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "工程造价导读",
+    "url": "reference/sources/guide-cost-consultancy/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "看懂不同设计深度下造价文件能回答的问题。",
+    "contexts": [
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "项目管理导读",
+    "url": "reference/sources/guide-project-management/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用日期、负责人和证据把风险转成行动。",
+    "contexts": [
+      {
+        "topic": "cn-project-management",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "设计收费与服务范围导读",
+    "url": "reference/sources/guide-fee-proposal-strategy/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "比较报价时，核对成果、轮次、假设和新增工作处理。",
+    "contexts": [
+      {
+        "topic": "cn-fee-proposal-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "现金流与回款导读",
+    "url": "reference/sources/guide-cashflow-debt-recovery/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "把交付、付款条件、开票和催办分开记录。",
+    "contexts": [
+      {
+        "topic": "cn-cashflow-debt-recovery",
+        "stage": "completion",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "completion",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "人力和资源安排导读",
+    "url": "reference/sources/guide-project-resource-levelling/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "按任务、技能和复核窗口分配有限的团队时间。",
+    "contexts": [
+      {
+        "topic": "cn-project-resource-levelling",
+        "stage": "drawings",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "drawings",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "职业责任与保险导读",
+    "url": "reference/sources/guide-professional-indemnity/",
+    "aliases": [
+      "Mainland Architect Suite",
+      "不设版次（仓库导读）"
+    ],
+    "summary": "用服务、相关方、除外情形和书面确认识别责任与保险的缺口。",
+    "contexts": [
+      {
+        "topic": "cn-professional-indemnity",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《中华人民共和国城乡规划法》",
+    "url": "reference/sources/urban-planning-law-land-conditions/",
+    "aliases": [
+      "全国人民代表大会常务委员会",
+      "2019年修正"
+    ],
+    "summary": "出让地块规划条件与变更程序。",
+    "contexts": [
+      {
+        "topic": "cn-lease-compliance",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《历史文化名城名镇名村保护条例》",
+    "url": "reference/sources/historic-protection-rules/",
+    "aliases": [
+      "国务院",
+      "国务院令第524号，2017年修订"
+    ],
+    "summary": "历史建筑档案、维护、保护和相关审批。",
+    "contexts": [
+      {
+        "topic": "cn-heritage-conservation",
+        "stage": "scheme",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-spatial-planning",
+        "stage": "scheme",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《危险性较大的分部分项工程安全管理规定》",
+    "url": "reference/sources/construction-high-risk-works-rules/",
+    "aliases": [
+      "住房和城乡建设部",
+      "住房和城乡建设部令第37号（现行公布文本）"
+    ],
+    "summary": "前期风险资料、危大工程清单及专项施工方案程序。",
+    "contexts": [
+      {
+        "topic": "cn-construction-health-safety",
+        "stage": "construction",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-site-supervision",
+        "stage": "construction",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《房屋建筑和市政基础设施项目工程总承包管理办法》",
+    "url": "reference/sources/building-epc-measures/",
+    "aliases": [
+      "住房和城乡建设部、国家发展改革委",
+      "建市规〔2019〕12号"
+    ],
+    "summary": "工程总承包范围、发包前提与招标文件。",
+    "contexts": [
+      {
+        "topic": "cn-procurement-strategy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      }
+    ]
+  },
+  {
+    "kind": "source",
+    "title": "《建设工程工程量清单计价标准》发布公告",
+    "url": "reference/sources/boq-pricing-announcement/",
+    "aliases": [
+      "住房和城乡建设部",
+      "GB/T 50500-2024"
+    ],
+    "summary": "工程量清单计价标准的版本、施行时间与旧版废止。",
+    "contexts": [
+      {
+        "topic": "cn-cost-consultancy",
+        "stage": "preliminary",
+        "coverage": "lesson"
+      },
+      {
+        "topic": "cn-plan-of-work",
+        "stage": "preliminary",
+        "coverage": "lesson"
       }
     ]
   }

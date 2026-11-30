@@ -10,6 +10,11 @@ from urllib.parse import urlsplit
 
 
 STAGES = ("scheme", "preliminary", "drawings", "construction", "completion")
+PILOT_STARTER_LESSONS = {
+    "building-area-and-far", "fire-acceptance-and-handover", "red-lines-and-indicators",
+    "which-standard-first", "sunlight-and-daylight", "preliminary-design-decisions",
+    "drawings-review-and-permit", "tracking-site-changes",
+}
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 PRIMARY_SOURCE_TYPES = {"official-standard", "official-regulation", "official-guidance"}
 SOURCE_TYPES = PRIMARY_SOURCE_TYPES | {"skill", "digest", "atlas", "template"}
@@ -307,12 +312,13 @@ def load_catalogue(content_dir: Path, repo_root: Path, *, profile: str) -> dict:
         practice = Counter((item["lesson_id"], item["kind"]) for item in questions.values())
         expected = Counter((lesson_id, kind) for lesson_id in lessons for kind in ("recall", "scenario"))
         gaps = []
-        if len(lessons) != 8:
-            gaps.append(f"8 lessons (found {len(lessons)})")
+        missing_starters = PILOT_STARTER_LESSONS - lessons.keys()
+        if missing_starters:
+            gaps.append(f"8 starter lessons (missing {', '.join(sorted(missing_starters))})")
         if practice != expected:
             missing = ", ".join(f"{lesson}/{kind}" for lesson, kind in (expected - practice))
             extra = ", ".join(f"{lesson}/{kind}" for lesson, kind in (practice - expected))
-            gaps.append(f"16 practice items (found {len(questions)}; missing {missing or 'none'}; extra {extra or 'none'})")
+            gaps.append(f"{2 * len(lessons)} practice items (found {len(questions)}; missing {missing or 'none'}; extra {extra or 'none'})")
         if len(atlas) != 4:
             gaps.append(f"4 atlas views (found {len(atlas)})")
         if taught_stages != stages.keys():

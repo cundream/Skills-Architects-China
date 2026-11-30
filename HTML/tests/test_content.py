@@ -34,8 +34,9 @@ class CatalogueTests(unittest.TestCase):
             result = self.load(profile="pilot")
         except CatalogueError as error:
             self.fail(str(error))
-        self.assertEqual(len(result["lessons"]), 8)
-        self.assertEqual(len(result["questions"]), 16)
+        self.assertGreaterEqual(len(result["lessons"]), 34)
+        self.assertEqual(len(result["questions"]), 2 * len(result["lessons"]))
+        self.assertNotIn("planned", {topic["coverage"] for topic in result["topics"]})
         for lesson in result["lessons"]:
             with self.subTest(lesson=lesson["id"]):
                 self.assertCountEqual(
@@ -130,12 +131,10 @@ class CatalogueTests(unittest.TestCase):
 
     def test_pilot_rejects_incomplete_release(self):
         lessons = self.read("lessons.json")
-        lessons = [lesson for lesson in lessons if lesson["id"] != "which-standard-first"]
-        next(lesson for lesson in lessons if lesson["id"] == "preliminary-design-decisions")["stage_ids"] = ["scheme"]
-        self.write("lessons.json", lessons)
+        self.write("lessons.json", [lesson for lesson in lessons if lesson["id"] != "which-standard-first"])
         self.write("questions.json", [])
         self.write("atlas.json", [])
-        with self.assertRaisesRegex(CatalogueError, "pilot.*8 lessons.*16 practice items.*4 atlas views.*preliminary"):
+        with self.assertRaisesRegex(CatalogueError, "pilot.*8 starter lessons.*which-standard-first.*practice items.*4 atlas views"):
             self.load(profile="pilot")
 
     def test_public_sources_exclude_editorial_inputs(self):
