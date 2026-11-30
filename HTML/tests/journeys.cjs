@@ -1,4 +1,5 @@
 const assert = require("node:assert/strict");
+const { setTimeout: delay } = require("node:timers/promises");
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
 
 const base = new URL(process.env.ATLAS_BASE || "http://127.0.0.1:8765/");
@@ -578,12 +579,56 @@ async function keyboardOnlyAtPhoneWidth(browser) {
   }
 }
 
+async function statutoryRelationships(browser) {
+  const route = new URL("reference/relationships/", base);
+  const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 375, height: 800 } });
+  try {
+    await page.goto(new URL("reference/", base).href);
+    await keyboardActivate(page, page.getByRole("link", { name: "法规与标准关系", exact: true }));
+    await page.waitForURL(route.href);
+    const contents = page.getByRole("navigation", { name: "关系图目录" });
+    await keyboardActivate(page, contents.getByRole("link", { name: "六城规划文件及适用状态" }));
+    await page.waitForURL(new URL("#city-instruments", route).href);
+    await expectVisible(page.locator("#city-instruments").getByText(/成都成府函〔2024〕41号（待核实）/));
+
+    const anchors = await contents.getByRole("link").evaluateAll(links => links.map(link => link.hash));
+    assert.equal(anchors.length, 6);
+    for (const anchor of anchors) {
+      await page.goto(new URL(anchor, route).href);
+      const diagram = page.locator(anchor);
+      await expectVisible(diagram.getByRole("heading", { name: "关系条目" }));
+      await expectVisible(diagram.getByRole("heading", { name: "官方来源" }));
+      const image = diagram.getByRole("img");
+      await expectVisible(image);
+      assert.ok(await image.evaluate(node => node.complete && node.naturalWidth > 0), anchor);
+      assert.ok((await image.getAttribute("alt")).length > 0, anchor);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 375, anchor);
+    }
+    await expectVisible(page.locator("#fire-floor .relationship-note").getByText(/2027年1月1日/));
+    const firstDiagram = page.locator("#planning-read-order").getByRole("region");
+    await page.goto(new URL("#planning-read-order", route).href);
+    await keyboardFocus(page, firstDiagram);
+    await firstDiagram.press("ArrowRight");
+    // Poll from Node because this page runs with scripting disabled.
+    let scrolled = false;
+    for (let attempt = 0; attempt < 30; attempt++) {
+      scrolled = await firstDiagram.evaluate(node => node.scrollLeft > 0);
+      if (scrolled) break;
+      await delay(50);
+    }
+    assert.ok(scrolled, "ArrowRight scrolls the focused diagram");
+  } finally {
+    await page.close();
+  }
+}
+
 async function reflowAt200Percent(browser) {
   // A 1440-pixel canvas at 200% zoom lays out 720 CSS pixels at a scale of two.
   const page = await browser.newPage({ viewport: { width: 720, height: 450 }, deviceScaleFactor: 2 });
   try {
     for (const route of ["", "topics/", "lessons/building-area-and-far/", "practice/",
-      "revision/", "reference/?q=计容", "explore/planning-indicators/#counted-area"]) {
+      "revision/", "reference/?q=计容", "explore/planning-indicators/#counted-area",
+      "reference/relationships/#residential-repeals"]) {
       await page.goto(new URL(route, base).href);
       await expectVisible(page.locator("main h1"));
       const metrics = await page.evaluate(() => ({
@@ -674,6 +719,7 @@ async function main() {
     await atlasAtPhoneWidth(browser);
     await mobileAtlasFigures(browser);
     await keyboardOnlyAtPhoneWidth(browser);
+    await statutoryRelationships(browser);
     await reflowAt200Percent(browser);
 
     const phone = await browser.newPage({ viewport: { width: 375, height: 800 } });

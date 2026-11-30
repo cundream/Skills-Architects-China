@@ -134,7 +134,43 @@ th { background: var(--wash); }
 .citations li, .search-section li { padding: .66rem .85rem; }
 .citations li + li, .search-section li + li { border-top: 1px solid var(--line); }
 .citations li span, .search-section li p { display: block; margin-top: .15rem; color: var(--muted); font-size: .9rem; }
-.reference-jump { display: flex; gap: 1rem; margin: 1.4rem 0 1rem; }
+.reference-jump { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: 1.4rem 0 1rem; }
+.relationship-links, .relationship-date { margin-top: .7rem; }
+.relationship-date { color: var(--muted); font-size: .9rem; }
+.relationship-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .55rem;
+  margin: 1.3rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+.relationship-index a {
+  display: block;
+  min-height: 44px;
+  padding: .55rem .75rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.relationship-diagram {
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+.relationship-diagram p, .relationship-edges, .relationship-sources { max-width: 58rem; }
+.relationship-note { color: var(--muted); }
+.relationship-diagram figure { margin: 1rem 0 1.15rem; }
+.relationship-visual {
+  max-width: 100%;
+  overflow: auto;
+  padding: .7rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.relationship-visual img { display: block; width: auto; max-width: max(100%, 60rem); height: auto; }
+.relationship-edges, .relationship-sources { overflow-wrap: anywhere; }
+.relationship-edges li + li, .relationship-sources li + li { margin-top: .4rem; }
+.relationship-evidence { white-space: nowrap; font-size: .85em; }
 .reference-columns { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; align-items: start; }
 .term { background: var(--surface); padding: .9rem 1rem; border: 1px solid var(--line); scroll-margin-top: 1rem; }
 .term + .term, .search-section + .search-section { margin-top: .8rem; }

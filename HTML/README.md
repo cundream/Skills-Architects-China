@@ -40,3 +40,15 @@ For a local subdirectory check, copy the contents of `public/` into an `atlas/` 
 3. Rebuild and rerun the checks. The pilot profile requires a taught lesson from each stage and one scored scenario and one recall card per lesson.
 
 The [specification](SPEC.md), [pilot plan](PILOT-PLAN.md), and [editorial review](content/REVIEW.md) document the intended journeys, verification results, and source checks.
+
+## Update the statutory relationship diagrams
+
+Edit [relationships.spec.json](../reference/statutory-sources/relationships.spec.json) and review each changed relationship against its official source. The existing Mermaid Markdown and the SVGs are generated from this file. A normal site build uses the saved SVGs and checks their source hashes.
+
+To regenerate the diagrams from `HTML/`, install the pinned renderer in the ignored preview directory and use an installed Chrome or Chromium executable. Update the Chrome path if needed.
+
+```powershell
+npm.cmd install --prefix .preview/statutory-tools --no-save mermaid@11.17.2 playwright@1.56.1
+python -B relationships.py --chrome 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+python -B build_site.py
+```

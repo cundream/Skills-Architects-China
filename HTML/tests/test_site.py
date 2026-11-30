@@ -1,3 +1,4 @@
+from html import escape
 from html.parser import HTMLParser
 import json
 import os
@@ -5,9 +6,11 @@ from pathlib import Path
 import tempfile
 import unittest
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 from build_site import build_site
 from catalogue import CatalogueError
+from relationships import PACK, edge_label, load_relationships, markdown
 
 
 class PageLinks(HTMLParser):
@@ -153,6 +156,47 @@ class SiteTests(unittest.TestCase):
         html = page.read_text(encoding="utf-8")
         for value in ("2,000", "2,400", "3,500", "1.20", "1.75", "30%", "35%", "m²"):
             self.assertIn(value, html)
+
+    def test_statutory_relationships_publish_six_linked_diagrams_and_evidence(self):
+        page = self.output / "reference/relationships/index.html"
+        links = PageLinks(page)
+        diagrams = {"planning-read-order", "city-instruments", "residential-repeals",
+                    "fire-floor", "specialist-floors", "non-planning-instruments"}
+        for identifier in diagrams:
+            self.assertIn(identifier, links.ids)
+            self.assertIn(f"#{identifier}", links.urls)
+            self.assertTrue(any(url.endswith(f"/{identifier}.svg") for url in links.urls))
+        html = page.read_text(encoding="utf-8")
+        for text in ("成府函〔2024〕41号（待核实）", "2027年1月1日", "GB/T 50011-2010",
+                     "GB/T 50010-2010", "杭州市区城镇建设用地范围", "条文废止"):
+            self.assertIn(text, html)
+        self.assertTrue(any("mohurd.gov.cn" in url for url in links.urls))
+        for route, fragment in (("reference", ""), ("explore/reading-standards", ""),
+                                ("lessons/sunlight-and-daylight", "residential-repeals"),
+                                ("lessons/building-area-and-far", "planning-read-order")):
+            origin = self.output / route / "index.html"
+            self.assertTrue(any(self.destination(origin, url) == page
+                                and urlsplit(url).fragment == fragment
+                                for url in PageLinks(origin).urls), (route, fragment))
+
+    def test_statutory_svgs_and_mermaid_match_the_reviewed_relationships(self):
+        spec = load_relationships()
+        self.assertEqual((PACK / "RELATIONSHIPS.md").read_text(encoding="utf-8"), markdown(spec))
+        html = (self.output / "reference/relationships/index.html").read_text(encoding="utf-8")
+        for diagram in spec["diagrams"]:
+            identifier = diagram["id"]
+            with self.subTest(diagram=identifier):
+                asset = self.output / "assets/relationships" / f"{identifier}.svg"
+                svg = ElementTree.parse(asset).getroot()
+                text = ["".join(item.itertext()) for item in svg.findall(".//{*}text")]
+                labels = [node["label"] for node in diagram["data"]["nodes"]]
+                labels += [edge_label(edge, spec["relations"]) for edge in diagram["data"]["edges"]]
+                self.assertCountEqual(["".join(item.split()) for item in text],
+                                      ["".join(label.split()) for label in labels])
+                self.assertEqual(svg.find("{*}title").text, diagram["title"])
+                self.assertEqual(svg.find("{*}desc").text, diagram["accessibility"])
+                for label in labels:
+                    self.assertIn(escape(label), html)
 
     def test_rebuild_removes_only_stale_generated_files(self):
         stale = self.output / "old.html"

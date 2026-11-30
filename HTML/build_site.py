@@ -2,16 +2,19 @@
 
 import argparse
 from collections import Counter, defaultdict
+from datetime import date
 from html import escape
 import json
 from pathlib import Path, PurePosixPath
 
 from catalogue import load_catalogue
+from relationships import diagram_assets, diagram_sources, edge_label, load_relationships
 
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ("site.css", "search.mjs", "sources.mjs", "progress.mjs", "study.mjs", "atlas.mjs")
 MANIFEST = ".atlas-output.json"
+RELATIONSHIPS_ROUTE = "reference/relationships/"
 SITE_NAME = "建筑实务图册"
 COVERAGE = {"lesson": "可读课程", "reading": "延伸阅读", "planned": "待编写"}
 SOURCE_TYPES = {
@@ -49,7 +52,7 @@ def search_record(kind, title, url, contexts, *, aliases=(), summary=""):
 
 
 class Site:
-    def __init__(self, catalogue):
+    def __init__(self, catalogue, relationships):
         self.groups = {item["id"]: item for item in catalogue["groups"]}
         self.topics = {item["id"]: item for item in catalogue["topics"]}
         self.stages = {item["id"]: item for item in catalogue["stages"]}
@@ -60,6 +63,7 @@ class Site:
         self.terms = catalogue["terms"]
         self.questions = catalogue["questions"]
         self.atlas = catalogue["atlas"]
+        self.relationships = relationships
         self.practised_lessons = {item["lesson_id"] for item in self.questions}
         self.topic_stages = defaultdict(set)
         for stage in self.stages.values():
@@ -342,6 +346,11 @@ class Site:
                                  for key in self.lesson_topics(lesson))
         practice = self.practice_link(base, 'lesson', lesson['id'], '练习本课', [lesson])
         recall_action = f'<div class="study-actions">{practice}</div>' if practice else ''
+        diagrams = ' · '.join(
+            link(base + RELATIONSHIPS_ROUTE + '#' + diagram['id'], diagram['title'])
+            for diagram in self.relationships['diagrams'] if lesson['id'] in diagram['lessons']
+        )
+        relationship_links = f'<p class="relationship-links">法规与标准关系 · {diagrams}</p>' if diagrams else ''
         controls = f'''<div class="study-actions" data-lesson="{lesson['id']}">
 {practice}<button type="button" class="secondary-button" data-bookmark aria-pressed="false" hidden>收藏课程</button>
 <button type="button" class="secondary-button" data-studied hidden>标记为已学</button></div>
@@ -358,7 +367,7 @@ class Site:
 <div class="table-wrap" tabindex="0" role="region" aria-label="示例资料表"><table><thead><tr>{columns}</tr></thead><tbody>{rows}</tbody></table></div>
 <p class="takeaway">{escape(example['takeaway'])}</p></section>
 <section class="recall"><h2>回想一下</h2><p>{escape(lesson['recall_prompt'])}</p>{recall_action}</section>
-<section><h2>资料与出处</h2>{self.citations(lesson['citations'], base)}</section>
+<section><h2>资料与出处</h2>{self.citations(lesson['citations'], base)}{relationship_links}</section>
 <section><h2>相关主题</h2><p>{topic_links}</p></section></article>'''
         return self.page(route, lesson['title'], '', body, [('topics/', '按主题'), (self.topic_url(primary), primary['title'])],
                          study=bool(self.questions))
@@ -397,10 +406,62 @@ class Site:
         body = f'''<h1>术语与资料</h1><p class="intro">查找术语、规范编号、发布机构或相关课程。</p>
 {self.filters(reference=True)}<noscript><p>可在下方浏览术语和资料。启用 JavaScript 可使用搜索与筛选。</p></noscript>
 <p class="results-status" data-search-status role="status" hidden></p><div data-search-results hidden></div>
-<div class="reference-jump"><a href="#glossary">浏览术语</a><a href="#sources">浏览资料</a></div>
+<div class="reference-jump"><a href="#glossary">浏览术语</a><a href="#sources">浏览资料</a>
+{link(base + RELATIONSHIPS_ROUTE, self.relationships['title'])}</div>
 <div class="reference-columns"><section id="glossary"><h2>术语表</h2>{terms}</section>
 <section id="sources"><h2>资料目录</h2><ul class="citations">{rows}</ul></section></div>'''
         return self.page(route, '术语与资料', route, body)
+
+    def relationship_section(self, diagram, base):
+        key = diagram['id']
+        source_ids = diagram_sources(diagram)
+        source_numbers = {source_id: index for index, source_id in enumerate(source_ids, 1)}
+        sources = self.relationships['sources']
+        source_rows = []
+        for source_id, index in source_numbers.items():
+            source = sources[source_id]
+            effective = f"（{date_label(source['effective_on'])}起施行）" if 'effective_on' in source else ''
+            source_rows.append(f'<li id="{key}-source-{index}">{link(source["url"], source["title"])}{effective}</li>')
+
+        nodes = {node['id']: node['label'] for node in diagram['data']['nodes']}
+        edge_rows = []
+        for edge in diagram['data']['edges']:
+            label = edge_label(edge, self.relationships['relations'])
+            evidence = ' '.join(
+                link(f'#{key}-source-{source_numbers[source_id]}', str(source_numbers[source_id]),
+                     f' aria-label="{escape(sources[source_id]["title"])}"')
+                for source_id in edge['sources']
+            )
+            edge_rows.append(
+                f'<li><strong>{escape(nodes[edge["from"]])}</strong>'
+                f'<span> — {escape(label)} — </span><strong>{escape(nodes[edge["to"]])}</strong>'
+                f' <span class="relationship-evidence">{evidence}</span></li>'
+            )
+        notes = ''.join(f'<p class="relationship-note">{escape(note)}</p>' for note in diagram['notes'])
+        alt = escape(diagram['accessibility'])
+        title = escape(diagram['title'])
+        return f'''<section class="relationship-diagram" id="{key}" aria-labelledby="{key}-title">
+<h2 id="{key}-title">{title}</h2><p>{escape(diagram['description'])}</p>
+{notes}
+<p class="relationship-links">{link(f'#{key}-text', '查看关系条目')}</p>
+<figure><div class="relationship-visual" role="region" tabindex="0" aria-label="{title}关系图，可横向滚动">
+<img src="{base}assets/relationships/{key}.svg" alt="{alt}"></div></figure>
+<h3 id="{key}-text">关系条目</h3><ul class="relationship-edges">{''.join(edge_rows)}</ul>
+<h3>官方来源</h3><ol class="relationship-sources">{''.join(source_rows)}</ol></section>'''
+
+    def relationships_page(self):
+        route = RELATIONSHIPS_ROUTE
+        spec = self.relationships
+        title = escape(spec['title'])
+        links = ''.join(f'<li>{link("#" + diagram["id"], diagram["title"])}</li>'
+                        for diagram in spec['diagrams'])
+        sections = '\n'.join(self.relationship_section(diagram, root_url(route)) for diagram in spec['diagrams'])
+        checked = spec['reviewed_on']
+        body = f'''<h1>{title}</h1><p class="intro">{escape(spec['description'])}</p>
+<p class="relationship-date">资料复核 <time datetime="{checked}">{date_label(checked)}</time></p>
+<nav aria-label="关系图目录"><ul class="relationship-index">{links}</ul></nav>
+{sections}'''
+        return self.page(route, spec['title'], 'reference/', body, [('reference/', '术语与资料')])
 
     def source_page(self, source):
         route = self.source_url(source['id'])
@@ -476,8 +537,10 @@ class Site:
                 buttons = ''.join(f'<li>{atlas_button(nodes[key])}</li>' for key in group['node_ids'])
                 lanes.append(f'<section class="atlas-lane"><h3>{escape(group["title"])}</h3><ol>{buttons}</ol></section>')
             visual = f'<div class="atlas-lanes">{"".join(lanes)}</div>'
+        relationships = (f'<p class="relationship-links">{link(base + RELATIONSHIPS_ROUTE, self.relationships["title"])}</p>\n'
+                         if view['id'] == 'reading-standards' else '')
         body = f'''<h1>{escape(view['title'])}</h1><p class="intro">{escape(view['summary'])}</p>
-<div class="atlas-view atlas-{view['id']}" data-atlas>
+{relationships}<div class="atlas-view atlas-{view['id']}" data-atlas>
 <p class="atlas-note">{escape(view['note'])}</p>
 <div class="atlas-layout"><section class="atlas-visual" data-atlas-board hidden><h2>示意图</h2>{visual}</section>
 <section class="atlas-text"><h2>文字索引</h2><nav aria-label="图解条目"><ul>{''.join(navigation)}</ul></nav>
@@ -486,7 +549,8 @@ class Site:
 
     def render(self):
         pages = {"index.html": self.home(), "topics/index.html": self.topics_page(),
-                 "stages/index.html": self.stages_page(), "reference/index.html": self.reference_page()}
+                 "stages/index.html": self.stages_page(), "reference/index.html": self.reference_page(),
+                 RELATIONSHIPS_ROUTE + 'index.html': self.relationships_page()}
         for items, route, render in (
             (self.groups.values(), lambda item: self.group_url(item['id']), self.group_page),
             (self.topics.values(), self.topic_url, self.topic_page),
@@ -508,6 +572,11 @@ class Site:
             for view in self.atlas:
                 pages[self.atlas_url(view['id']) + 'index.html'] = self.atlas_page(view)
         return {name: value.encode('utf-8') for name, value in pages.items()}
+
+
+def date_label(value: str) -> str:
+    parsed = date.fromisoformat(value)
+    return f"{parsed.year}年{parsed.month}月{parsed.day}日"
 
 
 def root_url(route):
@@ -562,7 +631,9 @@ def owned_path(output_dir, name):
 
 def build_site(output_dir: Path, *, profile: str) -> None:
     catalogue = load_catalogue(ROOT / 'content', ROOT.parent, profile=profile)
-    files = Site(catalogue).render()
+    relationships = load_relationships()
+    files = Site(catalogue, relationships).render()
+    files.update(diagram_assets(relationships))
     files.update({f'assets/{name}': (ROOT / 'assets' / name).read_bytes() for name in ASSETS})
     output_dir = output_dir.resolve()
     authored = [ROOT / name for name in ('assets', 'content', 'tests')]
