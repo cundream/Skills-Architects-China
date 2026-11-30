@@ -197,6 +197,48 @@ async function inspectPracticeSource(page, heading) {
   await expectVisible(feedback.getByRole("heading", { name: heading }));
 }
 
+async function mobileSourceInspector(browser) {
+  const page = await browser.newPage({ viewport: { width: 375, height: 667 } });
+  try {
+    const panel = page.getByRole("dialog");
+    for (const source of [
+      { url: areaLesson, id: "gb50353-digest", type: "资料摘要", locator: "Regulatory Overview、Critical Topics" },
+      { url: new URL("lessons/fire-acceptance-and-handover/", base).href, id: "fire-law", type: "法律与规章", locator: "第13–15条", official: true },
+    ]) {
+      await page.goto(source.url);
+      const citation = page.locator(`a[data-source-id="${source.id}"]`);
+      await citation.click();
+      const sourcePage = panel.getByRole("link", { name: "打开资料页" });
+      await sourcePage.waitFor({ timeout: 2500 });
+      assert.equal(await sourcePage.evaluate(link => link.href), new URL(`reference/sources/${source.id}/`, base).href);
+      const issuer = await panel.getByText("发布机构", { exact: true }).boundingBox();
+      const dialog = await panel.boundingBox();
+      const controls = [panel.getByText(source.type, { exact: true }), panel.getByText(source.locator, { exact: true }), sourcePage];
+      const official = panel.getByRole("link", { name: "查看官方发布" });
+      if (source.official) {
+        assert.equal(new URL(await official.getAttribute("href")).protocol, "https:");
+        controls.push(official);
+      } else {
+        assert.equal(await official.count(), 0);
+      }
+      for (const control of controls) {
+        const bounds = await control.boundingBox();
+        assert.ok(bounds && issuer && dialog && bounds.y >= dialog.y
+          && bounds.y + bounds.height <= Math.min(issuer.y, dialog.y + dialog.height),
+        `${await control.innerText()} appears above the publication details and inside the open dialog`);
+      }
+      const review = panel.getByText("内容复核日期", { exact: true });
+      await review.scrollIntoViewIfNeeded();
+      await expectVisible(review);
+      await page.keyboard.press("Escape");
+      await panel.waitFor({ state: "hidden" });
+      assert.equal(await citation.evaluate(link => link === document.activeElement), true);
+    }
+  } finally {
+    await page.close();
+  }
+}
+
 async function returnFromPracticeSource(page, heading, sourceName = "《建筑工程建筑面积计算规范》阅读摘要", sourceId = "gb50353-digest") {
   const feedback = page.locator("[data-feedback]");
   const explanation = await feedback.innerText();
@@ -626,6 +668,7 @@ async function main() {
     await mobileFirstLesson(browser);
     await mobileNavigation(browser);
     await mobileRevisionNextAction(browser);
+    await mobileSourceInspector(browser);
     await sourceReturnWithStorageBlocked(browser);
     await practiceLoadRecovery(browser);
     await atlasAtPhoneWidth(browser);

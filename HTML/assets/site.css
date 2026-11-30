@@ -146,7 +146,14 @@ th { background: var(--wash); }
 .source-panel::backdrop { background: #102720aa; }
 .panel-head { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }
 .panel-head button { background: var(--wash); border: 1px solid #768b7e; padding: .28rem .62rem; cursor: pointer; white-space: nowrap; }
-.panel-links { display: flex; flex-wrap: wrap; gap: .75rem; }
+.panel-summary { background: var(--wash); border-block: 1px solid var(--line); margin: .25rem 0 1rem; padding: .6rem .75rem .15rem; }
+.panel-key-fields { display: grid; gap: .25rem; margin: 0; }
+.panel-key-fields > div { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .65rem; }
+.panel-key-fields dt { font-weight: 650; }
+.panel-key-fields dd { margin: 0; overflow-wrap: anywhere; }
+.panel-links { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: .25rem; }
+.panel-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.panel-details { margin-block: .5rem 0; }
 
 .study-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-top: 1rem; }
 .secondary-button { display: inline-flex; align-items: center; padding: .65rem 1rem; border: 1px solid #789083; border-radius: 3px; background: var(--surface); color: var(--accent); text-decoration: none; font-weight: 650; cursor: pointer; }

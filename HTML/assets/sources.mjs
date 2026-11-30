@@ -5,13 +5,20 @@ const types = {
   "official-standard": "官方标准", "official-guidance": "官方指引", "official-regulation": "法律与规章",
 };
 
-function sourceFields(record, locator) {
-  return [
-    ["发布机构", record.issuer], ["类型", types[record.type]], ["版次", record.edition],
-    ["适用地域", record.jurisdiction], ["定位", locator || record.locator], ["内容范围", record.scope],
-    ["适用说明", record.applicability_notes], ["内容复核日期", record.reviewed_on],
-    ["官方链接核对日期", record.checked_on],
-  ];
+function sourceFields(fields, className) {
+  const list = document.createElement("dl");
+  list.className = className;
+  for (const [label, value] of fields) {
+    if (!value) continue;
+    const row = document.createElement("div");
+    const field = document.createElement("dt");
+    const detail = document.createElement("dd");
+    field.textContent = label;
+    detail.textContent = value;
+    row.append(field, detail);
+    list.append(row);
+  }
+  return list;
 }
 
 function sourceLink(href, label) {
@@ -41,6 +48,7 @@ if (typeof panel?.showModal === "function") {
     heading.textContent = link.textContent;
     body.textContent = "正在打开资料…";
     panel.showModal();
+    panel.scrollTop = 0;
     try {
       sourceIndex ??= fetch(sourceURL).then(response => {
         if (!response.ok) throw new Error("Sources unavailable");
@@ -49,23 +57,23 @@ if (typeof panel?.showModal === "function") {
       const record = (await sourceIndex).find(item => item.id === link.dataset.sourceId);
       if (!panel.open || trigger !== link) return;
       if (!record) throw new Error("Missing source record");
-      const list = document.createElement("dl");
-      list.className = "fields";
-      for (const [label, value] of sourceFields(record, link.dataset.locator)) {
-        if (!value) continue;
-        const row = document.createElement("div");
-        const field = document.createElement("dt");
-        const detail = document.createElement("dd");
-        field.textContent = label;
-        detail.textContent = value;
-        row.append(field, detail);
-        list.append(row);
-      }
+      const summary = document.createElement("div");
+      summary.className = "panel-summary";
       const actions = document.createElement("p");
       actions.className = "panel-links";
       actions.append(sourceLink(link.href, "打开资料页"));
       if (record.official_url) actions.append(sourceLink(record.official_url, "查看官方发布"));
-      body.replaceChildren(list, actions);
+      summary.append(sourceFields([
+        ["类型", types[record.type]], ["定位", link.dataset.locator || record.locator],
+      ], "panel-key-fields"), actions);
+
+      const details = document.createElement("h3");
+      details.textContent = "发布与复核";
+      body.replaceChildren(summary, details, sourceFields([
+        ["发布机构", record.issuer], ["版次", record.edition], ["适用地域", record.jurisdiction],
+        ["内容范围", record.scope], ["适用说明", record.applicability_notes],
+        ["内容复核日期", record.reviewed_on], ["官方链接核对日期", record.checked_on],
+      ], "fields panel-details"));
     } catch {
       sourceIndex = undefined;
       if (!panel.open || trigger !== link) return;
