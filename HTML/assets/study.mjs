@@ -222,7 +222,11 @@ function scenarioForm(question, submit, skip) {
   return form;
 }
 
-function connectPractice(container, progress, data, lessons, bank) {
+function setPracticeFeedback(feedback) {
+  history.replaceState({ ...history.state, practiceFeedback: feedback }, "");
+}
+
+function connectPractice(container, progress, data, lessons, bank, restoredFeedback) {
   function showSummary(session, moveFocus) {
     const count = summarizeSession(session);
     const heading = element("h2", "本次练习结果");
@@ -233,7 +237,7 @@ function connectPractice(container, progress, data, lessons, bank) {
     if (moveFocus) focusHeading(heading);
   }
 
-  function showQuestion(session, item, moveFocus) {
+  function showQuestion(session, item, moveFocus, showSavedFeedback = false) {
     const question = bank.get(item.questionId);
     const lesson = lessons.get(question.lesson_id);
     const step = session.items.indexOf(item) + 1;
@@ -244,7 +248,23 @@ function connectPractice(container, progress, data, lessons, bank) {
     card.append(element("p", `第 ${step} / ${session.items.length} 题 · ${label}`, "study-step"), heading,
       studyLink(lesson.url, lesson.title, "study-lesson-link"), content);
     container.replaceChildren(card);
-    if (moveFocus) focusHeading(heading);
+
+    function rememberFeedback(state) {
+      setPracticeFeedback({ sessionId: session.id, questionId: question.id, progress: state.persistent ? null : state });
+    }
+
+    function showResult(updated, result, focus) {
+      const feedback = questionFeedback(question, result);
+      if (["recalled", "review"].includes(result.outcome)) {
+        feedback.querySelector("h3").textContent = result.outcome === "recalled" ? "已记住" : "已加入待复习";
+      }
+      const next = nextUnanswered(updated) ? "下一题" : "查看本次结果";
+      content.replaceChildren(feedback, actions(button(next, () => {
+        setPracticeFeedback(null);
+        render(true);
+      }, "button")));
+      if (focus) focusHeading(feedback.querySelector("h3"));
+    }
 
     function record(outcome, selectedChoiceId) {
       if (!progress.recordOutcome(session.id, question.id, outcome, selectedChoiceId)) {
@@ -255,24 +275,31 @@ function connectPractice(container, progress, data, lessons, bank) {
       const updated = state.sessions.find(entry => entry.id === session.id);
       const result = updated.items.find(entry => entry.questionId === question.id);
       showStorageNotice(state);
-      const feedback = questionFeedback(question, result);
-      if (["recalled", "review"].includes(result.outcome)) {
-        feedback.querySelector("h3").textContent = result.outcome === "recalled" ? "已记住" : "已加入待复习";
-      }
-      const next = nextUnanswered(updated) ? "下一题" : "查看本次结果";
-      content.replaceChildren(feedback, actions(button(next, () => render(true), "button")));
-      focusHeading(feedback.querySelector("h3"));
+      rememberFeedback(state);
+      showResult(updated, result, true);
     }
 
     const skip = () => record("skipped");
+    function showRecall(focus) {
+      const feedback = questionFeedback(question, null);
+      content.replaceChildren(feedback, actions(button("已记住", () => record("recalled"), "button"),
+        button("需要复习", () => record("review")), button("跳过此题", skip)));
+      if (focus) focusHeading(feedback.querySelector("h3"));
+    }
+
+    if (showSavedFeedback) {
+      if (item.outcome === null) showRecall(moveFocus);
+      else showResult(session, item, moveFocus);
+      return;
+    }
+
+    if (moveFocus) focusHeading(heading);
     if (question.kind === "scenario") {
       content.append(scenarioForm(question, choice => record("answer", choice), skip));
     } else {
       const reveal = () => {
-        const feedback = questionFeedback(question, null);
-        content.replaceChildren(feedback, actions(button("已记住", () => record("recalled"), "button"),
-          button("需要复习", () => record("review")), button("跳过此题", skip)));
-        focusHeading(feedback.querySelector("h3"));
+        rememberFeedback(progress.read());
+        showRecall(true);
       };
       content.append(actions(button("显示参考答案", reveal, "button"), button("跳过此题", skip)));
     }
@@ -302,7 +329,7 @@ function connectPractice(container, progress, data, lessons, bank) {
     if (moveFocus) focusHeading(heading);
   }
 
-  function render(moveFocus = false) {
+  function render(moveFocus = false, feedback) {
     const state = progress.read();
     showStorageNotice(state);
     const params = new URLSearchParams(location.search);
@@ -314,34 +341,88 @@ function connectPractice(container, progress, data, lessons, bank) {
         actions(studyLink("practice/", "开始练习", "button"), studyLink("revision/", "我的复习", "secondary-button")));
       return;
     }
+    if (feedback?.sessionId === session.id) {
+      const saved = session.items.find(item => item.questionId === feedback.questionId
+        && bank.get(item.questionId)?.revision === item.revision
+        && item.outcome !== "retired" && (item.outcome !== null || item.kind === "recall"));
+      if (saved) return showQuestion(session, saved, moveFocus, true);
+    }
     const item = nextUnanswered(session);
     if (item) showQuestion(session, item, moveFocus);
     else showSummary(session, moveFocus);
   }
-  window.addEventListener("popstate", () => render(true));
-  render();
+  window.addEventListener("popstate", () => render(true, history.state?.practiceFeedback));
+  render(Boolean(restoredFeedback), restoredFeedback);
 }
 
-async function connectStudy() {
+function indexStudyData(data) {
+  const textFields = (record, ...fields) => fields.every(field => typeof record?.[field] === "string" && record[field].length);
+  const labels = value => value && typeof value === "object" && !Array.isArray(value);
+  if (!Array.isArray(data?.questions) || !Array.isArray(data.lessons)
+    || !labels(data.topics) || !labels(data.stages)) throw new TypeError("Invalid practice data");
+
+  const lessons = new Map();
+  for (const lesson of data.lessons) {
+    if (!textFields(lesson, "id", "title", "url") || !Array.isArray(lesson.topics) || !Array.isArray(lesson.stages)) {
+      throw new TypeError("Invalid practice lesson");
+    }
+    lessons.set(lesson.id, lesson);
+  }
+
+  const bank = new Map();
+  for (const question of data.questions) {
+    if (!textFields(question, "id", "prompt", "feedback") || !lessons.has(question.lesson_id)
+      || !Number.isSafeInteger(question.revision) || question.revision < 1 || !["scenario", "recall"].includes(question.kind)
+      || !Array.isArray(question.citations)
+      || !question.citations.every(citation => textFields(citation, "source_id", "title", "locator", "url"))) {
+      throw new TypeError("Invalid practice question");
+    }
+    if (question.kind === "scenario" && (!Array.isArray(question.choices)
+      || !question.choices.every(choice => textFields(choice, "id", "label", "reason"))
+      || !question.choices.some(choice => choice.id === question.correct_choice_id)
+      || !question.choices.some(choice => choice.id !== question.correct_choice_id))) {
+      throw new TypeError("Invalid practice choices");
+    }
+    bank.set(question.id, question);
+  }
+  return { bank, lessons };
+}
+
+async function connectStudy(retry = false) {
   const practice = document.querySelector("[data-practice]");
   const revision = document.querySelector("[data-revision]");
   const lesson = document.querySelector("[data-lesson]");
   const home = document.querySelector("[data-home-revision]");
   const mount = practice ?? revision;
-  if (mount) mount.hidden = false;
+  if (mount) {
+    const loading = element("p", "正在载入…");
+    loading.setAttribute("role", "status");
+    mount.replaceChildren(loading);
+    mount.hidden = false;
+  }
   let data;
+  let bank;
+  let lessons;
   try {
-    const response = await fetch(new URL("practice/revision-data.json", siteURL));
+    const response = await fetch(new URL("practice/revision-data.json", siteURL), retry ? { cache: "reload" } : undefined);
     if (!response.ok) throw new Error("Practice data unavailable");
     data = await response.json();
+    ({ bank, lessons } = indexStudyData(data));
   } catch {
-    if (mount) mount.replaceChildren(element("p", "无法载入练习资料。请刷新页面重试。", "storage-notice"));
+    if (mount) {
+      const notice = element("p", "无法载入练习资料。请重试，或先阅读课程。", "storage-notice");
+      notice.setAttribute("role", "alert");
+      mount.replaceChildren(notice, actions(button("重试", () => connectStudy(true), "button"),
+        studyLink("topics/", "按主题阅读", "secondary-button")));
+    }
     return;
   }
-  const bank = new Map(data.questions.map(question => [question.id, question]));
-  const lessons = new Map(data.lessons.map(item => [item.id, item]));
-  const progress = createProgress(storage, bank);
-  if (practice) connectPractice(practice, progress, data, lessons, bank);
+  const savedFeedback = practice && history.state?.practiceFeedback;
+  // Reloads and revision links resume the exercise. Browser history can restore the feedback the reader left open.
+  const restoredFeedback = performance.getEntriesByType("navigation")[0]?.type === "back_forward" ? savedFeedback : null;
+  if (savedFeedback && !restoredFeedback) setPracticeFeedback(null);
+  const progress = createProgress(storage, bank, restoredFeedback?.progress);
+  if (practice) connectPractice(practice, progress, data, lessons, bank, restoredFeedback);
   if (revision) connectRevision(revision, progress, lessons, bank);
   if (lesson) connectLesson(lesson, progress);
   if (home) connectHome(home, progress, lessons);

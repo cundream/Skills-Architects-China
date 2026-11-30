@@ -43,8 +43,6 @@ async function readingRoutes(page) {
   assert.equal(await page.locator('[name="coverage"]:visible').inputValue(), "lesson");
 
   await page.goto(base.href);
-  const beginner = page.getByRole("link", { name: "第一次了解建筑项目" });
-  assert.equal(new URL(await beginner.getAttribute("href"), base).href, new URL("stages/scheme/", base).href);
   await page.locator("main").getByRole("link", { name: "按项目阶段", exact: true }).click();
   await selectFilters(page, { stage: "scheme", coverage: "lesson" });
   const stageList = page.url();
@@ -85,7 +83,8 @@ async function staticReading(browser) {
   try {
     const page = await context.newPage();
     await page.goto(base.href);
-    await page.getByRole("link", { name: "第一次了解建筑项目" }).click();
+    await page.locator("main").getByRole("link", { name: "按项目阶段", exact: true }).click();
+    await page.getByRole("link", { name: "方案设计", exact: true }).click();
     await page.getByRole("link", { name: "建筑面积与计容面积", exact: true }).click();
     assert.equal(page.url(), areaLesson);
     await expectVisible(page.getByRole("heading", { name: "一张表，两种用途" }));
@@ -102,6 +101,21 @@ async function staticReading(browser) {
     assert.equal(page.url(), areaLesson);
   } finally {
     await context.close();
+  }
+}
+
+async function mobileFirstLesson(browser) {
+  const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 375, height: 667 } });
+  try {
+    await page.goto(base.href);
+    const firstLesson = page.getByRole("link", { name: "第一课 · 红线与三个规划指标", exact: true });
+    const bounds = await firstLesson.boundingBox({ timeout: 2500 });
+    assert.ok(bounds && bounds.y >= 0 && bounds.y + bounds.height <= 667, "First lesson fits on the initial phone screen");
+    await firstLesson.click();
+    assert.equal(page.url(), new URL("lessons/red-lines-and-indicators/", base).href);
+    await expectVisible(page.getByRole("heading", { name: "红线与三个规划指标", level: 1 }));
+  } finally {
+    await page.close();
   }
 }
 
@@ -122,6 +136,17 @@ async function inspectPracticeSource(page, heading) {
   await panel.waitFor({ state: "hidden" });
   assert.ok(await citation.evaluate(element => document.activeElement === element));
   await expectVisible(feedback.getByRole("heading", { name: heading }));
+}
+
+async function returnFromPracticeSource(page, heading, sourceName = "《建筑工程建筑面积计算规范》阅读摘要", sourceId = "gb50353-digest") {
+  const feedback = page.locator("[data-feedback]");
+  const explanation = await feedback.innerText();
+  await feedback.getByRole("link", { name: sourceName, exact: true }).click();
+  await page.getByRole("dialog").getByRole("link", { name: "打开资料页" }).click();
+  await page.waitForURL(new URL(`reference/sources/${sourceId}/`, base).href);
+  await page.goBack();
+  await feedback.getByRole("heading", { name: heading }).waitFor({ timeout: 2500 });
+  assert.equal(await feedback.innerText(), explanation);
 }
 
 async function practiceAndRevision(page) {
@@ -153,6 +178,7 @@ async function practiceAndRevision(page) {
   await submitAreaScenario(page, "copy-total");
   const original = page.url();
   await inspectPracticeSource(page, "这题答错了");
+  await returnFromPracticeSource(page, "这题答错了");
   await page.reload();
   await expectVisible(page.getByText("第 2 / 2 题 · 回想卡", { exact: true }));
   await page.getByRole("link", { name: "建筑实务图册" }).click();
@@ -161,6 +187,7 @@ async function practiceAndRevision(page) {
   assert.equal(page.url(), original);
   await page.getByRole("button", { name: "显示参考答案" }).click();
   await expectVisible(page.getByRole("heading", { name: "参考答案" }));
+  await returnFromPracticeSource(page, "参考答案", "建筑规范与建筑面积导读", "building-codes");
   await page.getByRole("button", { name: "已记住", exact: true }).click();
   await page.getByRole("button", { name: "查看本次结果" }).click();
   await expectVisible(page.getByText("答对 0 / 作答 1", { exact: true }));
@@ -206,7 +233,10 @@ async function sourceReturnWithStorageBlocked(browser) {
     await expectVisible(page.getByText(/^浏览器无法保存复习记录/));
     await submitAreaScenario(page, "copy-total");
     await inspectPracticeSource(page, "这题答错了");
+    await returnFromPracticeSource(page, "这题答错了");
     await page.getByRole("button", { name: "下一题" }).click();
+    await page.getByRole("button", { name: "显示参考答案" }).click();
+    await returnFromPracticeSource(page, "参考答案", "建筑规范与建筑面积导读", "building-codes");
     await page.getByRole("button", { name: "跳过此题" }).click();
     await page.getByRole("button", { name: "查看本次结果" }).click();
     await expectVisible(page.getByText("答对 0 / 作答 1", { exact: true }));
@@ -214,6 +244,32 @@ async function sourceReturnWithStorageBlocked(browser) {
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 375);
   } finally {
     await context.close();
+  }
+}
+
+async function practiceLoadRecovery(browser) {
+  const page = await browser.newPage();
+  try {
+    const errors = [];
+    page.on("pageerror", error => errors.push(error.message));
+    const endpoint = "**/practice/revision-data.json";
+    for (const response of [
+      { json: {} },
+      { json: { questions: [null], lessons: [], topics: {}, stages: {} } },
+      { status: 503 },
+      { contentType: "application/json", body: "{" },
+    ]) {
+      await page.route(endpoint, route => route.fulfill(response));
+      await page.goto(new URL("practice/?lesson=building-area-and-far", base).href);
+      await page.getByRole("alert").filter({ hasText: "无法载入练习资料" }).waitFor({ timeout: 2500 });
+      await expectVisible(page.getByRole("link", { name: "按主题阅读" }));
+      await page.unroute(endpoint);
+      await page.getByRole("button", { name: "重试" }).click();
+      await expectVisible(page.getByText("本组共 2 题。", { exact: true }));
+    }
+    assert.deepEqual(errors, []);
+  } finally {
+    await page.close();
   }
 }
 
@@ -444,7 +500,9 @@ async function main() {
     await subpathDeepLinks(desktop);
     assert.deepEqual(errors, []);
     await staticReading(browser);
+    await mobileFirstLesson(browser);
     await sourceReturnWithStorageBlocked(browser);
+    await practiceLoadRecovery(browser);
     await atlasAtPhoneWidth(browser);
     await keyboardOnlyAtPhoneWidth(browser);
     await reflowAt200Percent(browser);
@@ -455,7 +513,7 @@ async function main() {
       await expectVisible(phone.locator("main h1"));
       assert.equal(await phone.evaluate(() => document.documentElement.scrollWidth), 375, path);
     }
-    console.log(`Passed at ${base.href}: reading, practice, blocked storage, atlas citations, 375px keyboard, 200% reflow, and deep links.`);
+    console.log(`Passed at ${base.href}: mobile first lesson, citation return with and without storage, practice recovery, reading, keyboard, reflow, and deep links.`);
   } finally {
     await browser.close();
   }

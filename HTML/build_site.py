@@ -220,12 +220,17 @@ class Site:
 
     def home(self):
         lessons = self.lesson_links(self.lessons.values(), './')
+        first_lesson = self.lessons.get('red-lines-and-indicators') or next(iter(self.lessons.values()), None)
+        if first_lesson:
+            start = link('./' + self.lesson_url(first_lesson['id']), f'第一课 · {first_lesson["title"]}', ' class="button"')
+        else:
+            start = link('./stages/scheme/', '第一次了解建筑项目', ' class="button"')
         revision = '''<section class="study-return" data-home-revision hidden>
 <h2>继续学习</h2><div class="study-actions" data-home-links></div></section>''' if self.questions else ''
         body = f'''<section class="hero" aria-labelledby="home-heading">
 <div class="hero-copy"><p class="kicker">中国内地建筑实务</p><h1 id="home-heading">看懂一栋楼，<br>从图纸到交付。</h1>
 <p>从地块指标、建筑规范到竣工移交。用简明解释、虚构案例和可查的资料，了解建筑项目怎样推进。</p>
-{link('./stages/scheme/', '第一次了解建筑项目', ' class="button"')}</div>
+{start}</div>
 <figure class="drawing" aria-label="示意图。地块内的建筑由多层楼面组成。">
 <div class="drawing-sheet" aria-hidden="true"><div class="lot"></div><div class="building-model">
 <i class="floor floor-a"></i><i class="floor floor-b"></i><i class="floor floor-c"></i><i class="floor floor-d"></i></div>

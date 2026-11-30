@@ -63,9 +63,9 @@ export function summarizeSession(session) {
   return { ...totals, attempted: totals.correct + totals.missed };
 }
 
-export function createProgress(storage, questionBank) {
-  let state = emptyState();
-  let persistent = Boolean(storage);
+export function createProgress(storage, questionBank, restoredProgress) {
+  let state = restoredProgress ? structuredClone(restoredProgress) : emptyState();
+  let persistent = Boolean(storage) && !restoredProgress;
 
   function current(item) {
     return questionBank.get(item.questionId)?.revision === item.revision;
