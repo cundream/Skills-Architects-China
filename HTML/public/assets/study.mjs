@@ -165,15 +165,15 @@ function practiceSelection(params, data, lessons, state) {
   return { title, ids: selected.map(question => question.id) };
 }
 
-function questionFeedback(question, item) {
+function questionFeedback(question, item, advance) {
   const feedback = element("section", "", "study-feedback");
   feedback.dataset.feedback = "";
-  if (item?.outcome === "skipped") {
-    feedback.append(element("h3", "已跳过"));
-    return feedback;
-  }
-  const title = question.kind === "recall" ? "参考答案" : item.outcome === "correct" ? "答对了" : "这题答错了";
-  feedback.append(element("h3", title));
+  const titles = { skipped: "已跳过", correct: "答对了", missed: "这题答错了", recalled: "已记住", review: "已加入待复习" };
+  const heading = element("div", "", "study-feedback-heading");
+  heading.append(element("h3", titles[item?.outcome] ?? "参考答案"));
+  if (advance) heading.append(advance);
+  feedback.append(heading);
+  if (item?.outcome === "skipped") return feedback;
   if (question.kind === "scenario") {
     const missed = item.outcome === "missed";
     const alternative = question.choices.find(choice =>
@@ -254,15 +254,13 @@ function connectPractice(container, progress, data, lessons, bank, restoredFeedb
     }
 
     function showResult(updated, result, focus) {
-      const feedback = questionFeedback(question, result);
-      if (["recalled", "review"].includes(result.outcome)) {
-        feedback.querySelector("h3").textContent = result.outcome === "recalled" ? "已记住" : "已加入待复习";
-      }
       const next = nextUnanswered(updated) ? "下一题" : "查看本次结果";
-      content.replaceChildren(feedback, actions(button(next, () => {
+      const advance = button(next, () => {
         setPracticeFeedback(null);
         render(true);
-      }, "button")));
+      }, "button");
+      const feedback = questionFeedback(question, result, advance);
+      content.replaceChildren(feedback);
       if (focus) focusHeading(feedback.querySelector("h3"));
     }
 

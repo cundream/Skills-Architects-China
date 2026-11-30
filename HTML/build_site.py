@@ -209,14 +209,20 @@ class Site:
             choices = ''.join(f'<option value="{escape(key)}">{escape(value)}</option>' for key, value in options)
             return f'<label><span>{label}</span><select name="{name}"><option value="">全部</option>{choices}</select></label>'
 
-        query = '<label class="search-field"><span>搜索词</span><input type="search" name="q" placeholder="例如 计容、GB 55037"></label>' if reference else ''
-        mode = 'data-reference-filters' if reference else 'data-list-filters'
-        return f'''<form class="filters" method="get" action="./" {mode} hidden>
-{query}{select('topic', '主题', ((item['id'], item['title']) for item in self.topics.values()))}
+        selections = f'''{select('topic', '主题', ((item['id'], item['title']) for item in self.topics.values()))}
 {select('stage', '项目阶段', ((item['id'], item['title']) for item in self.stages.values()))}
-{select('coverage', '学习内容', COVERAGE.items())}
-<div class="filter-actions"><button class="button" type="submit">{'搜索' if reference else '筛选'}</button>
-{link('./', '清除条件', ' data-clear-filters')}</div></form>'''
+{select('coverage', '学习内容', COVERAGE.items())}'''
+        clear = link('./', '清除条件', ' data-clear-filters')
+        if reference:
+            return f'''<form class="reference-search" method="get" action="./" data-reference-filters hidden>
+<div class="reference-query"><label><span>搜索词</span><input type="search" name="q" placeholder="例如 计容、GB 55037"></label>
+<button class="button" type="submit">搜索</button></div>
+<div class="reference-refine"><details class="reference-options"><summary>筛选</summary><div class="filters">{selections}
+<div class="filter-actions"><button class="button" type="submit">应用筛选</button></div></div></details>{clear}</div></form>'''
+        return f'''<form class="filters" method="get" action="./" data-list-filters hidden>
+{selections}
+<div class="filter-actions"><button class="button" type="submit">筛选</button>
+{clear}</div></form>'''
 
     def home(self):
         lessons = self.lesson_links(self.lessons.values(), './')
@@ -334,6 +340,7 @@ class Site:
         topic_links = ' · '.join(link(base + self.topic_url(self.topics[key]), self.topics[key]['title'])
                                  for key in self.lesson_topics(lesson))
         practice = self.practice_link(base, 'lesson', lesson['id'], '练习本课', [lesson])
+        recall_action = f'<div class="study-actions">{practice}</div>' if practice else ''
         controls = f'''<div class="study-actions" data-lesson="{lesson['id']}">
 {practice}<button type="button" class="secondary-button" data-bookmark aria-pressed="false" hidden>收藏课程</button>
 <button type="button" class="secondary-button" data-studied hidden>标记为已学</button></div>
@@ -349,7 +356,7 @@ class Site:
 <div><h3>还需核对</h3>{text_list(case['missing_evidence'])}</div></div>
 <div class="table-wrap" tabindex="0" role="region" aria-label="示例资料表"><table><thead><tr>{columns}</tr></thead><tbody>{rows}</tbody></table></div>
 <p class="takeaway">{escape(example['takeaway'])}</p></section>
-<section class="recall"><h2>回想一下</h2><p>{escape(lesson['recall_prompt'])}</p></section>
+<section class="recall"><h2>回想一下</h2><p>{escape(lesson['recall_prompt'])}</p>{recall_action}</section>
 <section><h2>资料与出处</h2>{self.citations(lesson['citations'], base)}</section>
 <section><h2>相关主题</h2><p>{topic_links}</p></section></article>'''
         return self.page(route, lesson['title'], '', body, [('topics/', '按主题'), (self.topic_url(primary), primary['title'])],

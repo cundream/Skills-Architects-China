@@ -78,6 +78,43 @@ async function referenceSearch(page) {
   await expectVisible(page.getByRole("heading", { name: "术语表" }));
 }
 
+async function mobileReferenceSearch(browser) {
+  const height = 812;
+  const page = await browser.newPage({ viewport: { width: 375, height } });
+  try {
+    await page.goto(new URL("reference/?q=计容", base).href);
+    const form = page.locator("[data-reference-filters]");
+    const firstResult = page.locator("[data-search-results] li").first();
+    const bounds = await firstResult.boundingBox({ timeout: 2500 });
+    assert.ok(bounds && bounds.y >= 0 && bounds.y + bounds.height <= height, "The first search result fits on the initial phone screen");
+    const stage = form.locator('[name="stage"]');
+    assert.equal(await stage.isVisible(), false, "Optional filters stay collapsed on mobile");
+    await form.getByText("筛选", { exact: true }).click();
+    await stage.selectOption("scheme");
+    await form.getByRole("button", { name: "应用筛选" }).click();
+    assert.equal(new URL(page.url()).searchParams.get("stage"), "scheme");
+    assert.equal(await stage.isVisible(), false, "Applying filters returns the reader to results");
+    await expectVisible(form.getByText("筛选（1）", { exact: true }));
+    await expectVisible(firstResult);
+    await page.goBack();
+    assert.equal(new URL(page.url()).searchParams.get("stage"), null);
+    await expectVisible(firstResult);
+  } finally {
+    await page.close();
+  }
+}
+
+async function desktopHeadline(page) {
+  await page.goto(base.href);
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  const lineCount = await page.locator("main h1").evaluate(heading => {
+    const range = document.createRange();
+    range.selectNodeContents(heading);
+    return new Set([...range.getClientRects()].filter(rect => rect.width > 0).map(rect => rect.top)).size;
+  });
+  assert.equal(lineCount, 2, "The desktop headline fits on two lines");
+}
+
 async function staticReading(browser) {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 375, height: 800 } });
   try {
@@ -114,6 +151,10 @@ async function mobileFirstLesson(browser) {
     await firstLesson.click();
     assert.equal(page.url(), new URL("lessons/red-lines-and-indicators/", base).href);
     await expectVisible(page.getByRole("heading", { name: "红线与三个规划指标", level: 1 }));
+    const practice = page.locator(".recall").getByRole("link", { name: "练习本课" });
+    await practice.waitFor({ timeout: 2500 });
+    await practice.click();
+    assert.equal(page.url(), new URL("practice/?lesson=red-lines-and-indicators", base).href);
   } finally {
     await page.close();
   }
@@ -173,7 +214,7 @@ async function practiceAndRevision(page) {
   await expectVisible(page.getByRole("button", { name: "收藏课程", pressed: true }));
   await expectVisible(page.getByRole("button", { name: "已标记为已学" }));
 
-  await page.getByRole("link", { name: "练习本课" }).click();
+  await page.locator("[data-lesson]").getByRole("link", { name: "练习本课" }).click();
   await page.getByRole("button", { name: "开始练习" }).click();
   await submitAreaScenario(page, "copy-total");
   const original = page.url();
@@ -384,13 +425,19 @@ async function keyboardOnlyAtPhoneWidth(browser) {
     await page.waitForURL(new URL("stages/scheme/", base).href);
     await keyboardActivate(page, page.getByRole("link", { name: "建筑面积与计容面积", exact: true }));
     await page.waitForURL(areaLesson);
-    await keyboardActivate(page, page.getByRole("link", { name: "练习本课" }));
+    await keyboardActivate(page, page.locator(".recall").getByRole("link", { name: "练习本课" }));
     await page.waitForURL(new URL("practice/?lesson=building-area-and-far", base).href);
     await keyboardActivate(page, page.getByRole("button", { name: "开始练习" }));
     await keyboardActivate(page, page.getByRole("radio", { name: "把这项建筑面积原样填入计容栏。" }), "Space");
     await keyboardActivate(page, page.getByRole("button", { name: "提交答案" }));
     const feedback = page.locator("[data-feedback]");
-    await expectVisible(feedback.getByRole("heading", { name: "这题答错了" }));
+    const outcome = feedback.getByRole("heading", { name: "这题答错了" });
+    await expectVisible(outcome);
+    const next = page.getByRole("button", { name: "下一题" });
+    const outcomeBounds = await outcome.boundingBox();
+    const nextBounds = await next.boundingBox();
+    assert.ok(nextBounds && outcomeBounds && Math.abs(nextBounds.y - outcomeBounds.y) < 30
+      && nextBounds.y >= 0 && nextBounds.y + nextBounds.height <= 800, "Next question is visible beside the feedback heading");
     await expectVisible(feedback.getByText(/建筑面积表只说明测量口径/));
     const citation = feedback.getByRole("link", { name: "《建筑工程建筑面积计算规范》阅读摘要" });
     await keyboardActivate(page, citation);
@@ -399,7 +446,7 @@ async function keyboardOnlyAtPhoneWidth(browser) {
     await page.keyboard.press("Escape");
     await dialog.waitFor({ state: "hidden" });
     assert.ok(await citation.evaluate(element => element === document.activeElement));
-    await keyboardActivate(page, page.getByRole("button", { name: "下一题" }));
+    await keyboardActivate(page, next);
     await keyboardActivate(page, page.getByRole("button", { name: "显示参考答案" }));
     await expectVisible(page.getByRole("heading", { name: "参考答案" }));
 
@@ -491,8 +538,10 @@ async function main() {
     const desktop = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     const errors = [];
     desktop.on("pageerror", error => errors.push(error.message));
+    await desktopHeadline(desktop);
     await readingRoutes(desktop);
     await referenceSearch(desktop);
+    await mobileReferenceSearch(browser);
     await desktop.goto(areaLesson);
     await expectVisible(desktop.getByRole("heading", { name: "建筑面积与计容面积" }));
     await practiceAndRevision(desktop);

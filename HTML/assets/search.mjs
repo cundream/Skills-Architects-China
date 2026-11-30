@@ -121,9 +121,22 @@ function showResults(container, records) {
 function referenceSearch(form) {
   const container = document.querySelector("[data-search-results]");
   const status = document.querySelector("[data-search-status]");
+  const refinement = form.querySelector("details");
+  const filterToggle = refinement.querySelector("summary");
+  const phone = matchMedia("(max-width: 620px)");
+  const setFilterLayout = () => { refinement.open = !phone.matches; };
+  phone.addEventListener("change", setFilterLayout);
+  setFilterLayout();
   let index;
   let revision = 0;
   connectForm(form, async options => {
+    const active = filters.filter(key => options[key]).length;
+    filterToggle.textContent = active ? `筛选（${active}）` : "筛选";
+    if (phone.matches && refinement.open) {
+      const restoreFocus = refinement.contains(document.activeElement);
+      refinement.open = false;
+      if (restoreFocus) filterToggle.focus();
+    }
     const request = ++revision;
     status.hidden = !Object.keys(options).length;
     if (status.hidden) {
