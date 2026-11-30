@@ -169,10 +169,15 @@ class SiteTests(unittest.TestCase):
             self.assertIn(f"#{identifier}", links.urls)
             self.assertTrue(any(url.endswith(f"/{identifier}.svg") for url in links.urls))
         html = page.read_text(encoding="utf-8")
-        for text in ("成府函〔2024〕41号（待核实）", "2027年1月1日", "GB/T 50011-2010",
-                     "GB/T 50010-2010", "杭州市区城镇建设用地范围", "条文废止"):
+        for text in ("成府函〔2024〕41号原则同意", "2027年1月1日", "GB/T 50011-2010",
+                     "GB/T 50010-2010", "杭州市区城镇建设用地范围", "条文废止",
+                     "2024年6月15日起执行", "2025年10月10日起施行", "成府函〔2025〕88号"):
             self.assertIn(text, html)
         self.assertTrue(any("mohurd.gov.cn" in url for url in links.urls))
+        self.assertNotIn("成府函〔2024〕41号（待核实）", html)
+        self.assertIn("https://cszl.swupl.edu.cn/docs/2025-04/5b368e84ea994f05adad2c3b83465362.pdf#page=2",
+                      links.urls)
+        self.assertTrue(any("mpnr.chengdu.gov.cn" in url and url.endswith(".pdf") for url in links.urls))
         for route, fragment in (("reference", ""), ("explore/reading-standards", ""),
                                 ("lessons/sunlight-and-daylight", "residential-repeals"),
                                 ("lessons/building-area-and-far", "planning-read-order")):

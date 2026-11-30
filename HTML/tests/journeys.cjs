@@ -589,7 +589,13 @@ async function statutoryRelationships(browser) {
     const contents = page.getByRole("navigation", { name: "关系图目录" });
     await keyboardActivate(page, contents.getByRole("link", { name: "六城规划文件及适用状态" }));
     await page.waitForURL(new URL("#city-instruments", route).href);
-    await expectVisible(page.locator("#city-instruments").getByText(/成都成府函〔2024〕41号（待核实）/));
+    const cityNotes = page.locator("#city-instruments .relationship-note");
+    await expectVisible(cityNotes.filter({ hasText: /成府函〔2024〕41号原则同意/ }));
+    const approval = page.locator("#city-instruments .relationship-sources").getByRole("link", { name: /成府函〔2024〕41号.*第2页/ });
+    await expectVisible(approval);
+    assert.equal(await approval.getAttribute("href"),
+      "https://cszl.swupl.edu.cn/docs/2025-04/5b368e84ea994f05adad2c3b83465362.pdf#page=2");
+    await expectVisible(cityNotes.filter({ hasText: /2025年10月10日起施行.*成府函〔2025〕88号/ }));
 
     const anchors = await contents.getByRole("link").evaluateAll(links => links.map(link => link.hash));
     assert.equal(anchors.length, 6);
@@ -597,7 +603,7 @@ async function statutoryRelationships(browser) {
       await page.goto(new URL(anchor, route).href);
       const diagram = page.locator(anchor);
       await expectVisible(diagram.getByRole("heading", { name: "关系条目" }));
-      await expectVisible(diagram.getByRole("heading", { name: "官方来源" }));
+      await expectVisible(diagram.getByRole("heading", { name: "资料来源" }));
       const image = diagram.getByRole("img");
       await expectVisible(image);
       assert.ok(await image.evaluate(node => node.complete && node.naturalWidth > 0), anchor);

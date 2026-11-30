@@ -447,7 +447,7 @@ class Site:
 <figure><div class="relationship-visual" role="region" tabindex="0" aria-label="{title}关系图，可横向滚动">
 <img src="{base}assets/relationships/{key}.svg" alt="{alt}"></div></figure>
 <h3 id="{key}-text">关系条目</h3><ul class="relationship-edges">{''.join(edge_rows)}</ul>
-<h3>官方来源</h3><ol class="relationship-sources">{''.join(source_rows)}</ol></section>'''
+<h3>资料来源</h3><ol class="relationship-sources">{''.join(source_rows)}</ol></section>'''
 
     def relationships_page(self):
         route = RELATIONSHIPS_ROUTE
