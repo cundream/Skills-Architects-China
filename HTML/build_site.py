@@ -54,6 +54,7 @@ class Site:
         self.topics = {item["id"]: item for item in catalogue["topics"]}
         self.stages = {item["id"]: item for item in catalogue["stages"]}
         self.lessons = {item["id"]: item for item in catalogue["lessons"]}
+        self.first_lesson = self.lessons.get('red-lines-and-indicators') or next(iter(self.lessons.values()), None)
         self.sources = {item["id"]: item for item in catalogue["public_sources"]
                         if item["id"] in catalogue["source_dependents"]}
         self.terms = catalogue["terms"]
@@ -226,7 +227,7 @@ class Site:
 
     def home(self):
         lessons = self.lesson_links(self.lessons.values(), './')
-        first_lesson = self.lessons.get('red-lines-and-indicators') or next(iter(self.lessons.values()), None)
+        first_lesson = self.first_lesson
         if first_lesson:
             start = link('./' + self.lesson_url(first_lesson['id']), f'第一课 · {first_lesson["title"]}', ' class="button"')
         else:
@@ -461,9 +462,9 @@ class Site:
             entry = link('#' + key, node['title'], f' data-atlas-select="{key}"')
             navigation.append(f'<li>{entry}</li>')
         details = ''.join(self.atlas_detail(node, base) for node in nodes.values())
-        controls, metrics = '', ''
+        comparison, metrics = '', ''
         if 'presets' in view:
-            controls, metrics = atlas_presets(view)
+            comparison, metrics = atlas_presets(view)
             visual = f'''<div class="atlas-plot" aria-label="虚构地块示意">
 <div class="atlas-land" aria-hidden="true"></div><div class="atlas-footprint" aria-hidden="true"></div>
 <div class="atlas-floors" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -477,10 +478,10 @@ class Site:
             visual = f'<div class="atlas-lanes">{"".join(lanes)}</div>'
         body = f'''<h1>{escape(view['title'])}</h1><p class="intro">{escape(view['summary'])}</p>
 <div class="atlas-view atlas-{view['id']}" data-atlas>
-<p class="atlas-note">{escape(view['note'])}</p>{controls}
+<p class="atlas-note">{escape(view['note'])}</p>
 <div class="atlas-layout"><section class="atlas-visual" data-atlas-board hidden><h2>示意图</h2>{visual}</section>
 <section class="atlas-text"><h2>文字索引</h2><nav aria-label="图解条目"><ul>{''.join(navigation)}</ul></nav>
-<div class="atlas-details">{details}</div></section></div>{metrics}</div>'''
+{comparison}<div class="atlas-details">{details}</div></section></div>{metrics}</div>'''
         return self.page(route, view['title'], 'explore/', body, [('explore/', '图解')], atlas=True)
 
     def render(self):
@@ -499,7 +500,8 @@ class Site:
         pages['reference/search-index.json'] = json_text(self.search_index())
         if self.questions:
             pages['practice/index.html'] = self.study_page('practice/', '练习', '用情境题检查理解，再用回想卡巩固。', 'data-practice')
-            pages['revision/index.html'] = self.study_page('revision/', '我的复习', '收藏、已学课程和练习记录保存在当前浏览器。', 'data-revision')
+            revision_mount = f'data-revision data-first-lesson="{escape(self.first_lesson["id"])}"'
+            pages['revision/index.html'] = self.study_page('revision/', '我的复习', '收藏、已学课程和练习记录保存在当前浏览器。', revision_mount)
             pages['practice/revision-data.json'] = json_text(self.study_data())
         if self.atlas:
             pages['explore/index.html'] = self.atlas_index()
@@ -532,20 +534,21 @@ def atlas_presets(view):
         title = escape(preset['title'])
         controls.append(f'<label><input type="radio" name="atlas-preset" value="{identifier}">{title}</label>')
         indicators = [
-            ('容积率', '计容建筑面积', preset['counted_area'], f'{preset["counted_area"] / site_area:.2f}'),
-            ('建筑密度', '建筑基底面积', preset['footprint'], f'{preset["footprint"] / site_area:.0%}'),
-            ('绿地率', '计入绿地的面积', preset['green_area'], f'{preset["green_area"] / site_area:.0%}'),
+            ('counted-area', '容积率', '计容建筑面积', preset['counted_area'], f'{preset["counted_area"] / site_area:.2f}'),
+            ('footprint', '建筑密度', '建筑基底面积', preset['footprint'], f'{preset["footprint"] / site_area:.0%}'),
+            ('green-area', '绿地率', '计入绿地的面积', preset['green_area'], f'{preset["green_area"] / site_area:.0%}'),
         ]
         summaries.append(f'<dl class="atlas-quick-results" data-atlas-results="{identifier}" hidden>' + ''.join(
-            f'<div><dt>{label}</dt><dd>{result}</dd></div>' for label, _, _, result in indicators) + '</dl>')
+            f'<div data-atlas-indicator="{node}"><dt>{label}</dt><dd>{result}</dd></div>'
+            for node, label, _, _, result in indicators) + '</dl>')
         rows = ''.join(f'<tr><th scope="row">{label}</th><td>{category} {area:,} m²</td>'
                        f'<td>用地面积 {site_area:,} m²</td><td>{result}</td></tr>'
-                       for label, category, area, result in indicators)
+                       for _, label, category, area, result in indicators)
         tables.append(f'''<div class="table-wrap" tabindex="0" role="region" aria-label="{title}的示例指标" data-atlas-metrics="{identifier}">
 <table><caption>{title} · 示例指标</caption><thead><tr><th scope="col">指标</th><th scope="col">分子</th>
 <th scope="col">分母</th><th scope="col">示例结果</th></tr></thead><tbody>{rows}</tbody></table></div>''')
     return (f'<fieldset class="atlas-presets" data-atlas-presets hidden><legend>比较体量方案</legend>{"".join(controls)}</fieldset>'
-            + ''.join(summaries),
+            + f'<div aria-live="polite">{"".join(summaries)}</div>',
             f'<section class="atlas-metrics"><h2>面积和指标</h2>{"".join(tables)}</section>')
 
 

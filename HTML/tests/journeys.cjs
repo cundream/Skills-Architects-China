@@ -160,6 +160,24 @@ async function mobileFirstLesson(browser) {
   }
 }
 
+async function mobileNavigation(browser) {
+  const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 375, height: 800 } });
+  try {
+    await page.goto(base.href);
+    const nav = page.getByRole("navigation", { name: "主要导航" });
+    const links = nav.getByRole("link");
+    assert.deepEqual(await links.allTextContents(), ["按主题", "按项目阶段", "图解", "术语与资料", "练习", "我的复习"]);
+    const boxes = await Promise.all((await links.all()).map(link => link.boundingBox()));
+    assert.ok(boxes.every(box => box && box.width >= 44 && box.height >= 44), "All phone navigation destinations have large tap targets");
+    assert.deepEqual(boxes.map(box => box.y), [...Array(3).fill(boxes[0].y), ...Array(3).fill(boxes[3].y)]);
+    assert.ok(boxes[3].y > boxes[0].y, "Phone navigation has two rows of three links");
+    await nav.getByRole("link", { name: "我的复习", exact: true }).click();
+    await expectVisible(page.getByRole("heading", { name: "我的复习", level: 1 }));
+  } finally {
+    await page.close();
+  }
+}
+
 async function submitAreaScenario(page, choice) {
   await page.locator(`input[value="${choice}"]`).check();
   await page.getByRole("button", { name: "提交答案" }).click();
@@ -249,7 +267,7 @@ async function practiceAndRevision(page) {
   await page.getByRole("button", { name: "查看本次结果" }).click();
   await expectVisible(page.getByText("答对 1 / 作答 1", { exact: true }));
   await page.getByRole("link", { name: "回到我的复习" }).click();
-  await expectVisible(page.getByText("暂无待重练题目。", { exact: true }));
+  await page.getByRole("link", { name: /重练错题与待复习题/ }).waitFor({ state: "hidden" });
   await page.getByRole("link", { name: "建筑面积与计容面积 · 答对 0 / 作答 1" }).click();
   assert.equal(page.url(), original);
   await expectVisible(page.getByText("答对 0 / 作答 1", { exact: true }));
@@ -260,6 +278,42 @@ async function practiceAndRevision(page) {
   await page.getByRole("button", { name: "提交答案" }).click();
   await expectVisible(page.getByRole("heading", { name: "答对了" }));
   await expectVisible(page.locator("[data-feedback]").getByRole("link", { name: "《中华人民共和国消防法》" }));
+}
+
+async function mobileRevisionNextAction(browser) {
+  const page = await browser.newPage({ viewport: { width: 375, height: 800 } });
+  try {
+    const revision = new URL("revision/", base).href;
+    const primary = page.locator("[data-revision] .button");
+    const checkPrimary = async (label, path) => {
+      const action = primary.filter({ hasText: label });
+      await action.waitFor({ timeout: 2500 });
+      assert.equal(await primary.count(), 1);
+      assert.equal(await action.innerText(), label);
+      assert.equal(new URL(await action.getAttribute("href"), base).href, new URL(path, base).href);
+    };
+    await page.goto(revision);
+    await checkPrimary("开始第一课", "lessons/red-lines-and-indicators/");
+    assert.equal(await page.getByRole("heading", { name: "练习历史" }).isVisible(), false);
+    await page.goto(areaLesson);
+    await page.goto(revision);
+    await checkPrimary("继续阅读 · 建筑面积与计容面积", areaLesson);
+
+    await page.goto(new URL("practice/?lesson=building-area-and-far", base).href);
+    await page.getByRole("button", { name: "开始练习" }).click();
+    await submitAreaScenario(page, "copy-total");
+    const session = page.url();
+    await page.goto(revision);
+    await checkPrimary("继续未完成练习", session);
+    await primary.click();
+    await page.getByRole("button", { name: "跳过此题" }).click();
+    await page.getByRole("button", { name: "查看本次结果" }).click();
+    await page.getByRole("link", { name: "回到我的复习" }).click();
+    await checkPrimary("重练错题与待复习题（1）", "practice/?retry=1");
+    await expectVisible(page.getByRole("heading", { name: "练习历史" }));
+  } finally {
+    await page.close();
+  }
 }
 
 async function sourceReturnWithStorageBlocked(browser) {
@@ -391,6 +445,26 @@ async function atlasAtPhoneWidth(browser) {
     } finally {
       await context.close();
     }
+  }
+}
+
+async function mobileAtlasFigures(browser) {
+  const height = 800;
+  const page = await browser.newPage({ viewport: { width: 375, height } });
+  try {
+    await page.goto(new URL("explore/planning-indicators/", base).href);
+    await page.locator('[data-atlas-visual="green-area"]').click();
+    const detail = page.getByRole("heading", { name: "计入绿地的面积" });
+    const figures = page.locator("[data-atlas-results]:visible");
+    const [explanation, values] = await Promise.all([detail.boundingBox(), figures.boundingBox()]);
+    assert.ok(explanation && values && values.y >= 0 && explanation.y + explanation.height <= height
+      && Math.abs(explanation.y - (values.y + values.height)) <= 48, "Selected explanation and live figures stay together in the viewport");
+    await page.getByRole("radio", { name: "方案 B" }).check();
+    assert.deepEqual(await figures.locator("dd").allTextContents(), ["1.75", "35%", "30%"]);
+    await expectVisible(detail);
+    assert.equal(new URL(page.url()).hash, "#green-area");
+  } finally {
+    await page.close();
   }
 }
 
@@ -550,9 +624,12 @@ async function main() {
     assert.deepEqual(errors, []);
     await staticReading(browser);
     await mobileFirstLesson(browser);
+    await mobileNavigation(browser);
+    await mobileRevisionNextAction(browser);
     await sourceReturnWithStorageBlocked(browser);
     await practiceLoadRecovery(browser);
     await atlasAtPhoneWidth(browser);
+    await mobileAtlasFigures(browser);
     await keyboardOnlyAtPhoneWidth(browser);
     await reflowAt200Percent(browser);
 

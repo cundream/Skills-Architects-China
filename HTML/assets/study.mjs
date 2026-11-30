@@ -92,21 +92,26 @@ function connectHome(section, progress, lessons) {
   refresh();
 }
 
-function notebookSection(title, links, empty) {
+function notebookSection(title, links) {
+  if (!links.length) return null;
   const section = element("section", "", "notebook-section");
-  section.append(element("h2", title));
-  if (links.length) {
-    const list = element("ul");
-    for (const link of links) {
-      const row = element("li");
-      row.append(link);
-      list.append(row);
-    }
-    section.append(list);
-  } else {
-    section.append(element("p", empty));
+  const list = element("ul");
+  for (const link of links) {
+    const row = element("li");
+    row.append(link);
+    list.append(row);
   }
+  section.append(element("h2", title), list);
   return section;
+}
+
+function nextRevisionReading(state, lessons, firstLessonId) {
+  const recent = lessons.get(state.lastLesson);
+  if (recent && !state.studied.includes(recent.id)) return studyLink(recent.url, `继续阅读 · ${recent.title}`);
+  const first = lessons.get(firstLessonId) ?? lessons.values().next().value;
+  const next = [first, ...lessons.values()].find(lesson => lesson && !state.studied.includes(lesson.id));
+  if (!next) return studyLink("topics/", "按主题阅读");
+  return studyLink(next.url, next === first ? "开始第一课" : `阅读 · ${next.title}`);
 }
 
 function connectRevision(container, progress, lessons, bank) {
@@ -126,16 +131,25 @@ function connectRevision(container, progress, lessons, bank) {
         : `${title} · ${scoreText(session)}`;
       (pending ? unfinished : completed).push(studyLink(sessionURL(session.id), label));
     }
-    container.replaceChildren(
-      notebookSection("继续练习", unfinished, "暂无未完成的练习。"),
-      notebookSection("上次阅读", lessonLinks([state.lastLesson]), "打开课程后，可以在这里继续阅读。"),
-      notebookSection("待重练", state.reviewQueue.length
-        ? [studyLink("practice/?retry=1", `重练错题与待复习题（${state.reviewQueue.length}）`)] : [], "暂无待重练题目。"),
-      notebookSection("收藏课程", lessonLinks(state.bookmarks), "还没有收藏课程。"),
-      notebookSection("已学课程", lessonLinks(state.studied), "可在课程页标记为已学。"),
-      notebookSection("练习历史", completed, "完成一组练习后，可以在这里查看结果。"),
-      actions(studyLink("topics/", "按主题阅读", "secondary-button"), studyLink("stages/", "按项目阶段阅读", "secondary-button")),
-    );
+    const retry = state.reviewQueue.length
+      ? [studyLink("practice/?retry=1", `重练错题与待复习题（${state.reviewQueue.length}）`)] : [];
+    const next = state.activeSessionId ? studyLink(sessionURL(state.activeSessionId), "继续未完成练习")
+      : retry[0] ?? nextRevisionReading(state, lessons, container.dataset.firstLesson);
+    next.classList.add("button");
+    const nextSection = element("section", "", "notebook-next");
+    nextSection.append(element("h2", "接下来"), next);
+    const exceptNext = links => links.filter(link => link.href !== next.href);
+    const browse = exceptNext([studyLink("topics/", "按主题阅读", "secondary-button"),
+      studyLink("stages/", "按项目阶段阅读", "secondary-button")]);
+    const sections = [
+      notebookSection("待重练", exceptNext(retry)),
+      notebookSection("其他未完成练习", exceptNext(unfinished)),
+      notebookSection("上次阅读", exceptNext(lessonLinks([state.lastLesson]))),
+      notebookSection("收藏课程", lessonLinks(state.bookmarks)),
+      notebookSection("已学课程", lessonLinks(state.studied)),
+      notebookSection("练习历史", completed),
+    ].filter(Boolean);
+    container.replaceChildren(nextSection, ...sections, actions(...browse));
     showStorageNotice(state);
   }
   window.addEventListener("pageshow", refresh);
